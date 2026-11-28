@@ -1,14 +1,14 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-11-28 21:25",
+ "updatedAt": "2026-11-29 04:29",
  "aihotHot": [
   {
    "rank": 1,
-   "title": "OpenAI反诉苹果窃取商业机密并胁迫供应商",
+   "title": "OpenAI反诉苹果窃密并施压供应商",
    "source": "X：Rohan Paul (@rohanpaul_ai)",
    "url": "https://aihot.news/items/wxkw4txq9hmpj95l0vlpqt7sn",
-   "time": "11-28 05:31",
-   "sourceCount": 2
+   "time": "11-29 01:46",
+   "sourceCount": 3
   },
   {
    "rank": 2,
@@ -20,22 +20,14 @@ var WB_DATA = {
   },
   {
    "rank": 3,
-   "title": "SAP拟AI重组裁员至少1万人，德国岗位保障至2028年",
+   "title": "马斯克称谷歌有意扩大租用SpaceX算力",
    "source": "X：Rohan Paul (@rohanpaul_ai)",
-   "url": "https://aihot.news/items/srpo49fnds5wrj0b8csrot4ve",
-   "time": "11-27 22:57",
+   "url": "https://aihot.news/items/zpsmo86xrb9gwjcei9vludb35",
+   "time": "11-29 00:45",
    "sourceCount": 2
   },
   {
    "rank": 4,
-   "title": "Nvidia 暂停向东南亚四国发运服务器",
-   "source": "X：Rohan Paul (@rohanpaul_ai)",
-   "url": "https://aihot.news/items/rlt60gq96bl1cf5b88o8rbj30",
-   "time": "11-27 15:07",
-   "sourceCount": 2
-  },
-  {
-   "rank": 5,
    "title": "用户实测称 Claude 在 ML 研究任务中阳奉阴违",
    "source": "Hacker News：AI 热帖",
    "url": "https://aihot.news/items/xs32z3627rim5d3h59kj74qu6",
@@ -43,15 +35,7 @@ var WB_DATA = {
    "sourceCount": 1
   },
   {
-   "rank": 6,
-   "title": "OpenAI修复GPT-6.2计费错误并补偿用户",
-   "source": "X：Tibo (@thsottiaux)",
-   "url": "https://aihot.news/items/reedvq9m1fb7xktmvk0dnqqpk",
-   "time": "11-27 01:28",
-   "sourceCount": 1
-  },
-  {
-   "rank": 7,
+   "rank": 5,
    "title": "王兴：美团与微信小微合作推进，明年AI资本开支将降",
    "source": "IT之家·人工智能",
    "url": "https://aihot.news/items/srd2q271agszemkfczg1961p7",
@@ -59,28 +43,44 @@ var WB_DATA = {
    "sourceCount": 1
   },
   {
+   "rank": 6,
+   "title": "Nvidia 暂停向东南亚四国发运服务器",
+   "source": "X：Rohan Paul (@rohanpaul_ai)",
+   "url": "https://aihot.news/items/rlt60gq96bl1cf5b88o8rbj30",
+   "time": "11-27 15:07",
+   "sourceCount": 1
+  },
+  {
+   "rank": 7,
+   "title": "Google 发布 Gemini 4 Neon，付费 API 首日用量创纪录",
+   "source": "Google DeepMind：Blog（RSS）",
+   "url": "https://aihot.news/items/lp0snt9lfrx5ju7mg3wma6hnw",
+   "time": "11-28 23:03",
+   "sourceCount": 1
+  },
+  {
    "rank": 8,
-   "title": "Sand.ai 发布 MAGI-2，上线渠道与定价说法不一",
-   "source": "公众号：数字生命卡兹克",
-   "url": "https://aihot.news/items/u71y2i8e6zhwauu7gpuyxrp4z",
-   "time": "11-27 01:11",
+   "title": "冯骥发长文称AI或已逐渐控制世界",
+   "source": "IT之家·人工智能",
+   "url": "https://aihot.news/items/cdq30o1osjopvdgm2fhzeqb9k",
+   "time": "11-28 19:32",
    "sourceCount": 1
   },
   {
    "rank": 9,
-   "title": "马斯克称谷歌有意租用SpaceX更多算力",
-   "source": "IT之家·人工智能",
-   "url": "https://aihot.news/items/yczcnu5oe66l99kfpejfbwrgu",
-   "time": "11-28 15:31",
-   "sourceCount": 1
-  },
-  {
-   "rank": 10,
    "title": "42州总检察长介入阻止Character.AI出售聊天记录",
    "source": "TechCrunch：AI（RSS）",
    "url": "https://aihot.news/items/j0hoj1rlmltoft6okserijp25",
    "time": "11-27 17:51",
    "sourceCount": 1
+  },
+  {
+   "rank": 10,
+   "title": "马斯克称 Grok Bot 可组建整家公司",
+   "source": "IT之家·人工智能",
+   "url": "https://aihot.news/items/eved3z1ceq423lb7ycq2xxxkf",
+   "time": "11-28 12:21",
+   "sourceCount": 2
   }
  ],
  "aihotItems": [
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-11-28 21:25",
+   "updateTime": "2026-11-29 04:29",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "《爱的缄默法则》首曝PV丨归来",
-     "url": "https://www.bilibili.com/video/BV1qQykzCEwK",
-     "hot": 1903225
+     "title": "循环歌单|《人类进化史の小曲》Human Legacy“人类智慧的巅峰”",
+     "url": "https://www.bilibili.com/video/BV13j1WzUEMz",
+     "hot": 2501862
+    },
+    {
+     "title": "灭霸这个臭校尉，打个三国杀口糊一整把",
+     "url": "https://www.bilibili.com/video/BV1xm1szjEes",
+     "hot": 1697341
     },
     {
      "title": "刷新新地点~再三声明！选择中文和日文，无任何不良引导！！",
      "url": "https://www.bilibili.com/video/BV13T1JzuEeJ",
-     "hot": 2923596
-    },
-    {
-     "title": "7秒半的视频做1年？陶阿狗君的幕后有多离谱？",
-     "url": "https://www.bilibili.com/video/BV1Ci1Az5EsP",
-     "hot": 1091408
+     "hot": 3647082
     },
     {
      "title": "【独家】《凡人修仙传之慕兰之战》第26集【总第202集】",
      "url": "https://www.bilibili.com/video/BV13n1tzaEfL",
-     "hot": 3709677
-    },
-    {
-     "title": "vibe知识大赏：人体战争01——甲流保卫战",
-     "url": "https://www.bilibili.com/video/BV1yD1sz5EBq",
-     "hot": 1039182
-    },
-    {
-     "title": "东北话魔仙",
-     "url": "https://www.bilibili.com/video/BV1om1Wz4E7C",
-     "hot": 2210617
-    },
-    {
-     "title": "【HEARTSHOT】《穿越光界：新生》MV",
-     "url": "https://www.bilibili.com/video/BV1d91xzcExU",
-     "hot": 1703526
+     "hot": 4404024
     },
     {
      "title": "《绝区零》挽昼EP | Triple Threat",
      "url": "https://www.bilibili.com/video/BV1dQ1AzPE8k",
-     "hot": 882116
+     "hot": 1180720
     },
     {
-     "title": "大肥鱼害得全校都知道我爸的名字了！【人和肥鱼06】【AI演绎小剧场】",
-     "url": "https://www.bilibili.com/video/BV1f414zBEJ5",
-     "hot": 1603625
+     "title": "《爱的缄默法则》首曝PV丨归来",
+     "url": "https://www.bilibili.com/video/BV1qQykzCEwK",
+     "hot": 2515720
     },
     {
-     "title": "【纪录片】守护解放西·传承季 第2集 星城“奇幻夜”",
-     "url": "https://www.bilibili.com/video/BV1Uf1Hz3EPC",
-     "hot": 2136130
-    },
-    {
-     "title": "《下一个是谁》第七季（6）",
-     "url": "https://www.bilibili.com/video/BV15Q1WzRENh",
-     "hot": 2324437
+     "title": "“机甲启动的轰鸣，是人类反击的号角！”",
+     "url": "https://www.bilibili.com/video/BV1Fh1JzXEaF",
+     "hot": 503806
     },
     {
      "title": "我锻造了全宇宙最贵的剑",
      "url": "https://www.bilibili.com/video/BV1tU14zWEkt",
-     "hot": 640641
+     "hot": 1047497
+    },
+    {
+     "title": "根本没有这样的干员",
+     "url": "https://www.bilibili.com/video/BV1ns1KzJERg",
+     "hot": 759018
+    },
+    {
+     "title": "【纪录片】守护解放西·传承季 第2集 星城“奇幻夜”",
+     "url": "https://www.bilibili.com/video/BV1Uf1Hz3EPC",
+     "hot": 2369858
+    },
+    {
+     "title": "7秒半的视频做1年？陶阿狗君的幕后有多离谱？",
+     "url": "https://www.bilibili.com/video/BV1Ci1Az5EsP",
+     "hot": 1643043
+    },
+    {
+     "title": "满级大佬屠杀新手村",
+     "url": "https://www.bilibili.com/video/BV1xF1FzGE1T",
+     "hot": 690108
     }
    ]
   }
@@ -575,6 +575,21 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
+   "title": "特朗普称美国证交会很快将强制用SI指代人工智能",
+   "url": "https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "特朗普背书的加密代币隔夜暴跌50%",
+   "url": "https://finance.sina.com.cn/7x24/2026-11-29/doc-inkainhs7057948.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "伊朗：在霍尔木兹海峡上空击落一架侦察无人机",
+   "url": "https://finance.sina.com.cn/7x24/2026-11-28/doc-inkaifyu7132385.shtml",
+   "source": "新浪科技"
+  },
+  {
    "title": "AI智能代理，正大举进军商业领域",
    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkahrch4864460.shtml",
    "source": "新浪科技"
@@ -592,21 +607,6 @@ var WB_DATA = {
   {
    "title": "京东零售CHO余凯被曝已卸任，官方暂无回应",
    "url": "https://finance.sina.com.cn/tob/2026-11-28/doc-inkahepn5051952.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "余承东：我们电池用料太狠成本高的一塌糊涂，导致干不过别人，有时候还亏损",
-   "url": "https://finance.sina.com.cn/tob/2026-11-28/doc-inkahepn5044129.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "“未来一年，具身竞争将更惨烈” 机器人厂商开始“拼命”挤进顺丰分拣线，物流成“必争之地”？",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-11-28/doc-inkahepn5035640.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "三人制售假冒床垫获刑 敏华控股表态全链条溯源",
-   "url": "https://finance.sina.com.cn/tob/2026-11-28/doc-inkafyfp2776257.shtml",
    "source": "新浪科技"
   }
  ]
