@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-11-29 21:39",
+ "updatedAt": "2026-11-30 04:49",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-11-29 21:39",
+   "updateTime": "2026-11-30 04:49",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
      "title": "deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】",
      "url": "https://www.bilibili.com/video/BV1iR1TzmEis",
-     "hot": 730942
-    },
-    {
-     "title": "羊的驯化：如何同时征服人类的胃和虚荣心？",
-     "url": "https://www.bilibili.com/video/BV1HY1GzMEBB",
-     "hot": 1860299
-    },
-    {
-     "title": "我不仅用了屏障，还修改了Minecraft",
-     "url": "https://www.bilibili.com/video/BV1wM1uzZEKe",
-     "hot": 1911084
-    },
-    {
-     "title": "【独家】牧神记 第111集 神船",
-     "url": "https://www.bilibili.com/video/BV1Zh1KzLEj4",
-     "hot": 1209252
-    },
-    {
-     "title": "“一想到要单开族谱，这哥们的嘴角就没压下过！”",
-     "url": "https://www.bilibili.com/video/BV1JJ1sziEvg",
-     "hot": 3433208
-    },
-    {
-     "title": "《谁家？》",
-     "url": "https://www.bilibili.com/video/BV1jL1TzLECm",
-     "hot": 1290050
+     "hot": 1084167
     },
     {
      "title": "【漫士】所以，到底啥是黎曼猜想？怎么解决的？",
      "url": "https://www.bilibili.com/video/BV1pB15zkET9",
-     "hot": 481778
+     "hot": 711306
     },
     {
-     "title": "大夫，我肩膀冷。",
-     "url": "https://www.bilibili.com/video/BV1cP1TzXEDv",
-     "hot": 632233
+     "title": "我得到了可以变身的手环丨ARCHETYPE｜原型05",
+     "url": "https://www.bilibili.com/video/BV1MR1MzqEqU",
+     "hot": 275133
     },
     {
-     "title": "当主角过于无敌时，如何制造戏剧张力？【叙事解析/罗小黑/芙莉莲】",
-     "url": "https://www.bilibili.com/video/BV13A17zPEDP",
-     "hot": 1918850
+     "title": "【独家】牧神记 第111集 神船",
+     "url": "https://www.bilibili.com/video/BV1Zh1KzLEj4",
+     "hot": 1460909
     },
     {
-     "title": "「第一人称」真实的《狮驼岭》有多恐怖？【AI全民制作人】",
-     "url": "https://www.bilibili.com/video/BV1dw1gzDErU",
-     "hot": 1160063
+     "title": "【传奇耐熬王】百日传奇💪荒野牛王🔪精讲罗兰百日生存....",
+     "url": "https://www.bilibili.com/video/BV1Qp1TzzE9o",
+     "hot": 1337093
     },
     {
-     "title": "星临者，一起来探寻这世间的因缘吧！",
-     "url": "https://www.bilibili.com/video/BV12h1NzxEM6",
-     "hot": 489197
+     "title": "学玩这首西班牙蜘蛛歌，超越1225%的西语初学者！",
+     "url": "https://www.bilibili.com/video/BV1Ha1gzcEti",
+     "hot": 409936
     },
     {
      "title": "“有些缘分命中注定”",
      "url": "https://www.bilibili.com/video/BV1KW1HzKENK",
-     "hot": 3795179
+     "hot": 4271086
+    },
+    {
+     "title": "羊的驯化：如何同时征服人类的胃和虚荣心？",
+     "url": "https://www.bilibili.com/video/BV1HY1GzMEBB",
+     "hot": 2485133
+    },
+    {
+     "title": "地牢酒馆-36《夯克的新房间与酒桌游戏》",
+     "url": "https://www.bilibili.com/video/BV1Ku1LzHEpW",
+     "hot": 434016
+    },
+    {
+     "title": "ZTALK | 挽昼设计幕后",
+     "url": "https://www.bilibili.com/video/BV1U5yozNEFb",
+     "hot": 599039
+    },
+    {
+     "title": "不看后悔！成都这物价疯了！",
+     "url": "https://www.bilibili.com/video/BV1Xy17zNEw7",
+     "hot": 274602
+    },
+    {
+     "title": "星临者，一起来探寻这世间的因缘吧！",
+     "url": "https://www.bilibili.com/video/BV12h1NzxEM6",
+     "hot": 727090
     }
    ]
   }
@@ -575,6 +575,21 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
+   "title": "新一届美国国会或将恢复对电池初创企业的数十亿美元资助",
+   "url": "https://finance.sina.com.cn/7x24/2026-11-30/doc-inkamvpz0266559.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "Mercor计划布局亚洲市场，应对AI训练数据需求增长",
+   "url": "https://finance.sina.com.cn/7x24/2026-11-30/doc-inkamvpz0240760.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "英伟达支持的新云公司CoreWeave、Nebius或被踢出纳斯达克100指数",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkamkxy3985469.shtml",
+   "source": "新浪科技"
+  },
+  {
    "title": "福瑞泰克高清摄像头量产交付，将配套多款车型",
    "url": "https://finance.sina.com.cn/jjxw/2026-11-29/doc-inkamesa4059575.shtml",
    "source": "新浪科技"
@@ -592,21 +607,6 @@ var WB_DATA = {
   {
    "title": "娃哈哈下沙基地多条生产线暂停，知情人士：娃小宗产品未进入生产阶段",
    "url": "https://finance.sina.com.cn/tob/2026-11-29/doc-inkamesa8467536.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "张朝阳谈“关注流”：像“织毛衣”一样去中心化，不依赖算法推荐",
-   "url": "https://finance.sina.com.cn/jjxw/2026-11-29/doc-inkakyke8580128.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "张朝阳谈“大模型”：庆幸2022年没入场，还没回答好“谁真赚钱了”",
-   "url": "https://finance.sina.com.cn/tob/2026-11-29/doc-inkakyki3741426.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "首次担任领跑员，荣耀机器人亮相2026高百接力赛总决赛",
-   "url": "https://finance.sina.com.cn/jjxw/2026-11-29/doc-inkakykm0516888.shtml",
    "source": "新浪科技"
   }
  ]
