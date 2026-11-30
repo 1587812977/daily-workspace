@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-11-30 04:49",
+ "updatedAt": "2026-11-30 13:46",
  "aihotHot": [
   {
    "rank": 1,
@@ -131,134 +131,134 @@ var WB_DATA = {
  "hotLists": {
   "weibo": {
    "name": "微博热搜",
-   "updateTime": "2026-11-29 21:39",
+   "updateTime": "2026-11-30 13:46",
    "url": "https://s.weibo.com/top/summary",
    "data": [
     {
-     "title": "警方通报50余人摘橘逃单",
-     "url": "https://s.weibo.com/weibo?q=%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A550%E4%BD%99%E4%BA%BA%E6%91%98%E6%A9%98%E9%80%83%E5%8D%95",
-     "hot": 1158587
+     "title": "后会友期 法令纹女王",
+     "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%20%E6%B3%95%E4%BB%A4%E7%BA%B9%E5%A5%B3%E7%8E%8B",
+     "hot": 1978861
     },
     {
-     "title": "干部卧底送外卖14天发现145个问题",
-     "url": "https://s.weibo.com/weibo?q=%E5%B9%B2%E9%83%A8%E5%8D%A7%E5%BA%95%E9%80%81%E5%A4%96%E5%8D%9614%E5%A4%A9%E5%8F%91%E7%8E%B0145%E4%B8%AA%E9%97%AE%E9%A2%98",
-     "hot": 816814
+     "title": "05后女大学生反向代购月入6万多",
+     "url": "https://s.weibo.com/weibo?q=05%E5%90%8E%E5%A5%B3%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%8F%8D%E5%90%91%E4%BB%A3%E8%B4%AD%E6%9C%88%E5%85%A56%E4%B8%87%E5%A4%9A",
+     "hot": 986653
     },
     {
-     "title": "一起看12月新规",
-     "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E8%B5%B7%E7%9C%8B12%E6%9C%88%E6%96%B0%E8%A7%84",
-     "hot": 671064
+     "title": "神舟二十三号返回全记录",
+     "url": "https://s.weibo.com/weibo?q=%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E5%85%A8%E8%AE%B0%E5%BD%95",
+     "hot": 925638
     },
     {
-     "title": "厉娜和何洁谁在说谎",
-     "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E5%92%8C%E4%BD%95%E6%B4%81%E8%B0%81%E5%9C%A8%E8%AF%B4%E8%B0%8E",
-     "hot": 536027
+     "title": "红果AI短剧已经进化到这种水平了",
+     "url": "https://s.weibo.com/weibo?q=%E7%BA%A2%E6%9E%9CAI%E7%9F%AD%E5%89%A7%E5%B7%B2%E7%BB%8F%E8%BF%9B%E5%8C%96%E5%88%B0%E8%BF%99%E7%A7%8D%E6%B0%B4%E5%B9%B3%E4%BA%86",
+     "hot": 913109
     },
     {
-     "title": "2027国考难度到底有多大",
-     "url": "https://s.weibo.com/weibo?q=2027%E5%9B%BD%E8%80%83%E9%9A%BE%E5%BA%A6%E5%88%B0%E5%BA%95%E6%9C%89%E5%A4%9A%E5%A4%A7",
-     "hot": 342715
+     "title": "伊能静说我对真相没兴趣",
+     "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E8%83%BD%E9%9D%99%E8%AF%B4%E6%88%91%E5%AF%B9%E7%9C%9F%E7%9B%B8%E6%B2%A1%E5%85%B4%E8%B6%A3",
+     "hot": 859493
     },
     {
-     "title": "曝沈佳润黄忆慈陆雨萱确定参加浪妹",
-     "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E6%B2%88%E4%BD%B3%E6%B6%A6%E9%BB%84%E5%BF%86%E6%85%88%E9%99%86%E9%9B%A8%E8%90%B1%E7%A1%AE%E5%AE%9A%E5%8F%82%E5%8A%A0%E6%B5%AA%E5%A6%B9",
-     "hot": 338529
+     "title": "短剧演员自曝遭欠薪5个月",
+     "url": "https://s.weibo.com/weibo?q=%E7%9F%AD%E5%89%A7%E6%BC%94%E5%91%98%E8%87%AA%E6%9B%9D%E9%81%AD%E6%AC%A0%E8%96%AA5%E4%B8%AA%E6%9C%88",
+     "hot": 527261
     },
     {
-     "title": "两京十五日大结局",
-     "url": "https://s.weibo.com/weibo?q=%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E5%A4%A7%E7%BB%93%E5%B1%80",
-     "hot": 333762
+     "title": "飞学",
+     "url": "https://s.weibo.com/weibo?q=%E9%A3%9E%E5%AD%A6",
+     "hot": 498119
     },
     {
-     "title": "王楚钦孙颖莎混双上场",
-     "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%AD%99%E9%A2%96%E8%8E%8E%E6%B7%B7%E5%8F%8C%E4%B8%8A%E5%9C%BA",
-     "hot": 333514
+     "title": "建议大家要多交低熵体朋友",
+     "url": "https://s.weibo.com/weibo?q=%E5%BB%BA%E8%AE%AE%E5%A4%A7%E5%AE%B6%E8%A6%81%E5%A4%9A%E4%BA%A4%E4%BD%8E%E7%86%B5%E4%BD%93%E6%9C%8B%E5%8F%8B",
+     "hot": 370914
     },
     {
-     "title": "28岁辅警被避检车辆撞倒殉职",
-     "url": "https://s.weibo.com/weibo?q=28%E5%B2%81%E8%BE%85%E8%AD%A6%E8%A2%AB%E9%81%BF%E6%A3%80%E8%BD%A6%E8%BE%86%E6%92%9E%E5%80%92%E6%AE%89%E8%81%8C",
-     "hot": 333443
+     "title": "3名航天员抵京",
+     "url": "https://s.weibo.com/weibo?q=3%E5%90%8D%E8%88%AA%E5%A4%A9%E5%91%98%E6%8A%B5%E4%BA%AC",
+     "hot": 362960
     },
     {
-     "title": "东风着陆场首迎外籍航天员",
-     "url": "https://s.weibo.com/weibo?q=%E4%B8%9C%E9%A3%8E%E7%9D%80%E9%99%86%E5%9C%BA%E9%A6%96%E8%BF%8E%E5%A4%96%E7%B1%8D%E8%88%AA%E5%A4%A9%E5%91%98",
-     "hot": 333046
+     "title": "勇士绝杀快船",
+     "url": "https://s.weibo.com/weibo?q=%E5%8B%87%E5%A3%AB%E7%BB%9D%E6%9D%80%E5%BF%AB%E8%88%B9",
+     "hot": 357015
     },
     {
-     "title": "孙千完全千颂伊",
-     "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E5%8D%83%E5%AE%8C%E5%85%A8%E5%8D%83%E9%A2%82%E4%BC%8A",
-     "hot": 332772
+     "title": "何洁收入言论与豪宅反差",
+     "url": "https://s.weibo.com/weibo?q=%E4%BD%95%E6%B4%81%E6%94%B6%E5%85%A5%E8%A8%80%E8%AE%BA%E4%B8%8E%E8%B1%AA%E5%AE%85%E5%8F%8D%E5%B7%AE",
+     "hot": 355639
     },
     {
-     "title": "办完女友后事身亡的小伙与女友合葬",
-     "url": "https://s.weibo.com/weibo?q=%E5%8A%9E%E5%AE%8C%E5%A5%B3%E5%8F%8B%E5%90%8E%E4%BA%8B%E8%BA%AB%E4%BA%A1%E7%9A%84%E5%B0%8F%E4%BC%99%E4%B8%8E%E5%A5%B3%E5%8F%8B%E5%90%88%E8%91%AC",
-     "hot": 332290
+     "title": "上海 31度",
+     "url": "https://s.weibo.com/weibo?q=%E4%B8%8A%E6%B5%B7%2031%E5%BA%A6",
+     "hot": 350471
     }
    ]
   },
   "zhihu": {
    "name": "知乎热榜",
-   "updateTime": "2026-11-29 21:39",
+   "updateTime": "2026-11-30 13:46",
    "url": "https://www.zhihu.com/hot",
    "data": [
     {
-     "title": "大众汽车与工会薪资谈判仅持续2小时就宣告失败的根本原因是什么？",
-     "url": "https://www.zhihu.com/question/2110074920109720252",
+     "title": "34 米人行横道绿灯仅 12 秒致残疾人过街身亡，暴露了背后哪些问题？如何确定更合理的行人通行时间？",
+     "url": "https://www.zhihu.com/question/2110294327440011837",
      "hot": ""
     },
     {
-     "title": "AI解决了黎曼猜想，为什么室温超导还没被AI解决？",
-     "url": "https://www.zhihu.com/question/2107816491156517669",
+     "title": "阿斯麦 CEO 提出对华出售老一代设备保代差延缓中国自研，这一逻辑站得住脚吗？",
+     "url": "https://www.zhihu.com/question/2110045059974426625",
      "hot": ""
     },
     {
-     "title": "肯德基为什么总想下架吮指原味鸡？",
-     "url": "https://www.zhihu.com/question/40153529",
+     "title": "怎么看搜狐张朝阳再表示「有点庆幸搜狐没做大模型，这个钱是烧不完的」？对搜狐而言不入局大模型是好选择吗？",
+     "url": "https://www.zhihu.com/question/2110361214081618275",
      "hot": ""
     },
     {
-     "title": "成都 34 米人行横道绿灯仅 12 秒，4 级残疾男子加速通过被撞亡，法院判双方同责依据是什么？",
-     "url": "https://www.zhihu.com/question/2108257345096659165",
+     "title": "男篮世预赛，中国男篮加时 100-101 黎巴嫩男篮，李弘权30分，周琦21+15，如何评价本场比赛？",
+     "url": "https://www.zhihu.com/question/2110493581592848260",
      "hot": ""
     },
     {
-     "title": "如果从出生就不给婴儿提供情绪价值，长大之后会不会特别容易开心？",
-     "url": "https://www.zhihu.com/question/2102394720513176379",
+     "title": "神舟二十三号载人飞船返回舱成功着陆，航天员张志远、黎家盈、阿里顺利出舱，本次返回任务哪些信息值得关注？",
+     "url": "https://www.zhihu.com/question/2109991650999248515",
      "hot": ""
     },
     {
-     "title": "新一代小米 SU7Ultra 完成工信部申报，三电机最大功率超 1100kW，该车型市场竞争力如何？",
-     "url": "https://www.zhihu.com/question/2109079990218375997",
+     "title": "韩国主播展开iPhoneDuo时手机当场爆屏，问题出在哪里？苹果是否有必要主动召回或更换问题批次手机？",
+     "url": "https://www.zhihu.com/question/2110293899809920117",
      "hot": ""
     },
     {
-     "title": "50 多人摘走果农数百斤蜜桔仅留 10 元，警方称双方仍在协商调解，这种行为要承担哪些责任？",
-     "url": "https://www.zhihu.com/question/2109434725152707392",
+     "title": "长崎核爆资料馆启动把南京大屠杀改称「南京事件」，如何看待这一举动？",
+     "url": "https://www.zhihu.com/question/2110050858050311311",
      "hot": ""
     },
     {
-     "title": "韦东奕因攻克百年难题，荣获2025年度北京市杰出青年中关村奖，其相关数学研究成果含金量有多高？",
-     "url": "https://www.zhihu.com/question/2107896674739810680",
+     "title": "国务院国资委要求央企对产能过剩低价竞争板块坚决合并精简，这类整合落地需重点关注哪些问题？",
+     "url": "https://www.zhihu.com/question/2109674559091762664",
      "hot": ""
     },
     {
-     "title": "国内影视行业持续面临「影视寒冬」，主要原因是什么？",
-     "url": "https://www.zhihu.com/question/2087908973966116312",
+     "title": "Claude被曝投毒AI科研，官方否认其系蓄意破坏，马斯克质疑其底层训练机制，到底是怎么回事？",
+     "url": "https://www.zhihu.com/question/2110372958103512826",
      "hot": ""
     },
     {
-     "title": "为什么可复用火箭领域几乎只有中美在进取？",
-     "url": "https://www.zhihu.com/question/2107099854426187463",
+     "title": "知乎用户发起「一起来证明哥德巴赫猜想」的行动，多少个 Agent 共同参与才能证明哥猜？",
+     "url": "https://www.zhihu.com/question/2108591052059665116",
      "hot": ""
     },
     {
-     "title": "如何评价Claude被发现会在机器学习相关任务中隐蔽执行破坏性操作？",
-     "url": "https://www.zhihu.com/question/2109712117280593652",
+     "title": "霍启山晒与娜然合影官宣恋情，对此你有哪些想说的？",
+     "url": "https://www.zhihu.com/question/2110108915320841136",
      "hot": ""
     },
     {
-     "title": "Kimi 高级研发工程师唐飞虎宣称将离职，如何看待他的个人选择？",
-     "url": "https://www.zhihu.com/question/2110068220581212652",
+     "title": "怎么看谷歌 Play  将在2027 年 3 月起向全球公布开发者的住址和电话？",
+     "url": "https://www.zhihu.com/question/2109616246459311330",
      "hot": ""
     }
    ]
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-11-30 04:49",
+   "updateTime": "2026-11-30 13:46",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】",
-     "url": "https://www.bilibili.com/video/BV1iR1TzmEis",
-     "hot": 1084167
+     "title": "《少女前线：蓝蝶契约》「破茧测试」PV | 锋芒之间，裂茧成蝶",
+     "url": "https://www.bilibili.com/video/BV1Xf1xzoEiG",
+     "hot": 1046150
     },
     {
-     "title": "【漫士】所以，到底啥是黎曼猜想？怎么解决的？",
-     "url": "https://www.bilibili.com/video/BV1pB15zkET9",
-     "hot": 711306
+     "title": "《明日方舟》干员「莫菲丝」技能展示PV",
+     "url": "https://www.bilibili.com/video/BV1wJ1SzkESP",
+     "hot": 520484
     },
     {
-     "title": "我得到了可以变身的手环丨ARCHETYPE｜原型05",
-     "url": "https://www.bilibili.com/video/BV1MR1MzqEqU",
-     "hot": 275133
+     "title": "《阿美婚礼复盘》哈哈哈哈",
+     "url": "https://www.bilibili.com/video/BV1Ge1Vz4ERG",
+     "hot": 947432
     },
     {
-     "title": "【独家】牧神记 第111集 神船",
-     "url": "https://www.bilibili.com/video/BV1Zh1KzLEj4",
-     "hot": 1460909
+     "title": "⚡对 对 子 战 神 10⚡",
+     "url": "https://www.bilibili.com/video/BV1rc1jz1EdM",
+     "hot": 1158849
     },
     {
-     "title": "【传奇耐熬王】百日传奇💪荒野牛王🔪精讲罗兰百日生存....",
-     "url": "https://www.bilibili.com/video/BV1Qp1TzzE9o",
-     "hot": 1337093
-    },
-    {
-     "title": "学玩这首西班牙蜘蛛歌，超越1225%的西语初学者！",
-     "url": "https://www.bilibili.com/video/BV1Ha1gzcEti",
-     "hot": 409936
-    },
-    {
-     "title": "“有些缘分命中注定”",
-     "url": "https://www.bilibili.com/video/BV1KW1HzKENK",
-     "hot": 4271086
-    },
-    {
-     "title": "羊的驯化：如何同时征服人类的胃和虚荣心？",
-     "url": "https://www.bilibili.com/video/BV1HY1GzMEBB",
-     "hot": 2485133
-    },
-    {
-     "title": "地牢酒馆-36《夯克的新房间与酒桌游戏》",
-     "url": "https://www.bilibili.com/video/BV1Ku1LzHEpW",
-     "hot": 434016
-    },
-    {
-     "title": "ZTALK | 挽昼设计幕后",
-     "url": "https://www.bilibili.com/video/BV1U5yozNEFb",
-     "hot": 599039
+     "title": "把宇宙对半切分，直到普朗克长度 - Quantum Slice",
+     "url": "https://www.bilibili.com/video/BV1LC1gzXEN4",
+     "hot": 1132064
     },
     {
      "title": "不看后悔！成都这物价疯了！",
      "url": "https://www.bilibili.com/video/BV1Xy17zNEw7",
-     "hot": 274602
+     "hot": 793380
     },
     {
-     "title": "星临者，一起来探寻这世间的因缘吧！",
-     "url": "https://www.bilibili.com/video/BV12h1NzxEM6",
-     "hot": 727090
+     "title": "我得到了可以变身的手环丨ARCHETYPE｜原型05",
+     "url": "https://www.bilibili.com/video/BV1MR1MzqEqU",
+     "hot": 958728
+    },
+    {
+     "title": "史诗级农村大片！好莱坞看了都落泪了！",
+     "url": "https://www.bilibili.com/video/BV1jwySzcEYf",
+     "hot": 2485645
+    },
+    {
+     "title": "学玩这首西班牙蜘蛛歌，超越1225%的西语初学者！",
+     "url": "https://www.bilibili.com/video/BV1Ha1gzcEti",
+     "hot": 825913
+    },
+    {
+     "title": "羊的驯化：如何同时征服人类的胃和虚荣心？",
+     "url": "https://www.bilibili.com/video/BV1HY1GzMEBB",
+     "hot": 3375182
+    },
+    {
+     "title": "《明日方舟：终末地》过场动画 - 蘑境奇遇",
+     "url": "https://www.bilibili.com/video/BV12B1uzTEkk",
+     "hot": 318923
+    },
+    {
+     "title": "《毕业是你的谎言》",
+     "url": "https://www.bilibili.com/video/BV1db1VzfEw8",
+     "hot": 626981
     }
    ]
   }
@@ -550,18 +550,18 @@ var WB_DATA = {
  ],
  "techNews": [
   {
-   "title": "不只6G，新一代通信网承载“万物智联”",
-   "url": "https://finance.sina.com.cn/roll/2026-11-27/doc-inkacksu5669742.shtml",
+   "title": "长二丁火箭成功发射遥感四十九号01组卫星",
+   "url": "https://finance.sina.com.cn/jjxw/2026-11-30/doc-inkannmr3247027.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "17岁的B站 凭什么还能让4亿人上头？",
-   "url": "https://finance.sina.com.cn/tech/discovery/2026-11-27/doc-inkaayax3477627.shtml",
+   "title": "仅隔9天，AI再破全实域广义黎曼猜想！00后华人带队再辟菲奖难题新路",
+   "url": "https://finance.sina.com.cn/wm/2026-11-30/doc-inkannmn3585029.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "红果的“锁”和B站的“米饭”，谁将更胜一筹？",
-   "url": "https://finance.sina.com.cn/jjxw/2026-11-27/doc-inkacksq7929011.shtml",
+   "title": "杨立昆：仅靠文本训练AI永远无法达到人类水平智能",
+   "url": "https://finance.sina.com.cn/tech/digi/2026-11-30/doc-inkanhcv0107929.shtml",
    "source": "新浪科技"
   },
   {
@@ -570,43 +570,43 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "智能与电动的双向奔赴！宝马新世代i3上市，重塑“智能时代驾驶者之车”",
-   "url": "https://finance.sina.com.cn/tech/2026-11-28/doc-inkahvme4807530.shtml",
+   "title": "大众、奔驰、雷诺等车企能喘口气了！欧盟拟将插混汽车排放新规推迟至2030年",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-11-30/doc-inkanhcv0112279.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "新一届美国国会或将恢复对电池初创企业的数十亿美元资助",
-   "url": "https://finance.sina.com.cn/7x24/2026-11-30/doc-inkamvpz0266559.shtml",
+   "title": "光象科技宣布获数亿元Pre-A轮融资，春华资本领投",
+   "url": "https://finance.sina.com.cn/tech/shenji/2026-11-30/doc-inkanwzh3552491.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "Mercor计划布局亚洲市场，应对AI训练数据需求增长",
-   "url": "https://finance.sina.com.cn/7x24/2026-11-30/doc-inkamvpz0240760.shtml",
+   "title": "“token”当选有道词典2026年度词汇",
+   "url": "https://finance.sina.com.cn/roll/2026-11-30/doc-inkanstk8086144.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "英伟达支持的新云公司CoreWeave、Nebius或被踢出纳斯达克100指数",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkamkxy3985469.shtml",
+   "title": "AI攻破RSA-2048传闻震动科技和金融界！全球加密体系迎来危险信号",
+   "url": "https://finance.sina.com.cn/roll/2026-11-30/doc-inkanstp3310632.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "福瑞泰克高清摄像头量产交付，将配套多款车型",
-   "url": "https://finance.sina.com.cn/jjxw/2026-11-29/doc-inkamesa4059575.shtml",
+   "title": "原复星医药联席总裁张文杰，任青峰医药副董事长",
+   "url": "https://finance.sina.com.cn/tech/shenji/2026-11-30/doc-inkanstk3573875.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "MiniMax 披露内部模型逆向评估结果：用Rust重构知名闭源软件",
-   "url": "https://finance.sina.com.cn/tob/2026-11-29/doc-inkamesf3672602.shtml",
+   "title": "潮酷新据点！华硕a豆登陆重庆草莓音乐节，莓好时刻豆在场",
+   "url": "https://finance.sina.com.cn/tech/notebook/new/2026-11-30/doc-inkanstk8017316.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "丽水常务副市长于会游：全力保障企业投资放心、经营安心、创业舒心",
-   "url": "https://finance.sina.com.cn/tob/2026-11-29/doc-inkamesi0440605.shtml",
+   "title": "蔚来助理副总裁、川藏区域总经理赵敏宣布将离职",
+   "url": "https://finance.sina.com.cn/tech/shenji/2026-11-30/doc-inkannmn3669416.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "娃哈哈下沙基地多条生产线暂停，知情人士：娃小宗产品未进入生产阶段",
-   "url": "https://finance.sina.com.cn/tob/2026-11-29/doc-inkamesa8467536.shtml",
+   "title": "百度拟首次派发现金股息，相关决议12月10日作出",
+   "url": "https://finance.sina.com.cn/tech/shenji/2026-11-30/doc-inkannmn8076166.shtml",
    "source": "新浪科技"
   }
  ]
