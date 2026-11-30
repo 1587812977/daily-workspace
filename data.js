@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-11-30 13:46",
+ "updatedAt": "2026-11-30 23:57",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-11-30 13:46",
+   "updateTime": "2026-11-30 23:57",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "《少女前线：蓝蝶契约》「破茧测试」PV | 锋芒之间，裂茧成蝶",
-     "url": "https://www.bilibili.com/video/BV1Xf1xzoEiG",
-     "hot": 1046150
+     "title": "《你大爷还是你大爷》【bilibili次元干杯】",
+     "url": "https://www.bilibili.com/video/BV13f12zEERX",
+     "hot": 3361665
     },
     {
-     "title": "《明日方舟》干员「莫菲丝」技能展示PV",
-     "url": "https://www.bilibili.com/video/BV1wJ1SzkESP",
-     "hot": 520484
-    },
-    {
-     "title": "《阿美婚礼复盘》哈哈哈哈",
-     "url": "https://www.bilibili.com/video/BV1Ge1Vz4ERG",
-     "hot": 947432
-    },
-    {
-     "title": "⚡对 对 子 战 神 10⚡",
-     "url": "https://www.bilibili.com/video/BV1rc1jz1EdM",
-     "hot": 1158849
-    },
-    {
-     "title": "把宇宙对半切分，直到普朗克长度 - Quantum Slice",
-     "url": "https://www.bilibili.com/video/BV1LC1gzXEN4",
-     "hot": 1132064
-    },
-    {
-     "title": "不看后悔！成都这物价疯了！",
-     "url": "https://www.bilibili.com/video/BV1Xy17zNEw7",
-     "hot": 793380
-    },
-    {
-     "title": "我得到了可以变身的手环丨ARCHETYPE｜原型05",
-     "url": "https://www.bilibili.com/video/BV1MR1MzqEqU",
-     "hot": 958728
+     "title": "《绝区零》知更鸟角色展示 | 幕间飞行",
+     "url": "https://www.bilibili.com/video/BV1oa1SzYESK",
+     "hot": 1879955
     },
     {
      "title": "史诗级农村大片！好莱坞看了都落泪了！",
      "url": "https://www.bilibili.com/video/BV1jwySzcEYf",
-     "hot": 2485645
+     "hot": 3211709
+    },
+    {
+     "title": "从1:64玩到1:1，玩车人的车库都有啥？",
+     "url": "https://www.bilibili.com/video/BV1oP1cztEYr",
+     "hot": 1073283
+    },
+    {
+     "title": "当灭世灾异降临修仙世界，文明会如何发展？（1）",
+     "url": "https://www.bilibili.com/video/BV1q91DzMEDw",
+     "hot": 267171
+    },
+    {
+     "title": "⚡对 对 子 战 神 10⚡",
+     "url": "https://www.bilibili.com/video/BV1rc1jz1EdM",
+     "hot": 2118681
+    },
+    {
+     "title": "西 海 岸 王 子",
+     "url": "https://www.bilibili.com/video/BV1Ey15zBETX",
+     "hot": 857752
+    },
+    {
+     "title": "《少女前线：蓝蝶契约》「破茧测试」PV | 锋芒之间，裂茧成蝶",
+     "url": "https://www.bilibili.com/video/BV1Xf1xzoEiG",
+     "hot": 2970533
+    },
+    {
+     "title": "无期迷途丨三体 联动主题活动——「群星终将应答」",
+     "url": "https://www.bilibili.com/video/BV1as18zqEPK",
+     "hot": 892005
     },
     {
      "title": "学玩这首西班牙蜘蛛歌，超越1225%的西语初学者！",
      "url": "https://www.bilibili.com/video/BV1Ha1gzcEti",
-     "hot": 825913
-    },
-    {
-     "title": "羊的驯化：如何同时征服人类的胃和虚荣心？",
-     "url": "https://www.bilibili.com/video/BV1HY1GzMEBB",
-     "hot": 3375182
-    },
-    {
-     "title": "《明日方舟：终末地》过场动画 - 蘑境奇遇",
-     "url": "https://www.bilibili.com/video/BV12B1uzTEkk",
-     "hot": 318923
+     "hot": 1232425
     },
     {
      "title": "《毕业是你的谎言》",
      "url": "https://www.bilibili.com/video/BV1db1VzfEw8",
-     "hot": 626981
+     "hot": 1336158
+    },
+    {
+     "title": "花费上万！真人版弹丸论破处刑！",
+     "url": "https://www.bilibili.com/video/BV1f81QzkEmG",
+     "hot": 247191
     }
    ]
   }
@@ -575,38 +575,38 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "光象科技宣布获数亿元Pre-A轮融资，春华资本领投",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-11-30/doc-inkanwzh3552491.shtml",
+   "title": "欧洲央行行长拉加德：重申采取审慎有度的政策应对仍是正确选择",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapuew7842837.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "“token”当选有道词典2026年度词汇",
-   "url": "https://finance.sina.com.cn/roll/2026-11-30/doc-inkanstk8086144.shtml",
+   "title": "美国股市早盘小幅上扬 投资者本周关注黄仁勋听证会和非农报告",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapuez3193927.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "AI攻破RSA-2048传闻震动科技和金融界！全球加密体系迎来危险信号",
-   "url": "https://finance.sina.com.cn/roll/2026-11-30/doc-inkanstp3310632.shtml",
+   "title": "时空张量创始人郑道勤：物理AI的破局点，不在算法，而在感知",
+   "url": "https://finance.sina.com.cn/jjxw/2026-11-30/doc-inkapuew7828834.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "原复星医药联席总裁张文杰，任青峰医药副董事长",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-11-30/doc-inkanstk3573875.shtml",
+   "title": "Anthropic想要药物研发数据 但生物科技企业不愿拱手相让",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapuez3156123.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "潮酷新据点！华硕a豆登陆重庆草莓音乐节，莓好时刻豆在场",
-   "url": "https://finance.sina.com.cn/tech/notebook/new/2026-11-30/doc-inkanstk8017316.shtml",
+   "title": "苹果宣布与多家新闻机构合作 在Siri AI回答中拓展新闻内容调取能力",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapuez3154122.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "蔚来助理副总裁、川藏区域总经理赵敏宣布将离职",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-11-30/doc-inkannmn3669416.shtml",
+   "title": "谁在为“AI革命”买单？景顺：云厂商已成为全球债市稳定的大额借款方",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapuew7799957.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "百度拟首次派发现金股息，相关决议12月10日作出",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-11-30/doc-inkannmn8076166.shtml",
+   "title": "苹果发布5款红色特别版新品",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkappwy7924266.shtml",
    "source": "新浪科技"
   }
  ]
