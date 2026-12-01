@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-01 10:58",
+ "updatedAt": "2026-12-01 21:49",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-01 10:58",
+   "updateTime": "2026-12-01 21:49",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "主宇宙灭霸在mj宇宙开启了新生活",
-     "url": "https://www.bilibili.com/video/BV1Wv1UzkEMV",
-     "hot": 317527
+     "title": "⚡逆 天 擎 天 柱⚡",
+     "url": "https://www.bilibili.com/video/BV1Ua1XzcEdN",
+     "hot": 938667
     },
     {
-     "title": "宋庆龄和宋美龄是代表宋家两头下注吗?宋庆龄的一生【历史调研室111】",
-     "url": "https://www.bilibili.com/video/BV1ER1XzLELL",
-     "hot": 636446
-    },
-    {
-     "title": "当灭世灾异降临修仙世界，文明会如何发展？（1）",
-     "url": "https://www.bilibili.com/video/BV1q91DzMEDw",
-     "hot": 619783
-    },
-    {
-     "title": "《绝区零》知更鸟角色展示 | 幕间飞行",
-     "url": "https://www.bilibili.com/video/BV1oa1SzYESK",
-     "hot": 2243963
-    },
-    {
-     "title": "《你大爷还是你大爷》【bilibili次元干杯】",
-     "url": "https://www.bilibili.com/video/BV13f12zEERX",
-     "hot": 4344604
-    },
-    {
-     "title": "处刑！真人版弹丸论破!",
-     "url": "https://www.bilibili.com/video/BV1f81QzkEmG",
-     "hot": 583860
-    },
-    {
-     "title": "先皇赐我勃朗宁",
-     "url": "https://www.bilibili.com/video/BV1nz12zwEvT",
-     "hot": 995113
-    },
-    {
-     "title": "《少女前线：蓝蝶契约》「破茧测试」PV | 锋芒之间，裂茧成蝶",
-     "url": "https://www.bilibili.com/video/BV1Xf1xzoEiG",
-     "hot": 3536431
-    },
-    {
-     "title": "最危险的行业 捕蟹人！一宿几十万美元 有钱挣没命花《恶海捕蟹记》",
-     "url": "https://www.bilibili.com/video/BV1ER1XzLEqJ",
-     "hot": 333551
-    },
-    {
-     "title": "难道大肥鱼真是天才？",
-     "url": "https://www.bilibili.com/video/BV1Co1LzEEpU",
-     "hot": 849946
+     "title": "自动对焦？可换镜头？Insta360 Ace Pro3真的强吗？",
+     "url": "https://www.bilibili.com/video/BV1X51vzUEPz",
+     "hot": 136253
     },
     {
      "title": "遗憾吗",
      "url": "https://www.bilibili.com/video/BV1gU1QzhENc",
-     "hot": 223627
+     "hot": 835493
     },
     {
-     "title": "我真的只是在徒步而已",
-     "url": "https://www.bilibili.com/video/BV159ykzGECh",
-     "hot": 1375389
+     "title": "【纪录片】蓝色星球 第三季 05 幽暗深海",
+     "url": "https://www.bilibili.com/video/BV1WWymzMEow",
+     "hot": 490943
+    },
+    {
+     "title": "德国正面临最大危机",
+     "url": "https://www.bilibili.com/video/BV1g31hzKE31",
+     "hot": 1004140
+    },
+    {
+     "title": "Hello大家好，我是来自XLG的ZmjjKK",
+     "url": "https://www.bilibili.com/video/BV1FM1XzmEep",
+     "hot": 1241113
+    },
+    {
+     "title": "这小跑车也太难评了！",
+     "url": "https://www.bilibili.com/video/BV1co1ezwET5",
+     "hot": 205121
+    },
+    {
+     "title": "最危险的行业 捕蟹人！一宿几十万美元 有钱挣没命花《恶海捕蟹记》",
+     "url": "https://www.bilibili.com/video/BV1ER1XzLEqJ",
+     "hot": 1214597
+    },
+    {
+     "title": "迟到的性教育",
+     "url": "https://www.bilibili.com/video/BV1zX1Xz2EoJ",
+     "hot": 632849
+    },
+    {
+     "title": "第2期：参加综艺后导演跑路而嘉宾成了合伙人？【继续营业中】",
+     "url": "https://www.bilibili.com/video/BV1z9y2zZEPF",
+     "hot": 229560
+    },
+    {
+     "title": "当灭世灾异降临修仙世界，文明会如何发展？（1）",
+     "url": "https://www.bilibili.com/video/BV1q91DzMEDw",
+     "hot": 1239477
+    },
+    {
+     "title": "花一个月工资，吃一只香港烧鹅，值得吗？",
+     "url": "https://www.bilibili.com/video/BV1rU1XzJEAL",
+     "hot": 437171
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "小米多款产品迎来涨价：18 Fold全版本涨价1000元，YU7 GT明年起涨价2万元",
-   "url": "https://finance.sina.com.cn/roll/2026-12-01/doc-inkaqvsq9790323.shtml",
+   "title": "小鹏高管回应腿式机器人出口管制：现有产品及其关键监管指标均符合新规要求，不影响整机出口",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkarxea9652461.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "B站上线AI开源先锋计划，亿级流量扶持AI开发者",
-   "url": "https://finance.sina.com.cn/roll/2026-12-01/doc-inkaqvsp3009191.shtml",
+   "title": "DeepSeek开源生产级昇腾推理代码，实现全球第一梯队的低延迟和经济性",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkarxcz2874006.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "传魏牌CEO赵永坡内部系统已无法搜到，微博已停更多日",
-   "url": "https://finance.sina.com.cn/roll/2026-12-01/doc-inkaqvsk3100208.shtml",
+   "title": "15篇公告及博客的背后：一文看懂看英伟达的战略布局",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarsvy3004345.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "耐克中国渠道再调整：滔搏、宝胜之后，官方outlets店也将闭店",
-   "url": "https://finance.sina.com.cn/roll/2026-12-01/doc-inkaqvsk7548821.shtml",
+   "title": "追觅MOVA：官方商城渠道正常运营",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkarswc2990381.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "逐际动力发布机器人净值RNV标准，同步上线技能商城与技能工坊",
-   "url": "https://finance.sina.com.cn/roll/2026-12-01/doc-inkaqvsq9760983.shtml",
+   "title": "影石发布Ace Pro 3运动相机，售价3298元起",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkarswc2975750.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "FFR中东发布六款机器人，覆盖人形、四足、轮臂三大机器人形态",
-   "url": "https://finance.sina.com.cn/roll/2026-12-01/doc-inkaqvsk3085830.shtml",
+   "title": "最接近微单的运动相机，影石 Ace Pro 3 来了",
+   "url": "https://finance.sina.com.cn/tech/mobile/n/c/2026-12-01/doc-inkarswc2962802.shtml",
    "source": "新浪科技"
   }
  ]
