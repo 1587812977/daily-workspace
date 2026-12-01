@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-01 21:49",
+ "updatedAt": "2026-12-02 06:57",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-01 21:49",
+   "updateTime": "2026-12-02 06:57",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "⚡逆 天 擎 天 柱⚡",
-     "url": "https://www.bilibili.com/video/BV1Ua1XzcEdN",
-     "hot": 938667
+     "title": "多 动 症 4.0（宋老虎番外篇）",
+     "url": "https://www.bilibili.com/video/BV1dhyrzME9J",
+     "hot": 478197
     },
     {
-     "title": "自动对焦？可换镜头？Insta360 Ace Pro3真的强吗？",
-     "url": "https://www.bilibili.com/video/BV1X51vzUEPz",
-     "hot": 136253
+     "title": "他看不见我们...",
+     "url": "https://www.bilibili.com/video/BV1GA1QzwELm",
+     "hot": 1574762
     },
     {
-     "title": "遗憾吗",
-     "url": "https://www.bilibili.com/video/BV1gU1QzhENc",
-     "hot": 835493
+     "title": "倘若我不用墨写字呢？",
+     "url": "https://www.bilibili.com/video/BV1o71Xz6Epo",
+     "hot": 1392314
     },
     {
      "title": "【纪录片】蓝色星球 第三季 05 幽暗深海",
      "url": "https://www.bilibili.com/video/BV1WWymzMEow",
-     "hot": 490943
+     "hot": 528617
+    },
+    {
+     "title": "我都被@爆了！这道水流为啥自己扭成了螺旋？",
+     "url": "https://www.bilibili.com/video/BV1Cv1vzNEVA",
+     "hot": 398420
+    },
+    {
+     "title": "都是因为漫画，才让我遇见你啊",
+     "url": "https://www.bilibili.com/video/BV1Ps19zREjd",
+     "hot": 789989
     },
     {
      "title": "德国正面临最大危机",
      "url": "https://www.bilibili.com/video/BV1g31hzKE31",
-     "hot": 1004140
+     "hot": 1278465
     },
     {
      "title": "Hello大家好，我是来自XLG的ZmjjKK",
      "url": "https://www.bilibili.com/video/BV1FM1XzmEep",
-     "hot": 1241113
+     "hot": 1490610
     },
     {
-     "title": "这小跑车也太难评了！",
-     "url": "https://www.bilibili.com/video/BV1co1ezwET5",
-     "hot": 205121
-    },
-    {
-     "title": "最危险的行业 捕蟹人！一宿几十万美元 有钱挣没命花《恶海捕蟹记》",
-     "url": "https://www.bilibili.com/video/BV1ER1XzLEqJ",
-     "hot": 1214597
-    },
-    {
-     "title": "迟到的性教育",
-     "url": "https://www.bilibili.com/video/BV1zX1Xz2EoJ",
-     "hot": 632849
+     "title": "一条视频看11月：黄仁勋失业又上岗，欧洲掀桌难独立，中国给大家找机会【地球村月刊】",
+     "url": "https://www.bilibili.com/video/BV1181vzBEPD",
+     "hot": 461394
     },
     {
      "title": "第2期：参加综艺后导演跑路而嘉宾成了合伙人？【继续营业中】",
      "url": "https://www.bilibili.com/video/BV1z9y2zZEPF",
-     "hot": 229560
+     "hot": 237182
     },
     {
-     "title": "当灭世灾异降临修仙世界，文明会如何发展？（1）",
-     "url": "https://www.bilibili.com/video/BV1q91DzMEDw",
-     "hot": 1239477
+     "title": "当领域展开变成跨维度会怎么样？",
+     "url": "https://www.bilibili.com/video/BV1Bz1Yz9EgC",
+     "hot": 279247
     },
     {
-     "title": "花一个月工资，吃一只香港烧鹅，值得吗？",
-     "url": "https://www.bilibili.com/video/BV1rU1XzJEAL",
-     "hot": 437171
+     "title": "⚡逆 天 擎 天 柱⚡",
+     "url": "https://www.bilibili.com/video/BV1Ua1XzcEdN",
+     "hot": 1387281
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "小鹏高管回应腿式机器人出口管制：现有产品及其关键监管指标均符合新规要求，不影响整机出口",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkarxea9652461.shtml",
+   "title": "英伟达高管Powell处于休假状态 此前被曝与黄仁勋有婚外情",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuiu9711269.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "DeepSeek开源生产级昇腾推理代码，实现全球第一梯队的低延迟和经济性",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkarxcz2874006.shtml",
+   "title": "高盛推介AI交易新策略：买入SpaceX芯片债券 卖出数据中心债券",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuiu9710888.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "15篇公告及博客的背后：一文看懂看英伟达的战略布局",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarsvy3004345.shtml",
+   "title": "12月2日隔夜要闻：美股收高 油价上升 特朗普提政府入股英伟达 舒默连任美参议院民主党领袖",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuis9414975.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "追觅MOVA：官方商城渠道正常运营",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkarswc2990381.shtml",
+   "title": "舒默连任美国参议院民主党领袖 击败进步派挑战者",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuir2633112.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "影石发布Ace Pro 3运动相机，售价3298元起",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkarswc2975750.shtml",
+   "title": "12月2日热门中概股涨跌互现 蔚来跌超7% 理想汽车跌超2% 富途涨超2%",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuiu9689903.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "最接近微单的运动相机，影石 Ace Pro 3 来了",
-   "url": "https://finance.sina.com.cn/tech/mobile/n/c/2026-12-01/doc-inkarswc2962802.shtml",
+   "title": "观点综述：美联储12月加息将是“大错” 美国债市“目前近乎完美”",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuir2620568.shtml",
    "source": "新浪科技"
   }
  ]
