@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-02 19:11",
+ "updatedAt": "2026-12-03 03:45",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-02 19:11",
+   "updateTime": "2026-12-03 03:45",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
+     "title": "摆摊卖烤冷面教程，演示一下我是怎么做的。",
+     "url": "https://www.bilibili.com/video/BV1FR1azREJk",
+     "hot": 994946
+    },
+    {
      "title": "《我乘着风飞过来》素不相识的网友一人一句",
      "url": "https://www.bilibili.com/video/BV1Mr1ezGEva",
-     "hot": 231723
+     "hot": 798649
     },
     {
-     "title": "多 动 症 4.0（宋老虎番外篇）",
-     "url": "https://www.bilibili.com/video/BV1dhyrzME9J",
-     "hot": 1963628
-    },
-    {
-     "title": "超越苹果的MR头显，会是它吗？PICO Space Pro上手",
-     "url": "https://www.bilibili.com/video/BV1Sv1CzTEX6",
-     "hot": 122466
-    },
-    {
-     "title": "【大国外交最前线】金正恩首次对中国进行国事访问，在人民大会堂现场关注",
-     "url": "https://www.bilibili.com/video/BV1co1ezwEWP",
-     "hot": 753459
-    },
-    {
-     "title": "莫菲丝的入职测试！【明日方舟】",
-     "url": "https://www.bilibili.com/video/BV1sr1rzWECc",
-     "hot": 478255
-    },
-    {
-     "title": "请出示证件！你面对的可能不是人类！",
-     "url": "https://www.bilibili.com/video/BV1Yo1qzZEYh",
-     "hot": 346850
-    },
-    {
-     "title": "镁粉做成手作球居然有骨折声！早说这么好玩啊！#手工 #脆皮捏捏 #声控 #解压",
-     "url": "https://www.bilibili.com/video/BV1FZ13zAEBp",
-     "hot": 455853
-    },
-    {
-     "title": "【魔塞剧场】一个防爆男人的落寞",
-     "url": "https://www.bilibili.com/video/BV1zE1ozxEQ4",
-     "hot": 299065
-    },
-    {
-     "title": "我都被@爆了！这道水流为啥自己扭成了螺旋？",
-     "url": "https://www.bilibili.com/video/BV1Cv1vzNEVA",
-     "hot": 1458388
-    },
-    {
-     "title": "此心已尽，此路无悔，此局皆好！",
-     "url": "https://www.bilibili.com/video/BV1uT1QzbEmM",
-     "hot": 505983
-    },
-    {
-     "title": "如今影史封神的电影选角，在当年看来竟是坐等翻车的迷之操作！",
-     "url": "https://www.bilibili.com/video/BV1Tq1azTECc",
-     "hot": 542033
+     "title": "DMSO为什么总是除不掉?",
+     "url": "https://www.bilibili.com/video/BV1es1RzCEHr",
+     "hot": 952398
     },
     {
      "title": "如果去纽约旅游但不去任何景点！还好不好玩？",
      "url": "https://www.bilibili.com/video/BV19g1vzHEMb",
-     "hot": 278688
+     "hot": 781930
+    },
+    {
+     "title": "请出示证件！你面对的可能不是人类！",
+     "url": "https://www.bilibili.com/video/BV1Yo1qzZEYh",
+     "hot": 657760
+    },
+    {
+     "title": "今天吃梵高的蛋炒饭~~",
+     "url": "https://www.bilibili.com/video/BV1ZZ1azQEkJ",
+     "hot": 1171319
+    },
+    {
+     "title": "《明日方舟》EP - 午夜钟敲十三下",
+     "url": "https://www.bilibili.com/video/BV16f1izBEZq",
+     "hot": 493489
+    },
+    {
+     "title": "【九十九由基无伤宿傩】你喜欢什么样的女人？【B站AI创造公开赛】",
+     "url": "https://www.bilibili.com/video/BV1u91kzKEBj",
+     "hot": 121744
+    },
+    {
+     "title": "民主党还没正式登台，美国政府停摆危机再度来临？",
+     "url": "https://www.bilibili.com/video/BV1KF1CzwE1x",
+     "hot": 480971
+    },
+    {
+     "title": "探索女coser的家 作弊道具到底能有多离谱！",
+     "url": "https://www.bilibili.com/video/BV1jr1kz5Ee4",
+     "hot": 321757
+    },
+    {
+     "title": "【合集】大肥鱼害得我跟辅导员组成家庭了！【用猫和老鼠形式打开肥鱼】【人和肥鱼情书篇合集】【AI演绎小剧场】",
+     "url": "https://www.bilibili.com/video/BV15K1Yz7Ev2",
+     "hot": 619906
+    },
+    {
+     "title": "此心已尽，此路无悔，此局皆好！",
+     "url": "https://www.bilibili.com/video/BV1uT1QzbEmM",
+     "hot": 743843
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "《GTA6》带动PS5租赁订单量增长4倍，得物：加速拓展租赁新品类",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatvve9383316.shtml",
+   "title": "特朗普与黄仁勋考虑周五在凤凰城共同露面",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkausyu9154336.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "广汽传祺：不法分子冒用广汽传祺名义向车主发送召回虚假短信，切勿点击任何不明链接",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatvvc2606045.shtml",
+   "title": "美国财政部明年料发行万亿美元短期国库券 华尔街警告融资成本恐攀升",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkausyu9137662.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "鸿蒙终端设备数跨越1亿规模临界点，华为表彰七万余名公司及合作方员工",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatvvi0947444.shtml",
+   "title": "城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsw9248996.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "腾讯混元 Hy4 系列模型单日Tokens调用量突破100万亿",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatvvc2593837.shtml",
+   "title": "OpenAI向更多ChatGPT用户开放智能体Dots 力争扩大AI数字助理市场份额",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsz0748141.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "余承东：鸿蒙要走向世界，成为源自中国的全球性操作系统生态",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatvve9364863.shtml",
+   "title": "欧洲债市：德债走高 法国10年期收益率一度跌至两个月新低",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsv2455496.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "德福科技16亿再扩产背后：经营现金流连续9年为负、有息负债破百亿 19亿定增夭折再推28亿融资",
-   "url": "https://finance.sina.com.cn/stock/observe/2026-12-02/doc-inkatvve9358973.shtml",
+   "title": "摩根大通首席气候顾问：投资者担心“他们从未见过的事件”",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsw9229632.shtml",
    "source": "新浪科技"
   }
  ]
