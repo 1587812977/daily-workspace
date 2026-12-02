@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-02 06:57",
+ "updatedAt": "2026-12-02 19:11",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-02 06:57",
+   "updateTime": "2026-12-02 19:11",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
+     "title": "《我乘着风飞过来》素不相识的网友一人一句",
+     "url": "https://www.bilibili.com/video/BV1Mr1ezGEva",
+     "hot": 231723
+    },
+    {
      "title": "多 动 症 4.0（宋老虎番外篇）",
      "url": "https://www.bilibili.com/video/BV1dhyrzME9J",
-     "hot": 478197
+     "hot": 1963628
     },
     {
-     "title": "他看不见我们...",
-     "url": "https://www.bilibili.com/video/BV1GA1QzwELm",
-     "hot": 1574762
+     "title": "超越苹果的MR头显，会是它吗？PICO Space Pro上手",
+     "url": "https://www.bilibili.com/video/BV1Sv1CzTEX6",
+     "hot": 122466
     },
     {
-     "title": "倘若我不用墨写字呢？",
-     "url": "https://www.bilibili.com/video/BV1o71Xz6Epo",
-     "hot": 1392314
+     "title": "【大国外交最前线】金正恩首次对中国进行国事访问，在人民大会堂现场关注",
+     "url": "https://www.bilibili.com/video/BV1co1ezwEWP",
+     "hot": 753459
     },
     {
-     "title": "【纪录片】蓝色星球 第三季 05 幽暗深海",
-     "url": "https://www.bilibili.com/video/BV1WWymzMEow",
-     "hot": 528617
+     "title": "莫菲丝的入职测试！【明日方舟】",
+     "url": "https://www.bilibili.com/video/BV1sr1rzWECc",
+     "hot": 478255
+    },
+    {
+     "title": "请出示证件！你面对的可能不是人类！",
+     "url": "https://www.bilibili.com/video/BV1Yo1qzZEYh",
+     "hot": 346850
+    },
+    {
+     "title": "镁粉做成手作球居然有骨折声！早说这么好玩啊！#手工 #脆皮捏捏 #声控 #解压",
+     "url": "https://www.bilibili.com/video/BV1FZ13zAEBp",
+     "hot": 455853
+    },
+    {
+     "title": "【魔塞剧场】一个防爆男人的落寞",
+     "url": "https://www.bilibili.com/video/BV1zE1ozxEQ4",
+     "hot": 299065
     },
     {
      "title": "我都被@爆了！这道水流为啥自己扭成了螺旋？",
      "url": "https://www.bilibili.com/video/BV1Cv1vzNEVA",
-     "hot": 398420
+     "hot": 1458388
     },
     {
-     "title": "都是因为漫画，才让我遇见你啊",
-     "url": "https://www.bilibili.com/video/BV1Ps19zREjd",
-     "hot": 789989
+     "title": "此心已尽，此路无悔，此局皆好！",
+     "url": "https://www.bilibili.com/video/BV1uT1QzbEmM",
+     "hot": 505983
     },
     {
-     "title": "德国正面临最大危机",
-     "url": "https://www.bilibili.com/video/BV1g31hzKE31",
-     "hot": 1278465
+     "title": "如今影史封神的电影选角，在当年看来竟是坐等翻车的迷之操作！",
+     "url": "https://www.bilibili.com/video/BV1Tq1azTECc",
+     "hot": 542033
     },
     {
-     "title": "Hello大家好，我是来自XLG的ZmjjKK",
-     "url": "https://www.bilibili.com/video/BV1FM1XzmEep",
-     "hot": 1490610
-    },
-    {
-     "title": "一条视频看11月：黄仁勋失业又上岗，欧洲掀桌难独立，中国给大家找机会【地球村月刊】",
-     "url": "https://www.bilibili.com/video/BV1181vzBEPD",
-     "hot": 461394
-    },
-    {
-     "title": "第2期：参加综艺后导演跑路而嘉宾成了合伙人？【继续营业中】",
-     "url": "https://www.bilibili.com/video/BV1z9y2zZEPF",
-     "hot": 237182
-    },
-    {
-     "title": "当领域展开变成跨维度会怎么样？",
-     "url": "https://www.bilibili.com/video/BV1Bz1Yz9EgC",
-     "hot": 279247
-    },
-    {
-     "title": "⚡逆 天 擎 天 柱⚡",
-     "url": "https://www.bilibili.com/video/BV1Ua1XzcEdN",
-     "hot": 1387281
+     "title": "如果去纽约旅游但不去任何景点！还好不好玩？",
+     "url": "https://www.bilibili.com/video/BV19g1vzHEMb",
+     "hot": 278688
     }
    ]
   }
@@ -550,63 +550,63 @@ var WB_DATA = {
  ],
  "techNews": [
   {
-   "title": "地平线创始人回应BIS新规影响",
-   "url": "https://finance.sina.com.cn/roll/2026-12-01/doc-inkaqrks9782509.shtml",
+   "title": "苹果执行董事长库克悼念巴菲特",
+   "url": "https://finance.sina.com.cn/roll/2026-12-02/doc-inkasyrs9625068.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "两大巨头同日谈“AI限速”",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkaqrkn3117555.shtml",
+   "title": "英伟达新设首席合规官：直接向黄仁勋汇报",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-02/doc-inkasyrs9622410.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "AI应用走出“示范间”",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkaqrkn7512534.shtml",
+   "title": "11月车市头部走强整体分化",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkasitw9541560.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "迪士尼新款AI机器人亮相AWS年度大会：无需人工操控，可实时与游客互动",
-   "url": "https://finance.sina.com.cn/roll/2026-12-01/doc-inkaqrks9786341.shtml",
+   "title": "比尔·盖茨悼念巴菲特：他是我生命中最重要的人之一",
+   "url": "https://finance.sina.com.cn/roll/2026-12-02/doc-inkasyrq9394731.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "何小鹏预计小鹏集团机器人业务利润三五年内超汽车业务",
-   "url": "https://finance.sina.com.cn/stock/estate/integration/2026-12-01/doc-inkaqrkn7560911.shtml",
+   "title": "英伟达推出 AI 智能体“安全带”，OpenShell 免费开放给行业",
+   "url": "https://finance.sina.com.cn/tech/digi/2026-12-02/doc-inkasyrp2588529.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "《GTA6》发售后维修店爆单！PS5、Xbox扎堆送修 订单排到明年3月",
-   "url": "https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkaqrkr2981064.shtml",
+   "title": "国产算力迎新的催化！ DeepSeek开源生产级昇腾推理代码 英伟达加码5000亿美元AI基建",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkasyrs9626353.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "英伟达高管Powell处于休假状态 此前被曝与黄仁勋有婚外情",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuiu9711269.shtml",
+   "title": "《GTA6》带动PS5租赁订单量增长4倍，得物：加速拓展租赁新品类",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatvve9383316.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "高盛推介AI交易新策略：买入SpaceX芯片债券 卖出数据中心债券",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuiu9710888.shtml",
+   "title": "广汽传祺：不法分子冒用广汽传祺名义向车主发送召回虚假短信，切勿点击任何不明链接",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatvvc2606045.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "12月2日隔夜要闻：美股收高 油价上升 特朗普提政府入股英伟达 舒默连任美参议院民主党领袖",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuis9414975.shtml",
+   "title": "鸿蒙终端设备数跨越1亿规模临界点，华为表彰七万余名公司及合作方员工",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatvvi0947444.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "舒默连任美国参议院民主党领袖 击败进步派挑战者",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuir2633112.shtml",
+   "title": "腾讯混元 Hy4 系列模型单日Tokens调用量突破100万亿",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatvvc2593837.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "12月2日热门中概股涨跌互现 蔚来跌超7% 理想汽车跌超2% 富途涨超2%",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuiu9689903.shtml",
+   "title": "余承东：鸿蒙要走向世界，成为源自中国的全球性操作系统生态",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatvve9364863.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "观点综述：美联储12月加息将是“大错” 美国债市“目前近乎完美”",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuir2620568.shtml",
+   "title": "德福科技16亿再扩产背后：经营现金流连续9年为负、有息负债破百亿 19亿定增夭折再推28亿融资",
+   "url": "https://finance.sina.com.cn/stock/observe/2026-12-02/doc-inkatvve9358973.shtml",
    "source": "新浪科技"
   }
  ]
