@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-03 23:15",
+ "updatedAt": "2026-12-04 07:20",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-03 23:15",
+   "updateTime": "2026-12-04 07:20",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
+     "title": "【BLG】Viper·新的约定",
+     "url": "https://www.bilibili.com/video/BV1mgkkz9EgY",
+     "hot": 827779
+    },
+    {
      "title": "《不完全燃烧》首曝PV | 原爆点",
      "url": "https://www.bilibili.com/video/BV1Y11kzrEMd",
-     "hot": 4211967
+     "hot": 4379127
     },
     {
-     "title": "《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！",
-     "url": "https://www.bilibili.com/video/BV1FR1azREux",
-     "hot": 2390326
-    },
-    {
-     "title": "侯勇被罢免",
-     "url": "https://www.bilibili.com/video/BV1iLkCzgEh6",
-     "hot": 206234
+     "title": "挑战那些年我们拍过的写真，还记得当年这些风格吗？",
+     "url": "https://www.bilibili.com/video/BV1AikzzgE7J",
+     "hot": 399099
     },
     {
      "title": "【纪录片】人生一串 第四季 05 往事回味",
      "url": "https://www.bilibili.com/video/BV1tL1kzwEkx",
-     "hot": 757270
+     "hot": 831570
+    },
+    {
+     "title": "千年传承的刺客组织，练成子弹拐弯才毕业！脑洞大开的《通缉令》背后，连漫威都要谢谢他？",
+     "url": "https://www.bilibili.com/video/BV1MnkqzkEms",
+     "hot": 639046
     },
     {
      "title": "多 动 症 王 子",
      "url": "https://www.bilibili.com/video/BV1uQ1kzqESx",
-     "hot": 1692391
+     "hot": 2145049
+    },
+    {
+     "title": "巴铁憋笑上天，印度酸到破防！论文化，我们不输出，只溢出【毒舌的南瓜】",
+     "url": "https://www.bilibili.com/video/BV1VqkkzNECq",
+     "hot": 558926
+    },
+    {
+     "title": "世界线混乱  我大意了没有闪",
+     "url": "https://www.bilibili.com/video/BV1681kzQEh7",
+     "hot": 514900
     },
     {
      "title": "《底层代码の冲突》",
      "url": "https://www.bilibili.com/video/BV1rdkBzqEB9",
-     "hot": 857336
+     "hot": 1300003
     },
     {
-     "title": "超强AI大脑上车！汽车如何从看清世界，到看懂世界？",
-     "url": "https://www.bilibili.com/video/BV1MxkrzREd6",
-     "hot": 122059
-    },
-    {
-     "title": "异人之下游戏 | 联动PV | 中式异能宇宙",
-     "url": "https://www.bilibili.com/video/BV1pykCznEB7",
-     "hot": 315532
-    },
-    {
-     "title": "《我乘着风飞过来》素不相识的网友一人一句",
-     "url": "https://www.bilibili.com/video/BV1Mr1ezGEva",
-     "hot": 2027626
-    },
-    {
-     "title": "【九十九由基无伤宿傩】你喜欢什么样的女人？【B站AI创造公开赛】",
-     "url": "https://www.bilibili.com/video/BV1u91kzKEBj",
-     "hot": 447817
-    },
-    {
-     "title": "关于颜宁的论文数据问题，身份越特殊，越要说清楚！",
-     "url": "https://www.bilibili.com/video/BV1DKkyzNEfj",
-     "hot": 176679
+     "title": "买瓜剧组的日常",
+     "url": "https://www.bilibili.com/video/BV1czkzzMEip",
+     "hot": 332679
     },
     {
      "title": "特厨探店|这是天津第一饼？？",
      "url": "https://www.bilibili.com/video/BV1bf1vzUEZf",
-     "hot": 892518
+     "hot": 1040982
+    },
+    {
+     "title": "《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！",
+     "url": "https://www.bilibili.com/video/BV1FR1azREux",
+     "hot": 2419352
     }
    ]
   }
@@ -585,6 +585,16 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
+   "title": "四大证券报头版头条内容精华摘要_2026年12月4日_财经新闻",
+   "url": "https://finance.sina.com.cn/stock/y/2026-12-04/doc-inkaxhps9963603.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "12月4日隔夜要闻：美股涨跌不一 道指终结连续七日上涨势头 加密安全恐慌引发比特币大跌",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxafr1983855.shtml",
+   "source": "新浪科技"
+  },
+  {
    "title": "助力听障骑士公平友好就业 淘宝闪购无障碍沟通功能升级",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkawrrw8878908.shtml",
    "source": "新浪科技"
@@ -597,16 +607,6 @@ var WB_DATA = {
   {
    "title": "速卖通和比亚迪达成出海合作，将联手在英国销售汽车",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkawmkf0090590.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "八家科技巨头联合声明，事关后量子密码学",
-   "url": "https://finance.sina.com.cn/roll/2026-12-03/doc-inkawmix2153708.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "广州国际医药港健康方舟超充站正式上线，搭载5套华为720全液冷充电主机",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkawfaf0289646.shtml",
    "source": "新浪科技"
   }
  ]
