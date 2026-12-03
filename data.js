@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-03 12:06",
+ "updatedAt": "2026-12-03 23:15",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-03 12:07",
+   "updateTime": "2026-12-03 23:15",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
      "title": "《不完全燃烧》首曝PV | 原爆点",
      "url": "https://www.bilibili.com/video/BV1Y11kzrEMd",
-     "hot": 1202724
+     "hot": 4211967
     },
     {
-     "title": "试水伊莫的最佳实机——伊莫S2赛季「鸣海拾音」实机演示",
-     "url": "https://www.bilibili.com/video/BV1tPkBzVEYa",
-     "hot": 353564
+     "title": "《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！",
+     "url": "https://www.bilibili.com/video/BV1FR1azREux",
+     "hot": 2390326
     },
     {
-     "title": "循环歌单|【AIZO】|“【会议战争の小曲】”",
-     "url": "https://www.bilibili.com/video/BV1zJ1ez4Egt",
-     "hot": 700976
+     "title": "侯勇被罢免",
+     "url": "https://www.bilibili.com/video/BV1iLkCzgEh6",
+     "hot": 206234
+    },
+    {
+     "title": "【纪录片】人生一串 第四季 05 往事回味",
+     "url": "https://www.bilibili.com/video/BV1tL1kzwEkx",
+     "hot": 757270
+    },
+    {
+     "title": "多 动 症 王 子",
+     "url": "https://www.bilibili.com/video/BV1uQ1kzqESx",
+     "hot": 1692391
+    },
+    {
+     "title": "《底层代码の冲突》",
+     "url": "https://www.bilibili.com/video/BV1rdkBzqEB9",
+     "hot": 857336
+    },
+    {
+     "title": "超强AI大脑上车！汽车如何从看清世界，到看懂世界？",
+     "url": "https://www.bilibili.com/video/BV1MxkrzREd6",
+     "hot": 122059
+    },
+    {
+     "title": "异人之下游戏 | 联动PV | 中式异能宇宙",
+     "url": "https://www.bilibili.com/video/BV1pykCznEB7",
+     "hot": 315532
     },
     {
      "title": "《我乘着风飞过来》素不相识的网友一人一句",
      "url": "https://www.bilibili.com/video/BV1Mr1ezGEva",
-     "hot": 1223752
+     "hot": 2027626
     },
     {
-     "title": "摆摊卖烤冷面教程，演示一下我是怎么做的。",
-     "url": "https://www.bilibili.com/video/BV1FR1azREJk",
-     "hot": 1569241
+     "title": "【九十九由基无伤宿傩】你喜欢什么样的女人？【B站AI创造公开赛】",
+     "url": "https://www.bilibili.com/video/BV1u91kzKEBj",
+     "hot": 447817
     },
     {
-     "title": "今天吃梵高的蛋炒饭~~",
-     "url": "https://www.bilibili.com/video/BV1ZZ1azQEkJ",
-     "hot": 1723034
+     "title": "关于颜宁的论文数据问题，身份越特殊，越要说清楚！",
+     "url": "https://www.bilibili.com/video/BV1DKkyzNEfj",
+     "hot": 176679
     },
     {
-     "title": "女儿被爸爸打扮成了那个年代的“非主流”",
-     "url": "https://www.bilibili.com/video/BV1XP1kzzE8q",
-     "hot": 1110159
-    },
-    {
-     "title": "电脑界古筝计划，启动！",
-     "url": "https://www.bilibili.com/video/BV15c1QzYE3t",
-     "hot": 799902
-    },
-    {
-     "title": "DMSO为什么总是除不掉?",
-     "url": "https://www.bilibili.com/video/BV1es1RzCEHr",
-     "hot": 1358849
-    },
-    {
-     "title": "【明日方舟】莫菲丝实战测评：实力为真神已至！至此明日方舟迎来了它最高的山，向下俯瞰众人吧，这是属于你的王朝！强烈推荐抽取！",
-     "url": "https://www.bilibili.com/video/BV1tBkezYELo",
-     "hot": 460703
-    },
-    {
-     "title": "探索女coser的家 作弊道具到底能有多离谱！",
-     "url": "https://www.bilibili.com/video/BV1jr1kz5Ee4",
-     "hot": 577027
-    },
-    {
-     "title": "李白：62年酸爽人生，留下近1000首诗词，里面居然隐藏了3条对职场人的建议？",
-     "url": "https://www.bilibili.com/video/BV12CyUzVEBP",
-     "hot": 997337
+     "title": "特厨探店|这是天津第一饼？？",
+     "url": "https://www.bilibili.com/video/BV1bf1vzUEZf",
+     "hot": 892518
     }
    ]
   }
@@ -552,6 +552,11 @@ var WB_DATA = {
   {
    "title": "黄仁勋意外现身英伟达GTC大会！自嘲“消失”两周",
    "url": "https://finance.sina.com.cn/stock/t/2026-12-03/doc-inkausyt2368214.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "杨元庆刊发长文展望2027 AI趋势",
+   "url": "https://finance.sina.com.cn/roll/2026-12-03/doc-inkavunm0399093.shtml",
    "source": "新浪科技"
   },
   {
@@ -580,33 +585,28 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "蔚来秦力洪：全新ET5T将于2026 NIO Day开启预定，3月开启试驾，4月正式交付",
-   "url": "https://finance.sina.com.cn/china/gncj/2026-12-03/doc-inkavqek9044709.shtml",
+   "title": "助力听障骑士公平友好就业 淘宝闪购无障碍沟通功能升级",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkawrrw8878908.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "对话元禾原点创始管理合伙人费建江：专注“让GPU跑起来”的关键节点",
-   "url": "https://finance.sina.com.cn/roll/2026-12-03/doc-inkavqee6349839.shtml",
+   "title": "民主党参议员沃伦：英伟达或许应该被拆分",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkawmix2211675.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "OPPO与阿里巴巴深化AI战略合作，小布助手已支持调用支付宝200项服务",
-   "url": "https://finance.sina.com.cn/roll/2026-12-03/doc-inkavqep0415311.shtml",
+   "title": "速卖通和比亚迪达成出海合作，将联手在英国销售汽车",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkawmkf0090590.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "杨元庆发文：衡量智能效率，关键要看有效任务综合成本、实际价值",
-   "url": "https://finance.sina.com.cn/roll/2026-12-03/doc-inkaviwm2354989.shtml",
+   "title": "八家科技巨头联合声明，事关后量子密码学",
+   "url": "https://finance.sina.com.cn/roll/2026-12-03/doc-inkawmix2153708.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "打完学校自动弹出贵阳？IOS输入法被指文字恐怖谷，客服回应称是因为“iCloud服务器在贵州”",
-   "url": "https://finance.sina.com.cn/roll/2026-12-03/doc-inkaviwn9131113.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "同行纷纷破发、瑶芯微逆市闯关港股 毛利率已不足3% 芯联集成采购占比高达九成、子公司还是最大客户",
-   "url": "https://finance.sina.com.cn/stock/observe/2026-12-03/doc-inkaviwn9115641.shtml",
+   "title": "广州国际医药港健康方舟超充站正式上线，搭载5套华为720全液冷充电主机",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkawfaf0289646.shtml",
    "source": "新浪科技"
   }
  ]
