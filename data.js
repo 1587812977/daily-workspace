@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-04 13:26",
+ "updatedAt": "2026-12-04 20:34",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-04 13:26",
+   "updateTime": "2026-12-04 20:34",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "《鸣潮》特别影像记录 | 联邦旧事",
-     "url": "https://www.bilibili.com/video/BV1t5kHzhEGx",
-     "hot": 401559
+     "title": "用抽纸盒做的遥控船，把自己逗乐了",
+     "url": "https://www.bilibili.com/video/BV1GEkrz8EJo",
+     "hot": 863584
+    },
+    {
+     "title": "【三国杀】魔曹植武将PV：何虑人世难知我，霄归再作白马篇！",
+     "url": "https://www.bilibili.com/video/BV1Up1vzVExp",
+     "hot": 916450
     },
     {
      "title": "《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！",
      "url": "https://www.bilibili.com/video/BV1FR1azREux",
-     "hot": 3441543
+     "hot": 4724278
+    },
+    {
+     "title": "【独家】《罗小黑战记》第46话 叮铃当啷噼里啪啦咚锵【10月国创】",
+     "url": "https://www.bilibili.com/video/BV1zukCz5EBX",
+     "hot": 2526321
     },
     {
      "title": "买瓜剧组的日常",
      "url": "https://www.bilibili.com/video/BV1czkzzMEip",
-     "hot": 941435
+     "hot": 1449621
     },
     {
-     "title": "【纪录片】人生一串 第四季 05 往事回味",
-     "url": "https://www.bilibili.com/video/BV1tL1kzwEkx",
-     "hot": 933794
+     "title": "【105分钟/MC大电影】在一个区块生存3000天后，它变成了....",
+     "url": "https://www.bilibili.com/video/BV1XTk2zGEL3",
+     "hot": 389146
     },
     {
-     "title": "即使只是感觉，也要义无反顾",
-     "url": "https://www.bilibili.com/video/BV1SGkyzcEZN",
-     "hot": 425875
+     "title": "《鸣潮》特别影像记录 | 联邦旧事",
+     "url": "https://www.bilibili.com/video/BV1t5kHzhEGx",
+     "hot": 970206
     },
     {
-     "title": "【BLG】Viper·新的约定",
-     "url": "https://www.bilibili.com/video/BV1mgkkz9EgY",
-     "hot": 1380736
+     "title": "在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】",
+     "url": "https://www.bilibili.com/video/BV1gYkpzME33",
+     "hot": 45465
+    },
+    {
+     "title": "【去你的岛】我们总会和好的",
+     "url": "https://www.bilibili.com/video/BV18R1YzCEjA",
+     "hot": 375623
     },
     {
      "title": "《底层代码の冲突》",
      "url": "https://www.bilibili.com/video/BV1rdkBzqEB9",
-     "hot": 2108411
+     "hot": 2916996
     },
     {
-     "title": "挑战那些年我们拍过的写真，还记得当年这些风格吗？",
-     "url": "https://www.bilibili.com/video/BV1AikzzgE7J",
-     "hot": 972349
+     "title": "【某幻】《隐藏真探》再返民国，活下去！",
+     "url": "https://www.bilibili.com/video/BV1Qx1rzvEK8",
+     "hot": 1098871
     },
     {
-     "title": "《背对背哈气》",
-     "url": "https://www.bilibili.com/video/BV1wg1CzsEBu",
-     "hot": 881777
-    },
-    {
-     "title": "巴铁憋笑上天，印度酸到破防！论文化，我们不输出，只溢出【毒舌的南瓜】",
-     "url": "https://www.bilibili.com/video/BV1VqkkzNECq",
-     "hot": 1048891
-    },
-    {
-     "title": "多 动 症 王 子",
-     "url": "https://www.bilibili.com/video/BV1uQ1kzqESx",
-     "hot": 2610526
-    },
-    {
-     "title": "《不完全燃烧》首曝PV | 原爆点",
-     "url": "https://www.bilibili.com/video/BV1Y11kzrEMd",
-     "hot": 5091605
+     "title": "带着2026年的AI回到2008，它帮我抓到凶手之后，开始查我",
+     "url": "https://www.bilibili.com/video/BV1H6krzLEXo",
+     "hot": 662145
     }
    ]
   }
@@ -575,38 +575,38 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
+   "title": "“千问大小姐”意外爆火，一条视频下留言过万，官方被催上线",
+   "url": "http://client.sina.com.cn/pmnews/2026-12-04/doc-inkaycth9868189.shtml",
+   "source": "新浪科技"
+  },
+  {
    "title": "特斯拉股东大会上，马斯克只字未提与SpaceX合并事宜",
    "url": "https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkaxnvs9679521.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "广告投到了古迹黄鹤楼上？伊利巨幅投影惹争议，网友：太丑了",
-   "url": "https://finance.sina.com.cn/tob/2026-12-04/doc-inkaxxmn9644162.shtml",
+   "title": "特斯拉推送OTA更新，核心升级为“特斯拉辅助驾驶”，强调属于L2级组合驾驶辅助",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkayqim5136917.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "阿里巴巴：向全球科学家开放“百慕大”科研大模型服务",
-   "url": "https://finance.sina.com.cn/tob/2026-12-04/doc-inkaxxmr5781509.shtml",
+   "title": "九阳股份回应太空业务布局：没有将家用豆浆机应用于空间站计划",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkayqiq8672784.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "子公司被暂停全军物资采购资格，顺丰回应：已即时成立专项工作组，积极主动对接相关部门",
-   "url": "https://finance.sina.com.cn/tob/2026-12-04/doc-inkaxtcq9735051.shtml",
+   "title": "Google推出新一代医疗开源大模型Med Gemma 2",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkayqiq8672294.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "招银国际资本总经理周可祥：创新药行业呈K型分化，退出逻辑从估值讲故事转向商业兑现",
-   "url": "https://finance.sina.com.cn/tob/2026-12-04/doc-inkaxtcv2639779.shtml",
+   "title": "发力自研高端机床十几年，董明珠从皱眉到自豪",
+   "url": "https://finance.sina.com.cn/roll/2026-12-04/doc-inkayizr2008965.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "MiniMax M4模型发布：能充分利用阿里、华为超节点，每百万 Token 输入 5 元",
-   "url": "https://finance.sina.com.cn/tob/2026-12-04/doc-inkaxtct5836261.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "极兔速递亮相第20届深圳物博会：全球物流履约方案引多国客户关注",
-   "url": "https://finance.sina.com.cn/tech/it/2026-12-04/doc-inkaxtct5833039.shtml",
+   "title": "九阳股份回应“收购腾讯阿里”传闻，股价连续多日下跌",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkayizu5534721.shtml",
    "source": "新浪科技"
   }
  ]
