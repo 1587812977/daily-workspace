@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-04 20:34",
+ "updatedAt": "2026-12-05 05:06",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-04 20:34",
+   "updateTime": "2026-12-05 05:07",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "用抽纸盒做的遥控船，把自己逗乐了",
-     "url": "https://www.bilibili.com/video/BV1GEkrz8EJo",
-     "hot": 863584
+     "title": "《原神》7.3版本PV：「她所眷爱的世界」",
+     "url": "https://www.bilibili.com/video/BV1eTkxzQEo7",
+     "hot": 1957546
     },
     {
-     "title": "【三国杀】魔曹植武将PV：何虑人世难知我，霄归再作白马篇！",
-     "url": "https://www.bilibili.com/video/BV1Up1vzVExp",
-     "hot": 916450
-    },
-    {
-     "title": "《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！",
-     "url": "https://www.bilibili.com/video/BV1FR1azREux",
-     "hot": 4724278
-    },
-    {
-     "title": "【独家】《罗小黑战记》第46话 叮铃当啷噼里啪啦咚锵【10月国创】",
-     "url": "https://www.bilibili.com/video/BV1zukCz5EBX",
-     "hot": 2526321
-    },
-    {
-     "title": "买瓜剧组的日常",
-     "url": "https://www.bilibili.com/video/BV1czkzzMEip",
-     "hot": 1449621
+     "title": "【虎纹章鱼】哈基米音乐官方实录来啦！！",
+     "url": "https://www.bilibili.com/video/BV1mVkyz8EvQ",
+     "hot": 1045991
     },
     {
      "title": "【105分钟/MC大电影】在一个区块生存3000天后，它变成了....",
      "url": "https://www.bilibili.com/video/BV1XTk2zGEL3",
-     "hot": 389146
+     "hot": 818584
     },
     {
-     "title": "《鸣潮》特别影像记录 | 联邦旧事",
-     "url": "https://www.bilibili.com/video/BV1t5kHzhEGx",
-     "hot": 970206
+     "title": "【独家】《罗小黑战记》第46话 叮铃当啷噼里啪啦咚锵【10月国创】",
+     "url": "https://www.bilibili.com/video/BV1zukCz5EBX",
+     "hot": 3384930
+    },
+    {
+     "title": "用抽纸盒做的遥控船，把自己逗乐了",
+     "url": "https://www.bilibili.com/video/BV1GEkrz8EJo",
+     "hot": 2603478
+    },
+    {
+     "title": "《原神》7.3版本「她所眷爱的世界」前瞻特别节目",
+     "url": "https://www.bilibili.com/video/BV1X4kpz3EHV",
+     "hot": 833970
+    },
+    {
+     "title": "【婚礼TV】不是！你真的懂结婚吗？？？",
+     "url": "https://www.bilibili.com/video/BV1nbkWzfEZ9",
+     "hot": 676203
+    },
+    {
+     "title": "觉醒了前世记忆",
+     "url": "https://www.bilibili.com/video/BV1hJ1vzjEs9",
+     "hot": 2372774
+    },
+    {
+     "title": "《神界》狱告",
+     "url": "https://www.bilibili.com/video/BV1zcktzeED2",
+     "hot": 182724
+    },
+    {
+     "title": "全球怎么同时陷入国债危机了？",
+     "url": "https://www.bilibili.com/video/BV1SVkHzwEPF",
+     "hot": 479543
+    },
+    {
+     "title": "“绝境之下，放手一搏方有一线生机.”【M3-降调】【龙场悟道の小曲】",
+     "url": "https://www.bilibili.com/video/BV1EJ1ez4E5G",
+     "hot": 1935244
     },
     {
      "title": "在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】",
      "url": "https://www.bilibili.com/video/BV1gYkpzME33",
-     "hot": 45465
-    },
-    {
-     "title": "【去你的岛】我们总会和好的",
-     "url": "https://www.bilibili.com/video/BV18R1YzCEjA",
-     "hot": 375623
-    },
-    {
-     "title": "《底层代码の冲突》",
-     "url": "https://www.bilibili.com/video/BV1rdkBzqEB9",
-     "hot": 2916996
-    },
-    {
-     "title": "【某幻】《隐藏真探》再返民国，活下去！",
-     "url": "https://www.bilibili.com/video/BV1Qx1rzvEK8",
-     "hot": 1098871
-    },
-    {
-     "title": "带着2026年的AI回到2008，它帮我抓到凶手之后，开始查我",
-     "url": "https://www.bilibili.com/video/BV1H6krzLEXo",
-     "hot": 662145
+     "hot": 118957
     }
    ]
   }
@@ -585,28 +585,28 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "特斯拉推送OTA更新，核心升级为“特斯拉辅助驾驶”，强调属于L2级组合驾驶辅助",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkayqim5136917.shtml",
+   "title": "Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8473593.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "九阳股份回应太空业务布局：没有将家用豆浆机应用于空间站计划",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkayqiq8672784.shtml",
+   "title": "OpenAI 要求员工在IPO前将营收作为“北极星”指标",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffk5248828.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "Google推出新一代医疗开源大模型Med Gemma 2",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkayqiq8672294.shtml",
+   "title": "OpenAI营收据报落后内部目标约20% 全球AI概念股遭抛售",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayyxq2047920.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "发力自研高端机床十几年，董明珠从皱眉到自豪",
-   "url": "https://finance.sina.com.cn/roll/2026-12-04/doc-inkayizr2008965.shtml",
+   "title": "日均质检28万单 抖音电商质检中心服务升级",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkayurs2174213.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "九阳股份回应“收购腾讯阿里”传闻，股价连续多日下跌",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkayizu5534721.shtml",
+   "title": "“蒸馏会带来长期问题”，朱文佳分享字节AI探索与思考",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkayurq5425882.shtml",
    "source": "新浪科技"
   }
  ]
