@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-05 13:42",
+ "updatedAt": "2026-12-05 21:37",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-05 13:42",
+   "updateTime": "2026-12-05 21:37",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "《绝区零》挽昼高光展示 | 以『挽昼』之名",
-     "url": "https://www.bilibili.com/video/BV1zDkaz2Eyc",
-     "hot": 143851
+     "title": "《仙剑奇侠传四：重制》——浮生万象",
+     "url": "https://www.bilibili.com/video/BV1w3kszwEP1",
+     "hot": 708780
     },
     {
-     "title": "直播回顾 | 年度前瞻·破界发布会",
-     "url": "https://www.bilibili.com/video/BV1saktzVEHi",
-     "hot": 293522
+     "title": "我确实拿这卡没办法【水无月菌】",
+     "url": "https://www.bilibili.com/video/BV156kYzVEqB",
+     "hot": 282325
     },
     {
-     "title": "【胀相无伤宿傩】看好了，这就是你们的大哥！",
-     "url": "https://www.bilibili.com/video/BV1t7kWzTEGk",
-     "hot": 44192
+     "title": "阿文，此情定当海枯石烂！",
+     "url": "https://www.bilibili.com/video/BV1BDkrzBE54",
+     "hot": 675560
     },
     {
      "title": "【独家】《凡人修仙传之慕兰之战》第27集【总第203集】",
      "url": "https://www.bilibili.com/video/BV1Wgk4zzEPZ",
-     "hot": 1836941
+     "hot": 3885161
     },
     {
-     "title": "嵌 套 机 枪",
-     "url": "https://www.bilibili.com/video/BV147kWzTEkh",
-     "hot": 1362247
+     "title": "mj蜘蛛侠电影院，票价很值，爱人单元剧",
+     "url": "https://www.bilibili.com/video/BV1TgkkzREdx",
+     "hot": 996540
     },
     {
-     "title": "【mj】DC班拓展包：扎啤死劫",
-     "url": "https://www.bilibili.com/video/BV1tfk2zqE8T",
-     "hot": 513349
+     "title": "你的宠物可能早已经被替换了！小心伪生物！",
+     "url": "https://www.bilibili.com/video/BV188kazcENK",
+     "hot": 466399
     },
     {
-     "title": "一年一次，墨西哥人为什么在墓地过节？",
-     "url": "https://www.bilibili.com/video/BV1bLkWzBEx3",
-     "hot": 1132405
-    },
-    {
-     "title": "咱今天一定要死一个吗？",
-     "url": "https://www.bilibili.com/video/BV1GSkWzLECs",
-     "hot": 108711
+     "title": "广东烧鹅“发射成功”",
+     "url": "https://www.bilibili.com/video/BV1Pz1DzUEe2",
+     "hot": 2267778
     },
     {
      "title": "【纪录片】守护解放西·传承季 第3集 停！越界了",
      "url": "https://www.bilibili.com/video/BV1awkHzzE9Y",
-     "hot": 1500182
+     "hot": 1910312
     },
     {
-     "title": "【独家】《罗小黑战记》第46话 叮铃当啷噼里啪啦咚锵【10月国创】",
-     "url": "https://www.bilibili.com/video/BV1zukCz5EBX",
-     "hot": 4047080
-    },
-    {
-     "title": "《原神》7.3版本PV：「她所眷爱的世界」",
-     "url": "https://www.bilibili.com/video/BV1eTkxzQEo7",
-     "hot": 2838353
+     "title": "灭霸这个臭校尉，打个三国杀口糊一整把（2）",
+     "url": "https://www.bilibili.com/video/BV1Sjkxz1EGt",
+     "hot": 495457
     },
     {
      "title": "全网首发《雨爱》活司凤版⚡现代最燃vs史上最燃⚡【新宿决战完整版】",
      "url": "https://www.bilibili.com/video/BV1hjkxz1E4x",
-     "hot": 346199
+     "hot": 894036
+    },
+    {
+     "title": "喂刚刚你有在偷看罢！2027年1月新番导视【泛式】",
+     "url": "https://www.bilibili.com/video/BV1VykYz6ETq",
+     "hot": 229071
+    },
+    {
+     "title": "嵌 套 机 枪",
+     "url": "https://www.bilibili.com/video/BV147kWzTEkh",
+     "hot": 2445880
     }
    ]
   }
@@ -585,28 +585,28 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "消息称Bally清空总部员工将转型授权模式|贵圈",
-   "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkcaakt4728095.shtml",
+   "title": "姚安娜一袭白裙现身鸿蒙星光盛典，献唱《小美满》",
+   "url": "https://finance.sina.com.cn/tech/it/2026-12-05/doc-inkcaxqq4711387.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "饶毅质疑颜宁：论文出现不可解释的问题，可请委员会调查",
-   "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkazwca5042466.shtml",
+   "title": "钉钉爆料：鸿蒙工作人员用筋膜枪按屏幕，帮助处理BUG",
+   "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkcaths4800861.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8473593.shtml",
+   "title": "鸿蒙星光盛典举行，余承东致谢合作伙伴",
+   "url": "https://finance.sina.com.cn/china/gncj/2026-12-05/doc-inkcatih1540900.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "OpenAI 要求员工在IPO前将营收作为“北极星”指标",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffk5248828.shtml",
+   "title": "把求职学生邮件嘲讽为“扶贫中”，VOGUE 官方通报：涉事编辑已离职",
+   "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkcanyp4706834.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "OpenAI营收据报落后内部目标约20% 全球AI概念股遭抛售",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayyxq2047920.shtml",
+   "title": "礼来中国：口服GLP-1减重药物穆优达获批上市，首批药品即日开售",
+   "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkcanys8075505.shtml",
    "source": "新浪科技"
   }
  ]
