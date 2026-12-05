@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-05 21:37",
+ "updatedAt": "2026-12-06 04:48",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-05 21:37",
+   "updateTime": "2026-12-06 04:48",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "《仙剑奇侠传四：重制》——浮生万象",
-     "url": "https://www.bilibili.com/video/BV1w3kszwEP1",
-     "hot": 708780
+     "title": "带着2026年的AI穿越回2008，它能帮我抓到凶手吗",
+     "url": "https://www.bilibili.com/video/BV1hMkWzVEXW",
+     "hot": 570390
     },
     {
      "title": "我确实拿这卡没办法【水无月菌】",
      "url": "https://www.bilibili.com/video/BV156kYzVEqB",
-     "hot": 282325
+     "hot": 684743
     },
     {
-     "title": "阿文，此情定当海枯石烂！",
-     "url": "https://www.bilibili.com/video/BV1BDkrzBE54",
-     "hot": 675560
+     "title": "#手工制作绘本 我的第四本《狼笑了》 #改编 #寓言故事 #原创绘画 #生命是什么",
+     "url": "https://www.bilibili.com/video/BV1GmkWz1EAQ",
+     "hot": 276459
     },
     {
      "title": "【独家】《凡人修仙传之慕兰之战》第27集【总第203集】",
      "url": "https://www.bilibili.com/video/BV1Wgk4zzEPZ",
-     "hot": 3885161
+     "hot": 4546793
     },
     {
-     "title": "mj蜘蛛侠电影院，票价很值，爱人单元剧",
-     "url": "https://www.bilibili.com/video/BV1TgkkzREdx",
-     "hot": 996540
+     "title": "怪物虽然瞎，但是它跑得快！很快！怪物：耳朵也灵。",
+     "url": "https://www.bilibili.com/video/BV1Trksz6E3D",
+     "hot": 1140264
     },
     {
-     "title": "你的宠物可能早已经被替换了！小心伪生物！",
-     "url": "https://www.bilibili.com/video/BV188kazcENK",
-     "hot": 466399
+     "title": "「神圣的誓约」——《少女前线2：追放》莉丝贝特角色PV公开",
+     "url": "https://www.bilibili.com/video/BV177kpzEEGN",
+     "hot": 422333
     },
     {
-     "title": "广东烧鹅“发射成功”",
-     "url": "https://www.bilibili.com/video/BV1Pz1DzUEe2",
-     "hot": 2267778
+     "title": "《临阵突破》",
+     "url": "https://www.bilibili.com/video/BV1qSk8zzE4U",
+     "hot": 785071
+    },
+    {
+     "title": "上线就送十连抽",
+     "url": "https://www.bilibili.com/video/BV1gLkWzzETx",
+     "hot": 821519
     },
     {
      "title": "【纪录片】守护解放西·传承季 第3集 停！越界了",
      "url": "https://www.bilibili.com/video/BV1awkHzzE9Y",
-     "hot": 1910312
+     "hot": 2037142
     },
     {
      "title": "灭霸这个臭校尉，打个三国杀口糊一整把（2）",
      "url": "https://www.bilibili.com/video/BV1Sjkxz1EGt",
-     "hot": 495457
+     "hot": 877816
     },
     {
-     "title": "全网首发《雨爱》活司凤版⚡现代最燃vs史上最燃⚡【新宿决战完整版】",
-     "url": "https://www.bilibili.com/video/BV1hjkxz1E4x",
-     "hot": 894036
+     "title": "【胀相无伤宿傩】看好了，这就是你们的大哥！【B站AI创造公开赛】",
+     "url": "https://www.bilibili.com/video/BV1t7kWzTEGk",
+     "hot": 226145
     },
     {
-     "title": "喂刚刚你有在偷看罢！2027年1月新番导视【泛式】",
-     "url": "https://www.bilibili.com/video/BV1VykYz6ETq",
-     "hot": 229071
-    },
-    {
-     "title": "嵌 套 机 枪",
-     "url": "https://www.bilibili.com/video/BV147kWzTEkh",
-     "hot": 2445880
+     "title": "历史总会在意想不到的地方，肘击你。",
+     "url": "https://www.bilibili.com/video/BV1zUknzEEY4",
+     "hot": 527839
     }
    ]
   }
@@ -585,28 +585,28 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
+   "title": "埃里克·特朗普加入纽约一家专注特殊机会投资的对冲基金",
+   "url": "https://finance.sina.com.cn/7x24/2026-12-05/doc-inkcccxc8106482.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "卡塔尔能源部长：霍尔木兹海峡中断已使卡塔尔损失“数十亿又数十亿美元”",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaxqn7948054.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "AI正在改变劳动力市场 即使它并未消灭工作岗位",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaxrf8191420.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "美国国务院新设护照办事处",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaxqq4723607.shtml",
+   "source": "新浪科技"
+  },
+  {
    "title": "姚安娜一袭白裙现身鸿蒙星光盛典，献唱《小美满》",
    "url": "https://finance.sina.com.cn/tech/it/2026-12-05/doc-inkcaxqq4711387.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "钉钉爆料：鸿蒙工作人员用筋膜枪按屏幕，帮助处理BUG",
-   "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkcaths4800861.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "鸿蒙星光盛典举行，余承东致谢合作伙伴",
-   "url": "https://finance.sina.com.cn/china/gncj/2026-12-05/doc-inkcatih1540900.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "把求职学生邮件嘲讽为“扶贫中”，VOGUE 官方通报：涉事编辑已离职",
-   "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkcanyp4706834.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "礼来中国：口服GLP-1减重药物穆优达获批上市，首批药品即日开售",
-   "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkcanys8075505.shtml",
    "source": "新浪科技"
   }
  ]
