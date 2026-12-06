@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-06 21:49",
+ "updatedAt": "2026-12-07 04:50",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-06 21:49",
+   "updateTime": "2026-12-07 04:50",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
      "title": "网络热传生物鉴定 第66期",
      "url": "https://www.bilibili.com/video/BV1sF1rzWERJ",
-     "hot": 765640
+     "hot": 1441382
     },
     {
-     "title": "大牙|| 肖四马原分析题精讲带背，一听你就会！",
-     "url": "https://www.bilibili.com/video/BV1vHCMzGE8P",
-     "hot": 204759
+     "title": "白墙的反光有 20000 尼特，而最亮的屏幕只有……",
+     "url": "https://www.bilibili.com/video/BV1rpCAzTECz",
+     "hot": 951316
     },
     {
-     "title": "《仙剑奇侠传四：重制》——浮生万象",
-     "url": "https://www.bilibili.com/video/BV1w3kszwEP1",
-     "hot": 1948651
+     "title": "男人减速带之深度清洁解压专场",
+     "url": "https://www.bilibili.com/video/BV1CkknzpE4t",
+     "hot": 1472025
     },
     {
      "title": "【独家】牧神记 第112集 陷阱",
      "url": "https://www.bilibili.com/video/BV1B3kazVEEx",
-     "hot": 1884070
+     "hot": 2163733
+    },
+    {
+     "title": "人民的40K——奸奇篇",
+     "url": "https://www.bilibili.com/video/BV1bWCwz2ENy",
+     "hot": 547791
     },
     {
      "title": "盯着也能被偷光？小偷到底是怎么得手的？",
      "url": "https://www.bilibili.com/video/BV12FCMz4EsD",
-     "hot": 1082309
+     "hot": 1514101
     },
     {
-     "title": "当山东话说唱遇到山东炒鸡——《勾芡的炒鸡》【新世代音乐人】",
-     "url": "https://www.bilibili.com/video/BV1nkCwzeE8W",
-     "hot": 1106728
+     "title": "#手工制作绘本 我的第四本《狼笑了》 #改编 #寓言故事 #原创绘画 #生命是什么",
+     "url": "https://www.bilibili.com/video/BV1GmkWz1EAQ",
+     "hot": 1818544
     },
     {
-     "title": "告诉两个豆包对面是假豆包，看谁能最先拆穿对方",
-     "url": "https://www.bilibili.com/video/BV1YF1QzPEQv",
-     "hot": 3941482
+     "title": "带着2026年的AI穿越回2008，它能帮我抓到凶手吗",
+     "url": "https://www.bilibili.com/video/BV1hMkWzVEXW",
+     "hot": 2173486
     },
     {
-     "title": "我发明了足以改变FPS历史的新式双拉技巧【Y轴双拉】",
-     "url": "https://www.bilibili.com/video/BV1uNkhzbEDv",
-     "hot": 985756
-    },
-    {
-     "title": "苦力怕追逐战",
-     "url": "https://www.bilibili.com/video/BV1cskhz1En4",
-     "hot": 446698
+     "title": "新工作室搬迁首单！手搓全球限量版黄金 5090，结尾炸了！",
+     "url": "https://www.bilibili.com/video/BV1VyCTzBEsH",
+     "hot": 577023
     },
     {
      "title": "【独家】《灵笼:落子无悔》前瞻PV",
      "url": "https://www.bilibili.com/video/BV11k1CzaEBZ",
-     "hot": 1740243
+     "hot": 1952501
     },
     {
-     "title": "我去了趟琉球，怎么到处都是汉字啊？？",
-     "url": "https://www.bilibili.com/video/BV1ezkhzKECA",
-     "hot": 1619686
+     "title": "【剧情】洛基 第一季（2021）01【汤姆·希德勒斯顿 / 索菲娅·迪·马蒂诺】",
+     "url": "https://www.bilibili.com/video/BV1cm18zQEHL",
+     "hot": 346072
     },
     {
-     "title": "【TF家族练习生】【TF家族练习生】《成长档案NO.1108-归去来信》陈思罕生日纪录片",
-     "url": "https://www.bilibili.com/video/BV1TxC3zMEnt",
-     "hot": 91645
+     "title": "【本家投稿】幽灵列车 (Ghost Train) / 初音ミク・重音テト",
+     "url": "https://www.bilibili.com/video/BV1gukYzeEaa",
+     "hot": 660568
     }
    ]
   }
@@ -585,6 +585,16 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
+   "title": "美国证交所开始23/5交易，向近乎连续的股票市场更进一步",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcfhvn3861301.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "观点：Anthropic IPO对AI交易真正意味着什么",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcfhvk7080446.shtml",
+   "source": "新浪科技"
+  },
+  {
    "title": "张朝阳：AI大模型投资回报仍待验证  真人账号仍是核心",
    "url": "https://finance.sina.com.cn/roll/2026-12-06/doc-inkcfapn7146603.shtml",
    "source": "新浪科技"
@@ -597,16 +607,6 @@ var WB_DATA = {
   {
    "title": "摩尔线程：S5000实现2万卡交付、相应集群已点亮",
    "url": "https://finance.sina.com.cn/roll/2026-12-06/doc-inkcfaqf7482271.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "MiniMax创始人闫俊杰：过去一年构建了80%的基建，M4“国内最好”但只做到了50分",
-   "url": "https://finance.sina.com.cn/roll/2026-12-06/doc-inkcewfm3984391.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "古茗回应“买一送一活动小程序卡死”：今年消费者热情更高，参与人多",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-06/doc-inkcerxs7253164.shtml",
    "source": "新浪科技"
   }
  ]
