@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-06 13:26",
+ "updatedAt": "2026-12-06 21:49",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-06 13:26",
+   "updateTime": "2026-12-06 21:49",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "【AI娘在大学】5~8集合集篇",
-     "url": "https://www.bilibili.com/video/BV1yokhzXEdz",
-     "hot": 1094769
+     "title": "网络热传生物鉴定 第66期",
+     "url": "https://www.bilibili.com/video/BV1sF1rzWERJ",
+     "hot": 765640
     },
     {
-     "title": "张开翅膀守护你——「同行伊莫」冰海翼",
-     "url": "https://www.bilibili.com/video/BV1CRCcziEEo",
-     "hot": 516417
+     "title": "大牙|| 肖四马原分析题精讲带背，一听你就会！",
+     "url": "https://www.bilibili.com/video/BV1vHCMzGE8P",
+     "hot": 204759
     },
     {
-     "title": "《白银之城》「代号：贪渎之屋」宣传PV | 贪渎之约",
-     "url": "https://www.bilibili.com/video/BV1VdCwzREEU",
-     "hot": 492938
+     "title": "《仙剑奇侠传四：重制》——浮生万象",
+     "url": "https://www.bilibili.com/video/BV1w3kszwEP1",
+     "hot": 1948651
     },
     {
      "title": "【独家】牧神记 第112集 陷阱",
      "url": "https://www.bilibili.com/video/BV1B3kazVEEx",
-     "hot": 663535
-    },
-    {
-     "title": "《白银之城》公测前瞻特别节目回顾",
-     "url": "https://www.bilibili.com/video/BV1A1kpzFEUC",
-     "hot": 1159759
-    },
-    {
-     "title": "#手工制作绘本 我的第四本《狼笑了》 #改编 #寓言故事 #原创绘画 #生命是什么",
-     "url": "https://www.bilibili.com/video/BV1GmkWz1EAQ",
-     "hot": 1136549
-    },
-    {
-     "title": "《G T A : 上 海》",
-     "url": "https://www.bilibili.com/video/BV1VwkYzuEnY",
-     "hot": 1686610
-    },
-    {
-     "title": "【战双帕弥什】「愿你生于明日」版本PV",
-     "url": "https://www.bilibili.com/video/BV1wg1CzsEAV",
-     "hot": 624549
-    },
-    {
-     "title": "我去了趟琉球，怎么到处都是汉字啊？？",
-     "url": "https://www.bilibili.com/video/BV1ezkhzKECA",
-     "hot": 818181
-    },
-    {
-     "title": "【独家】《灵笼:落子无悔》前瞻PV",
-     "url": "https://www.bilibili.com/video/BV11k1CzaEBZ",
-     "hot": 1237019
-    },
-    {
-     "title": "【难绷世界】2：专心“架狙”的骷髅",
-     "url": "https://www.bilibili.com/video/BV1Nrkaz9ETQ",
-     "hot": 1098106
+     "hot": 1884070
     },
     {
      "title": "盯着也能被偷光？小偷到底是怎么得手的？",
      "url": "https://www.bilibili.com/video/BV12FCMz4EsD",
-     "hot": 176988
+     "hot": 1082309
+    },
+    {
+     "title": "当山东话说唱遇到山东炒鸡——《勾芡的炒鸡》【新世代音乐人】",
+     "url": "https://www.bilibili.com/video/BV1nkCwzeE8W",
+     "hot": 1106728
+    },
+    {
+     "title": "告诉两个豆包对面是假豆包，看谁能最先拆穿对方",
+     "url": "https://www.bilibili.com/video/BV1YF1QzPEQv",
+     "hot": 3941482
+    },
+    {
+     "title": "我发明了足以改变FPS历史的新式双拉技巧【Y轴双拉】",
+     "url": "https://www.bilibili.com/video/BV1uNkhzbEDv",
+     "hot": 985756
+    },
+    {
+     "title": "苦力怕追逐战",
+     "url": "https://www.bilibili.com/video/BV1cskhz1En4",
+     "hot": 446698
+    },
+    {
+     "title": "【独家】《灵笼:落子无悔》前瞻PV",
+     "url": "https://www.bilibili.com/video/BV11k1CzaEBZ",
+     "hot": 1740243
+    },
+    {
+     "title": "我去了趟琉球，怎么到处都是汉字啊？？",
+     "url": "https://www.bilibili.com/video/BV1ezkhzKECA",
+     "hot": 1619686
+    },
+    {
+     "title": "【TF家族练习生】【TF家族练习生】《成长档案NO.1108-归去来信》陈思罕生日纪录片",
+     "url": "https://www.bilibili.com/video/BV1TxC3zMEnt",
+     "hot": 91645
     }
    ]
   }
@@ -585,28 +585,28 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "2026人形机器人与具身智能实景实训挑战赛开幕，13个赛项100余支队伍参赛",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-06/doc-inkcefiy4236888.shtml",
+   "title": "张朝阳：AI大模型投资回报仍待验证  真人账号仍是核心",
+   "url": "https://finance.sina.com.cn/roll/2026-12-06/doc-inkcfapn7146603.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "在“看见”中奔赴未来！总台2026《鸿蒙星光盛典》在举行",
-   "url": "https://finance.sina.com.cn/tech/mobile/n/n/2026-12-06/doc-inkcefiy4223366.shtml",
+   "title": "张朝阳谈国风与汉服：价值不止于好看的妆造，而是对传统文化的致敬",
+   "url": "https://finance.sina.com.cn/roll/2026-12-06/doc-inkcfapn7144909.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "不止冰雪赛事冠名，长虹用AI打通赛场竞技与生活热爱",
-   "url": "https://finance.sina.com.cn/tech/elec/xpfb/2026-12-06/doc-inkcefiy4221702.shtml",
+   "title": "摩尔线程：S5000实现2万卡交付、相应集群已点亮",
+   "url": "https://finance.sina.com.cn/roll/2026-12-06/doc-inkcfaqf7482271.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "2026荣耀深圳马拉松鸣枪开跑，荣耀手表6 Pro与跑者共赴热爱",
-   "url": "https://finance.sina.com.cn/tech/2026-12-06/doc-inkcefiy4217073.shtml",
+   "title": "MiniMax创始人闫俊杰：过去一年构建了80%的基建，M4“国内最好”但只做到了50分",
+   "url": "https://finance.sina.com.cn/roll/2026-12-06/doc-inkcewfm3984391.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "“算力金属”，大涨350%",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-06/doc-inkcefit4097944.shtml",
+   "title": "古茗回应“买一送一活动小程序卡死”：今年消费者热情更高，参与人多",
+   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-06/doc-inkcerxs7253164.shtml",
    "source": "新浪科技"
   }
  ]
