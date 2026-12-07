@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-07 13:49",
+ "updatedAt": "2026-12-07 23:56",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-07 13:49",
+   "updateTime": "2026-12-07 23:57",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "《无限速》首曝PV&实机演示 | 飞驰！极光坠落之前",
-     "url": "https://www.bilibili.com/video/BV1eh1oz7ETt",
-     "hot": 755589
+     "title": "感激相遇，家人们有缘再见！",
+     "url": "https://www.bilibili.com/video/BV1QjkDzQEoq",
+     "hot": 477505
     },
     {
-     "title": "《异环》角色实机战斗丨妮夏",
-     "url": "https://www.bilibili.com/video/BV15r1kz5Eod",
-     "hot": 548642
+     "title": "人类统一不爽行为：",
+     "url": "https://www.bilibili.com/video/BV1JnkSzcE3z",
+     "hot": 257541
     },
     {
-     "title": "最废命的行业 捕蟹人！月薪10万美金 却没人敢干《恶海捕蟹记》",
-     "url": "https://www.bilibili.com/video/BV1XbCMzqEp5",
-     "hot": 866763
+     "title": "《赛博飞升》",
+     "url": "https://www.bilibili.com/video/BV1k5CGzYERa",
+     "hot": 849745
     },
     {
      "title": "【纪录片】蓝色和声 01 蓝色",
      "url": "https://www.bilibili.com/video/BV1E5kpznEu8",
-     "hot": 1792424
+     "hot": 1875909
     },
     {
-     "title": "依旧雷霆大肺，地球史上最强数值怪蓝鲸这个版本怎么样？",
-     "url": "https://www.bilibili.com/video/BV1QTkyzeEwJ",
-     "hot": 1477702
-    },
-    {
-     "title": "网络热传生物鉴定 第66期",
-     "url": "https://www.bilibili.com/video/BV1sF1rzWERJ",
-     "hot": 2473561
-    },
-    {
-     "title": "生啃牛睾丸增肌，活蟑螂当蛋白棒嚼，祖先牌补剂细菌感染",
-     "url": "https://www.bilibili.com/video/BV1drCTzzEzk",
-     "hot": 1206064
-    },
-    {
-     "title": "《白银之城》「代号：贪渎之屋」宣传PV | 贪渎之约",
-     "url": "https://www.bilibili.com/video/BV1VdCwzREEU",
-     "hot": 1972787
+     "title": "《无限速》首曝PV&实机演示 | 飞驰！极光坠落之前",
+     "url": "https://www.bilibili.com/video/BV1eh1oz7ETt",
+     "hot": 2579632
     },
     {
      "title": "卷！接着卷！",
      "url": "https://www.bilibili.com/video/BV1DvCMzYEjq",
-     "hot": 460237
+     "hot": 1977957
     },
     {
-     "title": "现代犬儒主义的小浣熊",
-     "url": "https://www.bilibili.com/video/BV1bekezKEF5",
-     "hot": 1372919
+     "title": "今天吃腊肉糯米稀饭",
+     "url": "https://www.bilibili.com/video/BV1MTCAzEE4g",
+     "hot": 1020686
     },
     {
-     "title": "【剧情】洛基 第一季（2021）01【汤姆·希德勒斯顿 / 索菲娅·迪·马蒂诺】",
-     "url": "https://www.bilibili.com/video/BV1cm18zQEHL",
-     "hot": 444344
+     "title": "是你 我才幸福 有你 才叫我们",
+     "url": "https://www.bilibili.com/video/BV1uLCuzKEq5",
+     "hot": 1578544
+    },
+    {
+     "title": "二十年前的儿童饮料广告，背后竟然隐藏着....",
+     "url": "https://www.bilibili.com/video/BV1k5kSzNEyh",
+     "hot": 1313330
     },
     {
      "title": "67宿舍校园跑没跑完，这下惨了",
      "url": "https://www.bilibili.com/video/BV1kNCKzLERT",
-     "hot": 1190902
+     "hot": 2151107
+    },
+    {
+     "title": "【剧情】洛基 第一季（2021）01【汤姆·希德勒斯顿 / 索菲娅·迪·马蒂诺】",
+     "url": "https://www.bilibili.com/video/BV1cm18zQEHL",
+     "hot": 628850
+    },
+    {
+     "title": "【第一视角】我做了三辆痛车！硬控甲亢哥！！！",
+     "url": "https://www.bilibili.com/video/BV1PRkQz1EHD",
+     "hot": 264873
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "浪琴赵丽颖合作争议背后：浪琴全球换帅，中国区高层换人，明星大使布局面临调整｜贵圈",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-07/doc-inkchuwp3428542.shtml",
+   "title": "纽约时报将以3.3亿美元收购影迷社群Letterboxd",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcisah6444573.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "特斯拉宣布上海超级工厂第500万辆整车下线",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-07/doc-inkchuxm7045592.shtml",
+   "title": "光纳芯辰完成数千万融资，浙大控股、杭钢基金联合领投",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkcisak3219186.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "口服司美格鲁肽高剂量版本在美获批上市，用于降糖 | 药财局",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-07/doc-inkchuws6613864.shtml",
+   "title": "特斯拉与SpaceX声明：终止重磅合并谈判",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcisac3303800.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "开物纪完成近1亿美元Pre-A轮融资，以AI重构材料创新产业链",
-   "url": "https://finance.sina.com.cn/tech/2026-12-07/doc-inkchqqw3483129.shtml",
+   "title": "三星接近以150亿美元收购Modexus Modexus股价飙升50%",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcimuk6563621.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "化专业能力为商业价值：坦博尔冲刺“冰雪户外第一股”",
-   "url": "https://finance.sina.com.cn/tob/2026-12-07/doc-inkchqqw3482659.shtml",
+   "title": "特斯拉盘前大跌8% 与SpaceX合并谈判未达成协议",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcimuk6559009.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "中证协：对明显偏离主业、不符合实体经济需求的券商业务从严管控",
-   "url": "https://finance.sina.com.cn/tob/2026-12-07/doc-inkchqqr3531351.shtml",
+   "title": "九识潘余昌：城市车队已覆盖50城，AI合约运力ARR有望突破1亿美元",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkcifni3446034.shtml",
    "source": "新浪科技"
   }
  ]
