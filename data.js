@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-08 17:29",
+ "updatedAt": "2026-12-08 23:46",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-08 17:30",
+   "updateTime": "2026-12-08 23:46",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
      "title": "《无限大》游戏内容介绍",
      "url": "https://www.bilibili.com/video/BV1QWkXzdEAe",
-     "hot": 3012306
+     "hot": 5579394
     },
     {
-     "title": "《归环》「再日谈测试」招募实机PV",
-     "url": "https://www.bilibili.com/video/BV1gE1Wz7EwV",
-     "hot": 1471000
-    },
-    {
-     "title": "陈翔六点半：有人卖炒饭，有人在“炒饭”",
-     "url": "https://www.bilibili.com/video/BV14mkSzkEJf",
-     "hot": 1616922
-    },
-    {
-     "title": "【纪录片】蓝色星球 第三季 06 未来海洋",
-     "url": "https://www.bilibili.com/video/BV1x3CAzyEcH",
-     "hot": 384599
-    },
-    {
-     "title": "用一台电脑开网吧！32人一机大挑战！",
-     "url": "https://www.bilibili.com/video/BV1rXkfzFE9K",
-     "hot": 278775
-    },
-    {
-     "title": "麻了英国想公投入欧",
-     "url": "https://www.bilibili.com/video/BV1JMkRzyEjW",
-     "hot": 603891
-    },
-    {
-     "title": "《阴阳师》刻世命CG丨命局无归（CV：小野友树）",
-     "url": "https://www.bilibili.com/video/BV11hkDzGEZG",
-     "hot": 639710
-    },
-    {
-     "title": "Super idol 又见面了🤣🫂",
-     "url": "https://www.bilibili.com/video/BV1iRkXzeEEz",
-     "hot": 1120036
-    },
-    {
-     "title": "【方舟测评#80】新神已至！满潜专九莫菲丝数据与实战测评",
-     "url": "https://www.bilibili.com/video/BV1ZEkfzpEUG",
-     "hot": 142394
-    },
-    {
-     "title": "大牙|| 肖四马原分析题精讲带背，一听你就会！",
-     "url": "https://www.bilibili.com/video/BV1vHCMzGE8P",
-     "hot": 1140596
-    },
-    {
-     "title": "《赛博飞升》",
-     "url": "https://www.bilibili.com/video/BV1k5CGzYERa",
-     "hot": 1514269
+     "title": "被困在失去她的那一天，《她死在分手那天》如果注定要分别，那我们为何要相遇？【B站AI影视片场】",
+     "url": "https://www.bilibili.com/video/BV1YvkSzDENs",
+     "hot": 297325
     },
     {
      "title": "探境勃朗峰｜朱亚文林更新戴军消失的五天",
      "url": "https://www.bilibili.com/video/BV1aBkSzUE8J",
-     "hot": 328699
+     "hot": 1075093
+    },
+    {
+     "title": "【纪录片】蓝色星球 第三季 06 未来海洋",
+     "url": "https://www.bilibili.com/video/BV1x3CAzyEcH",
+     "hot": 535181
+    },
+    {
+     "title": "【大鸣王潮1566】新联邦Let's  Go",
+     "url": "https://www.bilibili.com/video/BV1BdCbzzE8T",
+     "hot": 99359
+    },
+    {
+     "title": "《归环》「再日谈测试」招募实机PV",
+     "url": "https://www.bilibili.com/video/BV1gE1Wz7EwV",
+     "hot": 3202180
+    },
+    {
+     "title": "《癫佬外传2》季终【AI全民制作人】",
+     "url": "https://www.bilibili.com/video/BV1n8kdzEEZk",
+     "hot": 420125
+    },
+    {
+     "title": "用一台电脑开网吧！32人一机大挑战！",
+     "url": "https://www.bilibili.com/video/BV1rXkfzFE9K",
+     "hot": 702338
+    },
+    {
+     "title": "《阴阳师》刻世命CG丨命局无归（CV：小野友树）",
+     "url": "https://www.bilibili.com/video/BV11hkDzGEZG",
+     "hot": 1245925
+    },
+    {
+     "title": "麻了英国想公投入欧",
+     "url": "https://www.bilibili.com/video/BV1JMkRzyEjW",
+     "hot": 1228431
+    },
+    {
+     "title": "陈翔六点半：有人卖炒饭，有人在“炒饭”",
+     "url": "https://www.bilibili.com/video/BV14mkSzkEJf",
+     "hot": 2642379
+    },
+    {
+     "title": "烽火地带限时全新玩法【纵横巅峰赛】 | 12月11日，竞逐纵横王权！",
+     "url": "https://www.bilibili.com/video/BV1WEkQzgE7R",
+     "hot": 763099
     }
    ]
   }
@@ -585,28 +585,28 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "高域双机矩阵亮相中国航展，让天空触手可及",
-   "url": "https://finance.sina.com.cn/tech/it/2026-12-08/doc-inkcmkmn6046648.shtml",
+   "title": "美国季度劳动生产率增速创2020年以来新高 单位劳动力成本下降",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmzix6573289.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "沃尔玛投资的PhonePe据悉计划本月更新IPO申报材料",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmkmi3041062.shtml",
+   "title": "美国下一阶段对伊朗制裁将主要在幕后展开 贝森特警告德黑兰做好准备",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmuzk2815811.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "11月长租市场观察：整租三居成交环比增长13%，改善型租住需求持续释放",
-   "url": "https://finance.sina.com.cn/tech/it/2026-12-08/doc-inkcmkmi3027376.shtml",
+   "title": "美国财长贝森特：切断伊朗石油生命线 施压持续加码",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmuzc3057852.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "卢伟冰回应小米18定价：4999元确实做不到",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcmknf6636530.shtml",
+   "title": "易鑫公布2026三季度业绩：新能源新车与海外业务双增 凸显结构性经营韧性",
+   "url": "https://finance.sina.com.cn/stock/enterprise/hk/2026-12-08/doc-inkcmuzh5993262.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "货拉拉：部分搬家小哥涉嫌利用平台垫付规则骗取公司资金，涉案人员已被采取刑事强制措施",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcmecq6144272.shtml",
+   "title": "美团辟谣“上线酷跑”传闻：海报系AI伪造，造谣者已被行政处罚",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcmuzk2748480.shtml",
    "source": "新浪科技"
   }
  ]
