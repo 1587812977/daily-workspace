@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-08 23:46",
+ "updatedAt": "2026-12-09 07:43",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-08 23:46",
+   "updateTime": "2026-12-09 07:43",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "《无限大》游戏内容介绍",
-     "url": "https://www.bilibili.com/video/BV1QWkXzdEAe",
-     "hot": 5579394
+     "title": "行吧",
+     "url": "https://www.bilibili.com/video/BV1TACczGEoD",
+     "hot": 684573
     },
     {
-     "title": "被困在失去她的那一天，《她死在分手那天》如果注定要分别，那我们为何要相遇？【B站AI影视片场】",
-     "url": "https://www.bilibili.com/video/BV1YvkSzDENs",
-     "hot": 297325
-    },
-    {
-     "title": "探境勃朗峰｜朱亚文林更新戴军消失的五天",
-     "url": "https://www.bilibili.com/video/BV1aBkSzUE8J",
-     "hot": 1075093
-    },
-    {
-     "title": "【纪录片】蓝色星球 第三季 06 未来海洋",
-     "url": "https://www.bilibili.com/video/BV1x3CAzyEcH",
-     "hot": 535181
-    },
-    {
-     "title": "【大鸣王潮1566】新联邦Let's  Go",
-     "url": "https://www.bilibili.com/video/BV1BdCbzzE8T",
-     "hot": 99359
-    },
-    {
-     "title": "《归环》「再日谈测试」招募实机PV",
-     "url": "https://www.bilibili.com/video/BV1gE1Wz7EwV",
-     "hot": 3202180
+     "title": "【扎啤小镇】我的世界以村民的的视角看玩家，玩家会不会很奇怪？",
+     "url": "https://www.bilibili.com/video/BV1WGkSziEtC",
+     "hot": 888996
     },
     {
      "title": "《癫佬外传2》季终【AI全民制作人】",
      "url": "https://www.bilibili.com/video/BV1n8kdzEEZk",
-     "hot": 420125
+     "hot": 837258
     },
     {
-     "title": "用一台电脑开网吧！32人一机大挑战！",
-     "url": "https://www.bilibili.com/video/BV1rXkfzFE9K",
-     "hot": 702338
+     "title": "【纪录片】蓝色星球 第三季 06 未来海洋",
+     "url": "https://www.bilibili.com/video/BV1x3CAzyEcH",
+     "hot": 552380
     },
     {
-     "title": "《阴阳师》刻世命CG丨命局无归（CV：小野友树）",
-     "url": "https://www.bilibili.com/video/BV11hkDzGEZG",
-     "hot": 1245925
+     "title": "《无限大》游戏内容介绍",
+     "url": "https://www.bilibili.com/video/BV1QWkXzdEAe",
+     "hot": 5902394
+    },
+    {
+     "title": "天妒英才！日本音乐制作人麻枝准生涯十曲全回顾，享年51岁！（谨以此视频悼念这位把「爱」与「羁绊」带给我们的伟大音乐人）",
+     "url": "https://www.bilibili.com/video/BV1XRCFzmEkj",
+     "hot": 294697
+    },
+    {
+     "title": "被困在失去她的那一天，《她死在分手那天》如果注定要分别，那我们为何要相遇？【B站AI影视片场】",
+     "url": "https://www.bilibili.com/video/BV1YvkSzDENs",
+     "hot": 587763
+    },
+    {
+     "title": "全南罐车调查过程，从广东到江西从10月到12月，涉及多个点位",
+     "url": "https://www.bilibili.com/video/BV1SqkfzgELV",
+     "hot": 400502
+    },
+    {
+     "title": "法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃",
+     "url": "https://www.bilibili.com/video/BV1CaCFzYEbj",
+     "hot": 441757
     },
     {
      "title": "麻了英国想公投入欧",
      "url": "https://www.bilibili.com/video/BV1JMkRzyEjW",
-     "hot": 1228431
+     "hot": 1406583
     },
     {
-     "title": "陈翔六点半：有人卖炒饭，有人在“炒饭”",
-     "url": "https://www.bilibili.com/video/BV14mkSzkEJf",
-     "hot": 2642379
+     "title": "用一台电脑开网吧！32人一机大挑战！",
+     "url": "https://www.bilibili.com/video/BV1rXkfzFE9K",
+     "hot": 999263
     },
     {
-     "title": "烽火地带限时全新玩法【纵横巅峰赛】 | 12月11日，竞逐纵横王权！",
-     "url": "https://www.bilibili.com/video/BV1WEkQzgE7R",
-     "hot": 763099
+     "title": "【自制ai动画】聊斋系列之《陆判》（上）",
+     "url": "https://www.bilibili.com/video/BV15ikQzZET6",
+     "hot": 213993
     }
    ]
   }
@@ -585,28 +585,28 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "美国季度劳动生产率增速创2020年以来新高 单位劳动力成本下降",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmzix6573289.shtml",
+   "title": "四大证券报头版头条内容精华摘要_2026年12月9日_财经新闻",
+   "url": "https://finance.sina.com.cn/stock/y/2026-12-09/doc-inkcnset2790759.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "美国下一阶段对伊朗制裁将主要在幕后展开 贝森特警告德黑兰做好准备",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmuzk2815811.shtml",
+   "title": "谷歌发布最新图像生成模型 Nano Banana 3，新增图层拆分功能切入专业图像编辑",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnset2759551.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "美国财长贝森特：切断伊朗石油生命线 施压持续加码",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmuzc3057852.shtml",
+   "title": "探索人工智能时代算力普惠可行路径",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcnset2754607.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "易鑫公布2026三季度业绩：新能源新车与海外业务双增 凸显结构性经营韧性",
-   "url": "https://finance.sina.com.cn/stock/enterprise/hk/2026-12-08/doc-inkcmuzh5993262.shtml",
+   "title": "苹果据悉力争明年推出机械臂版HomeView 展示AI硬件进展",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnmxt6449736.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "美团辟谣“上线酷跑”传闻：海报系AI伪造，造谣者已被行政处罚",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcmuzk2748480.shtml",
+   "title": "欧洲债市：欧洲国债上涨 交易员下调欧洲央行加息押注",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfra5865128.shtml",
    "source": "新浪科技"
   }
  ]
