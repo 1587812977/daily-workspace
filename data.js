@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-09 17:08",
+ "updatedAt": "2026-12-10 02:13",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-09 17:08",
+   "updateTime": "2026-12-10 02:13",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "【流浪地球3丨「蚂蚁」片段】「蚂蚁」搬家了，我们春节见！",
-     "url": "https://www.bilibili.com/video/BV16XChzJEDN",
-     "hot": 920280
+     "title": "沈腾·斯内普在霍格沃茨的第一堂课",
+     "url": "https://www.bilibili.com/video/BV1uPCvzzEGC",
+     "hot": 2182530
     },
     {
-     "title": "《原神》达妮卡角色PV——「冰锋海」",
-     "url": "https://www.bilibili.com/video/BV1sgCczqEZx",
-     "hot": 795334
+     "title": "MJ宇宙校园扎啤灭建国整上加攻速的了【全民AI制作人】",
+     "url": "https://www.bilibili.com/video/BV16XCbzrEVr",
+     "hot": 779474
+    },
+    {
+     "title": "去了一趟杭州。",
+     "url": "https://www.bilibili.com/video/BV1BUCiztE9z",
+     "hot": 1026175
+    },
+    {
+     "title": "日月双轮弹指改，“扎啤”二字逐家寻",
+     "url": "https://www.bilibili.com/video/BV1BxCcz4EXR",
+     "hot": 631511
     },
     {
      "title": "【自制ai动画】聊斋系列之《陆判》（上）",
      "url": "https://www.bilibili.com/video/BV15ikQzZET6",
-     "hot": 957991
-    },
-    {
-     "title": "全南罐车偷排调查：从广东到江西，废液进了村旁的河，绿水青山不该这样被毁",
-     "url": "https://www.bilibili.com/video/BV1SqkfzgELV",
-     "hot": 1185567
-    },
-    {
-     "title": "行吧",
-     "url": "https://www.bilibili.com/video/BV1TACczGEoD",
-     "hot": 2367146
-    },
-    {
-     "title": "\"顶级的扮猪吃老虎\"",
-     "url": "https://www.bilibili.com/video/BV1KikCzdEk1",
-     "hot": 2323887
+     "hot": 1885934
     },
     {
      "title": "被困在失去她的那一天，《她死在分手那天》如果注定要分别，那我们为何要相遇？【B站AI影视片场】",
      "url": "https://www.bilibili.com/video/BV1YvkSzDENs",
-     "hot": 966676
+     "hot": 1338102
     },
     {
-     "title": "《归环》「再日谈测试」招募实机PV",
-     "url": "https://www.bilibili.com/video/BV1gE1Wz7EwV",
-     "hot": 5088460
+     "title": "《异环》异能者群像丨造访格赫罗斯岛",
+     "url": "https://www.bilibili.com/video/BV13DkZzkE2w",
+     "hot": 918792
+    },
+    {
+     "title": "行吧",
+     "url": "https://www.bilibili.com/video/BV1TACczGEoD",
+     "hot": 3185444
+    },
+    {
+     "title": "谁是2026年最烂的电影？爆笑盘点年度十大烂片！烂出精彩烂出水平！",
+     "url": "https://www.bilibili.com/video/BV1ytCazxEon",
+     "hot": 742249
     },
     {
      "title": "天妒英才！日本音乐制作人麻枝准生涯十曲全回顾，享年51岁！（谨以此视频悼念这位把「爱」与「羁绊」带给我们的伟大音乐人）",
      "url": "https://www.bilibili.com/video/BV1XRCFzmEkj",
-     "hot": 677780
+     "hot": 911633
     },
     {
-     "title": "全角色免费！游戏币也能买皮肤，二游圈最大冲击还是冲击波！？新二游真空期无限大真的要来了",
-     "url": "https://www.bilibili.com/video/BV1ZEkfzpEmS",
-     "hot": 503016
+     "title": "什么？宗门师兄师姐为守护小师妹，全国各地飞来开启最强形态",
+     "url": "https://www.bilibili.com/video/BV1NNkfzPEdi",
+     "hot": 1337077
     },
     {
-     "title": "【扎啤小镇】我的世界以村民的的视角看玩家，玩家会不会很奇怪？",
-     "url": "https://www.bilibili.com/video/BV1WGkSziEtC",
-     "hot": 1848490
-    },
-    {
-     "title": "《原神》特别公益行动纪录短片-「信」",
-     "url": "https://www.bilibili.com/video/BV1vjkXzhEKC",
-     "hot": 759731
+     "title": "《宇宙级运动员》",
+     "url": "https://www.bilibili.com/video/BV1SqCYzMEZN",
+     "hot": 1025352
     }
    ]
   }
@@ -585,28 +585,28 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "江淮汽车董事长项兴初：与华为合作的第三款车将于2027年上市",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcppki2775008.shtml",
+   "title": "2026华为运动健康沟通会：以持续技术创新让主动健康管理走进日常",
+   "url": "https://finance.sina.com.cn/tech/mobile/n/n/2026-12-09/doc-inkcqehz3979391.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "岚图梦想家11月销量5150辆，车主家庭平均年入88.7万元",
-   "url": "https://finance.sina.com.cn/roll/2026-12-09/doc-inkcppkn5611792.shtml",
+   "title": "血糖血压双线协同，华为穿戴以全栈医疗生态重构慢病管理格局",
+   "url": "https://finance.sina.com.cn/tech/mobile/n/n/2026-12-09/doc-inkcqeic0018215.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "新东方要卖电商课了！俞敏洪宣布“新东方电商学堂”成立，含线上课与线下实训营",
-   "url": "https://finance.sina.com.cn/roll/2026-12-09/doc-inkcppkq2388578.shtml",
+   "title": "美联储主席沃什预计将再次在利率问题上违逆特朗普",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcqeia9980886.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "数据港拟募25亿元投向智算项目：2025年智算业务收入仅353.15万元 新增产能能否消化？",
-   "url": "https://finance.sina.com.cn/stock/observe/2026-12-09/doc-inkcppkq2382597.shtml",
+   "title": "网易云音乐董事会变动：李勇辞任执行董事，技术副总裁陈锦海接任",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcpxyz6321613.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "骑手配送超时扣总收入0.25%？美团辟谣：不存在这种情况",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcppkq2378220.shtml",
+   "title": "得冷率83%！美的“理想家V”中央空调发布，高管喊话行业“不服来战”",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcpxzh6841143.shtml",
    "source": "新浪科技"
   }
  ]
