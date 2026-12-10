@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-10 20:35",
+ "updatedAt": "2026-12-11 03:59",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-10 20:36",
+   "updateTime": "2026-12-11 03:59",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "GTA7也许能跟无限大掰掰手腕！",
-     "url": "https://www.bilibili.com/video/BV1U1Cvz6Ei4",
-     "hot": 618426
-    },
-    {
      "title": "《原神》安娜丝塔夏角色PV——「一夜安眠」",
      "url": "https://www.bilibili.com/video/BV15dCizXEmN",
-     "hot": 1848168
+     "hot": 2237212
     },
     {
-     "title": "日月双轮弹指改，“扎啤”二字逐家寻",
-     "url": "https://www.bilibili.com/video/BV1BxCcz4EXR",
-     "hot": 2396847
+     "title": "【萌黄一槽】旗木卡卡西·宇智波带土[神威连结]全技能爆料！神威空间接力选手上线！",
+     "url": "https://www.bilibili.com/video/BV1QDCEzAEfJ",
+     "hot": 707712
     },
     {
-     "title": "《白银之城》公测特别影像 | 帷幕之后",
-     "url": "https://www.bilibili.com/video/BV1dYCqz4EnG",
-     "hot": 1070834
+     "title": "《宇宙级运动员》",
+     "url": "https://www.bilibili.com/video/BV1SqCYzMEZN",
+     "hot": 1987017
     },
     {
-     "title": "操控文具做的飞机和战车？童年幻想成真！我做了一款以文具为主角的射击游戏！《桌面前线》",
-     "url": "https://www.bilibili.com/video/BV1mZkdzFEQc",
-     "hot": 892047
+     "title": "【纪录片】人生一串 第四季 06 相契相忘",
+     "url": "https://www.bilibili.com/video/BV1hLCezGEdb",
+     "hot": 826582
     },
     {
-     "title": "苏西说",
-     "url": "https://www.bilibili.com/video/BV1GsC7zwEjh",
-     "hot": 212423
+     "title": "灭霸：我会找到完美时间线 - 《扎啤者联盟》【AI全民制作人】",
+     "url": "https://www.bilibili.com/video/BV16ECczwEmm",
+     "hot": 932488
     },
     {
-     "title": "复联暴雨末日1-16爽看版（坐好小板凳看电影啦！）",
-     "url": "https://www.bilibili.com/video/BV1xbC3zNEqQ",
-     "hot": 1048643
+     "title": "被爱意包围的家！31岁的幸福长这样！【roomtour2.0】",
+     "url": "https://www.bilibili.com/video/BV1qMCizRE3U",
+     "hot": 549399
     },
     {
-     "title": "想去这个自由都市耍耍",
-     "url": "https://www.bilibili.com/video/BV1evCvzEE4o",
-     "hot": 381760
-    },
-    {
-     "title": "沈腾·斯内普在霍格沃茨的第一堂课",
-     "url": "https://www.bilibili.com/video/BV1uPCvzzEGC",
-     "hot": 4850590
-    },
-    {
-     "title": "万税爷开始为家族谋出路？准备做点“老钱”生意了",
-     "url": "https://www.bilibili.com/video/BV17aCjzBEQe",
-     "hot": 248593
-    },
-    {
-     "title": "去了一趟杭州。",
-     "url": "https://www.bilibili.com/video/BV1BUCiztE9z",
-     "hot": 2554714
+     "title": "这一刻太震撼！珠海航展现场演奏《当那一天来临》，观众合唱声氛围感拉满！",
+     "url": "https://www.bilibili.com/video/BV1fMCLzNEHQ",
+     "hot": 380718
     },
     {
      "title": "【罗翔】纽约华人厨师遇害案：未成年之恶，惩罚还是矫正？",
      "url": "https://www.bilibili.com/video/BV192CrzPEoK",
-     "hot": 522052
+     "hot": 782782
+    },
+    {
+     "title": "沈腾·斯内普在霍格沃茨的第一堂课",
+     "url": "https://www.bilibili.com/video/BV1uPCvzzEGC",
+     "hot": 5910049
+    },
+    {
+     "title": "“我能听见旁白在说什么，可它……好没素质！”（圣诞小剧场～）",
+     "url": "https://www.bilibili.com/video/BV1rFCizcEfG",
+     "hot": 851819
+    },
+    {
+     "title": "全网首发《心似烟火》活司凤版⚡全都是借口！司凤音乐就由我来终结⚡【乙骨忧太の小曲】",
+     "url": "https://www.bilibili.com/video/BV1kFCizcEEJ",
+     "hot": 537131
+    },
+    {
+     "title": "复联暴雨末日1-16爽看版（坐好小板凳看电影啦！）",
+     "url": "https://www.bilibili.com/video/BV1xbC3zNEqQ",
+     "hot": 1357536
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "小米AI眼镜Pro发布：升级大底传感器，全新眼动追踪系统，国补到手价2379.15元",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcsaxz6033067.shtml",
+   "title": "金山办公：AI落地答案不在模型里，在于“组织怎么用”",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcsihm6669598.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "小米18发布：搭载第六代骁龙8至尊版，国补到手价4999元起",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcsaxz6011836.shtml",
+   "title": "美国CPI自7月以来首次全面符合预期，但美联储加息路径料难改变",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsifz3680149.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "消息称新交付尊界V800刹车踏板支架已换成金属件，客服回应",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcsaym5400324.shtml",
+   "title": "Anthropic：未发布的模型Model 4，自创了秘密语言“Gaberil”",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsihi5341437.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "百度宣布上市来首次现金分红，派息总额约1.5亿美元",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcsayc3716761.shtml",
+   "title": "卢伟冰：过去一年手机内存成本暴涨约4倍，是从业20多年来压力最大的一年",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcsifz3665326.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "Coinbase、PayPal等逾80家企业承诺公布抗量子攻击安全路线图",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsayc3715369.shtml",
+   "title": "小米发布Xiaomi Watch 6与Xiaomi AI Glasses Pro两款新品",
+   "url": "https://finance.sina.com.cn/tech/mobile/n/n/2026-12-10/doc-inkcsihm6619196.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "消息称以太坊二层网络Optimism开发商OP Labs裁员约一半",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsayc3712262.shtml",
+   "title": "小米发布6.4英寸旗舰Xiaomi 18：传奇一瞬拉升影像 国补到手价4999元起",
+   "url": "https://finance.sina.com.cn/tech/mobile/n/n/2026-12-10/doc-inkcsifz3654796.shtml",
    "source": "新浪科技"
   }
  ]
