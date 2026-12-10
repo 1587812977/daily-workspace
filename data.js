@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-10 11:29",
+ "updatedAt": "2026-12-10 20:35",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-10 11:29",
+   "updateTime": "2026-12-10 20:36",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "沈腾·斯内普在霍格沃茨的第一堂课",
-     "url": "https://www.bilibili.com/video/BV1uPCvzzEGC",
-     "hot": 3251919
+     "title": "GTA7也许能跟无限大掰掰手腕！",
+     "url": "https://www.bilibili.com/video/BV1U1Cvz6Ei4",
+     "hot": 618426
+    },
+    {
+     "title": "《原神》安娜丝塔夏角色PV——「一夜安眠」",
+     "url": "https://www.bilibili.com/video/BV15dCizXEmN",
+     "hot": 1848168
     },
     {
      "title": "日月双轮弹指改，“扎啤”二字逐家寻",
      "url": "https://www.bilibili.com/video/BV1BxCcz4EXR",
-     "hot": 1270990
+     "hot": 2396847
     },
     {
-     "title": "《异环》异能者群像丨造访格赫罗斯岛",
-     "url": "https://www.bilibili.com/video/BV13DkZzkE2w",
-     "hot": 1179312
-    },
-    {
-     "title": "去了一趟杭州。",
-     "url": "https://www.bilibili.com/video/BV1BUCiztE9z",
-     "hot": 1562969
-    },
-    {
-     "title": "《归环》「再日谈测试」招募实机PV",
-     "url": "https://www.bilibili.com/video/BV1gE1Wz7EwV",
-     "hot": 6780150
-    },
-    {
-     "title": "MJ宇宙校园扎啤灭建国整上加攻速的了【全民AI制作人】",
-     "url": "https://www.bilibili.com/video/BV16XCbzrEVr",
-     "hot": 1265947
+     "title": "《白银之城》公测特别影像 | 帷幕之后",
+     "url": "https://www.bilibili.com/video/BV1dYCqz4EnG",
+     "hot": 1070834
     },
     {
      "title": "操控文具做的飞机和战车？童年幻想成真！我做了一款以文具为主角的射击游戏！《桌面前线》",
      "url": "https://www.bilibili.com/video/BV1mZkdzFEQc",
-     "hot": 276180
+     "hot": 892047
     },
     {
-     "title": "观众苦等10年，9.2分悬疑神剧回归！跨越时空，重写结局！韩剧《信号》续作《第二个信号》",
-     "url": "https://www.bilibili.com/video/BV18pCizLE2N",
-     "hot": 645204
+     "title": "苏西说",
+     "url": "https://www.bilibili.com/video/BV1GsC7zwEjh",
+     "hot": 212423
     },
     {
-     "title": "玉米投手为什么能投出黄油?【动画】",
-     "url": "https://www.bilibili.com/video/BV1WXkfzcEH8",
-     "hot": 2701528
+     "title": "复联暴雨末日1-16爽看版（坐好小板凳看电影啦！）",
+     "url": "https://www.bilibili.com/video/BV1xbC3zNEqQ",
+     "hot": 1048643
     },
     {
-     "title": "灭霸：我会找到完美时间线 - 《扎啤者联盟》【AI全民制作人】",
-     "url": "https://www.bilibili.com/video/BV16ECczwEmm",
-     "hot": 392081
+     "title": "想去这个自由都市耍耍",
+     "url": "https://www.bilibili.com/video/BV1evCvzEE4o",
+     "hot": 381760
     },
     {
-     "title": "十五五，中国如何把工业优势变成AI优势？",
-     "url": "https://www.bilibili.com/video/BV16NCizoEcW",
-     "hot": 814612
+     "title": "沈腾·斯内普在霍格沃茨的第一堂课",
+     "url": "https://www.bilibili.com/video/BV1uPCvzzEGC",
+     "hot": 4850590
     },
     {
-     "title": "“我能听见旁白在说什么，可它……好没素质！”（圣诞小剧场～）",
-     "url": "https://www.bilibili.com/video/BV1rFCizcEfG",
-     "hot": 321927
+     "title": "万税爷开始为家族谋出路？准备做点“老钱”生意了",
+     "url": "https://www.bilibili.com/video/BV17aCjzBEQe",
+     "hot": 248593
+    },
+    {
+     "title": "去了一趟杭州。",
+     "url": "https://www.bilibili.com/video/BV1BUCiztE9z",
+     "hot": 2554714
+    },
+    {
+     "title": "【罗翔】纽约华人厨师遇害案：未成年之恶，惩罚还是矫正？",
+     "url": "https://www.bilibili.com/video/BV192CrzPEoK",
+     "hot": 522052
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "小红书回应孵化社交类产品“PhaseNow”：站内社交功能探索，功能还在持续孵化迭代",
-   "url": "https://finance.sina.com.cn/tob/2026-12-10/doc-inkcrfuq9753827.shtml",
+   "title": "小米AI眼镜Pro发布：升级大底传感器，全新眼动追踪系统，国补到手价2379.15元",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcsaxz6033067.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "比亚迪杜国忠：搭载辅助驾驶车型保有量突破419万台，天神之眼坚持软件标配，不搞订阅收费",
-   "url": "https://finance.sina.com.cn/tech/2026-12-10/doc-inkcrfum6052438.shtml",
+   "title": "小米18发布：搭载第六代骁龙8至尊版，国补到手价4999元起",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcsaxz6011836.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "小米公开循环语言模型MiMiMo：罗福莉带队，大幅提升参数效率和Token效率",
-   "url": "https://finance.sina.com.cn/tech/2026-12-10/doc-inkcrfuq9715779.shtml",
+   "title": "消息称新交付尊界V800刹车踏板支架已换成金属件，客服回应",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcsaym5400324.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "上海人形机器人青少年科技教育基地开幕",
-   "url": "https://finance.sina.com.cn/tech/2026-12-10/doc-inkcrfuq9714903.shtml",
+   "title": "百度宣布上市来首次现金分红，派息总额约1.5亿美元",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcsayc3716761.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "吉利银河M8上市：全系标配激光雷达与千里浩瀚H5辅助驾驶方案，限时先享价16.98万元起",
-   "url": "https://finance.sina.com.cn/tech/2026-12-10/doc-inkcrfus6484692.shtml",
+   "title": "Coinbase、PayPal等逾80家企业承诺公布抗量子攻击安全路线图",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsayc3715369.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "阿里健康与千问达成战略合作：供应链接入千问，共建AI健康管家",
-   "url": "https://finance.sina.com.cn/tech/2026-12-10/doc-inkcrfup3726390.shtml",
+   "title": "消息称以太坊二层网络Optimism开发商OP Labs裁员约一半",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsayc3712262.shtml",
    "source": "新浪科技"
   }
  ]
