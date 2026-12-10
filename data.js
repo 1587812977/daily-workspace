@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-10 02:13",
+ "updatedAt": "2026-12-10 11:29",
  "aihotHot": [
   {
    "rank": 1,
@@ -131,202 +131,202 @@ var WB_DATA = {
  "hotLists": {
   "weibo": {
    "name": "微博热搜",
-   "updateTime": "2026-12-09 17:08",
+   "updateTime": "2026-12-10 11:29",
    "url": "https://s.weibo.com/top/summary",
    "data": [
     {
-     "title": "字节内部全员信",
-     "url": "https://s.weibo.com/weibo?q=%E5%AD%97%E8%8A%82%E5%86%85%E9%83%A8%E5%85%A8%E5%91%98%E4%BF%A1",
-     "hot": 1247661
+     "title": "学生老师互扇巴掌因学生玩手游引起",
+     "url": "https://s.weibo.com/weibo?q=%E5%AD%A6%E7%94%9F%E8%80%81%E5%B8%88%E4%BA%92%E6%89%87%E5%B7%B4%E6%8E%8C%E5%9B%A0%E5%AD%A6%E7%94%9F%E7%8E%A9%E6%89%8B%E6%B8%B8%E5%BC%95%E8%B5%B7",
+     "hot": 3293803
     },
     {
-     "title": "元旦可以请4休9",
-     "url": "https://s.weibo.com/weibo?q=%E5%85%83%E6%97%A6%E5%8F%AF%E4%BB%A5%E8%AF%B74%E4%BC%919",
-     "hot": 861743
+     "title": "山东艺考被曝多名考生睫毛被剪掉",
+     "url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E4%B8%9C%E8%89%BA%E8%80%83%E8%A2%AB%E6%9B%9D%E5%A4%9A%E5%90%8D%E8%80%83%E7%94%9F%E7%9D%AB%E6%AF%9B%E8%A2%AB%E5%89%AA%E6%8E%89",
+     "hot": 1113224
     },
     {
-     "title": "中国航展观众齐唱歌唱祖国",
-     "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E8%A7%82%E4%BC%97%E9%BD%90%E5%94%B1%E6%AD%8C%E5%94%B1%E7%A5%96%E5%9B%BD",
-     "hot": 709615
+     "title": "一组数字读懂中国航天跨越式发展",
+     "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E7%BB%84%E6%95%B0%E5%AD%97%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%A4%A9%E8%B7%A8%E8%B6%8A%E5%BC%8F%E5%8F%91%E5%B1%95",
+     "hot": 845611
     },
     {
-     "title": "顺丰被曝明知骗局仍配合发货",
-     "url": "https://s.weibo.com/weibo?q=%E9%A1%BA%E4%B8%B0%E8%A2%AB%E6%9B%9D%E6%98%8E%E7%9F%A5%E9%AA%97%E5%B1%80%E4%BB%8D%E9%85%8D%E5%90%88%E5%8F%91%E8%B4%A7",
-     "hot": 597420
+     "title": "闻到这8种气味请立刻离开",
+     "url": "https://s.weibo.com/weibo?q=%E9%97%BB%E5%88%B0%E8%BF%998%E7%A7%8D%E6%B0%94%E5%91%B3%E8%AF%B7%E7%AB%8B%E5%88%BB%E7%A6%BB%E5%BC%80",
+     "hot": 422623
     },
     {
-     "title": "马航MH370可能坠落地",
-     "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E8%88%AAMH370%E5%8F%AF%E8%83%BD%E5%9D%A0%E8%90%BD%E5%9C%B0",
-     "hot": 342954
+     "title": "爱奇艺首日热度破8000的剧",
+     "url": "https://s.weibo.com/weibo?q=%E7%88%B1%E5%A5%87%E8%89%BA%E9%A6%96%E6%97%A5%E7%83%AD%E5%BA%A6%E7%A0%B48000%E7%9A%84%E5%89%A7",
+     "hot": 404883
     },
     {
-     "title": "小米汽车 特斯拉",
-     "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E7%B1%B3%E6%B1%BD%E8%BD%A6%20%E7%89%B9%E6%96%AF%E6%8B%89",
-     "hot": 340551
+     "title": "陈建斌刘德华王俊凯领衔主演",
+     "url": "https://s.weibo.com/weibo?q=%E9%99%88%E5%BB%BA%E6%96%8C%E5%88%98%E5%BE%B7%E5%8D%8E%E7%8E%8B%E4%BF%8A%E5%87%AF%E9%A2%86%E8%A1%94%E4%B8%BB%E6%BC%94",
+     "hot": 344808
     },
     {
-     "title": "红果短剧莫少君卸任",
-     "url": "https://s.weibo.com/weibo?q=%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7%E8%8E%AB%E5%B0%91%E5%90%9B%E5%8D%B8%E4%BB%BB",
-     "hot": 339614
+     "title": "肺癌晚期妈妈下厨男子以为在做梦",
+     "url": "https://s.weibo.com/weibo?q=%E8%82%BA%E7%99%8C%E6%99%9A%E6%9C%9F%E5%A6%88%E5%A6%88%E4%B8%8B%E5%8E%A8%E7%94%B7%E5%AD%90%E4%BB%A5%E4%B8%BA%E5%9C%A8%E5%81%9A%E6%A2%A6",
+     "hot": 321735
     },
     {
-     "title": "流浪地球3新角色",
-     "url": "https://s.weibo.com/weibo?q=%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%833%E6%96%B0%E8%A7%92%E8%89%B2",
-     "hot": 336660
+     "title": "钟鸿森 Faker",
+     "url": "https://s.weibo.com/weibo?q=%E9%92%9F%E9%B8%BF%E6%A3%AE%20Faker",
+     "hot": 303608
     },
     {
-     "title": "余承东被曝不再直接负责华为大模型",
-     "url": "https://s.weibo.com/weibo?q=%E4%BD%99%E6%89%BF%E4%B8%9C%E8%A2%AB%E6%9B%9D%E4%B8%8D%E5%86%8D%E7%9B%B4%E6%8E%A5%E8%B4%9F%E8%B4%A3%E5%8D%8E%E4%B8%BA%E5%A4%A7%E6%A8%A1%E5%9E%8B",
-     "hot": 333486
+     "title": "桐心薇泯",
+     "url": "https://s.weibo.com/weibo?q=%E6%A1%90%E5%BF%83%E8%96%87%E6%B3%AF",
+     "hot": 302725
     },
     {
-     "title": "流浪地球 时间都去哪了",
-     "url": "https://s.weibo.com/weibo?q=%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%83%20%E6%97%B6%E9%97%B4%E9%83%BD%E5%8E%BB%E5%93%AA%E4%BA%86",
-     "hot": 330212
+     "title": "云黎发文回应女友",
+     "url": "https://s.weibo.com/weibo?q=%E4%BA%91%E9%BB%8E%E5%8F%91%E6%96%87%E5%9B%9E%E5%BA%94%E5%A5%B3%E5%8F%8B",
+     "hot": 300801
     },
     {
-     "title": "谢娜十年没联系张卫健",
-     "url": "https://s.weibo.com/weibo?q=%E8%B0%A2%E5%A8%9C%E5%8D%81%E5%B9%B4%E6%B2%A1%E8%81%94%E7%B3%BB%E5%BC%A0%E5%8D%AB%E5%81%A5",
-     "hot": 326680
+     "title": "华人华侨华裔到底什么区别",
+     "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%BA%BA%E5%8D%8E%E4%BE%A8%E5%8D%8E%E8%A3%94%E5%88%B0%E5%BA%95%E4%BB%80%E4%B9%88%E5%8C%BA%E5%88%AB",
+     "hot": 298998
     },
     {
-     "title": "陶喆自述在美国经历过种族歧视",
-     "url": "https://s.weibo.com/weibo?q=%E9%99%B6%E5%96%86%E8%87%AA%E8%BF%B0%E5%9C%A8%E7%BE%8E%E5%9B%BD%E7%BB%8F%E5%8E%86%E8%BF%87%E7%A7%8D%E6%97%8F%E6%AD%A7%E8%A7%86",
-     "hot": 323956
+     "title": "公婆默许儿子出轨与对方父母互称亲家",
+     "url": "https://s.weibo.com/weibo?q=%E5%85%AC%E5%A9%86%E9%BB%98%E8%AE%B8%E5%84%BF%E5%AD%90%E5%87%BA%E8%BD%A8%E4%B8%8E%E5%AF%B9%E6%96%B9%E7%88%B6%E6%AF%8D%E4%BA%92%E7%A7%B0%E4%BA%B2%E5%AE%B6",
+     "hot": 294990
     }
    ]
   },
   "zhihu": {
    "name": "知乎热榜",
-   "updateTime": "2026-12-09 17:08",
+   "updateTime": "2026-12-10 11:29",
    "url": "https://www.zhihu.com/hot",
    "data": [
     {
-     "title": "如何评价《流浪地球 3》首支片段？",
-     "url": "https://www.zhihu.com/question/2113935981166475077",
+     "title": "河南滑县学生多盛一碗饭被指重大违纪，教育局通报系教师表述不当，涉事教师已调离，如何看待此次处理结果？",
+     "url": "https://www.zhihu.com/question/2113782904920739994",
      "hot": ""
     },
     {
-     "title": "12月7日中央政治局会议释放了哪些信号？对普通人有何影响？",
-     "url": "https://www.zhihu.com/question/2113292723277120243",
+     "title": "美联储宣布加息 25 个基点，三月内迎来第二次加息，将会对市场带来哪些影响？",
+     "url": "https://www.zhihu.com/question/2114253866179093914",
      "hot": ""
     },
     {
-     "title": "中国公民梁杰财在纽约遇袭身亡，马斯克、王嘉尔、刘亦菲相继捐款，为什么这次事件能收获这么多关注？",
-     "url": "https://www.zhihu.com/question/2113731275160867813",
+     "title": "《流浪地球 3》中，为什么 MOSS 选择将人类文明数据存到黑洞上？",
+     "url": "https://www.zhihu.com/question/2114002529172452326",
      "hot": ""
     },
     {
-     "title": "腾讯音乐被曝流失 6400 万月活，是真的吗？为啥用户流失了这么多？",
-     "url": "https://www.zhihu.com/question/2113732610417504694",
+     "title": "顺丰回应被指「明知骗局仍配合发货」，涉事人员全停职，代收货款已冻结，如何看待该回应？还有哪些疑问待解？",
+     "url": "https://www.zhihu.com/question/2114097684562965978",
      "hot": ""
     },
     {
-     "title": "明知道100℃开水几十秒不能杀菌，人们饭前还是坚持用开水烫碗筷的原因是什么？",
-     "url": "https://www.zhihu.com/question/2112213200116650101",
+     "title": "纽约华裔厨师梁杰才被三名未成年黑人殴打身亡，为什么在美国引起这么大轰动？",
+     "url": "https://www.zhihu.com/question/2114084737396621471",
      "hot": ""
     },
     {
-     "title": "女子购「2 大 1 小」自助餐套餐被告知限 0.6 米以下儿童，这合理吗？这算文字游戏吗？",
-     "url": "https://www.zhihu.com/question/2113638702958244282",
+     "title": "美国众议院全体起立，为梁杰财默哀，多名亚裔手持梁杰财黑白照片，为什么说「梁杰财全国行动日」很有必要？",
+     "url": "https://www.zhihu.com/question/2114030240708220268",
      "hot": ""
     },
     {
-     "title": "台积电、三星暂停部分中国大陆客户先进制程车规芯片项目，哪些车企受到的影响最大？买智能电车要等等吗？",
-     "url": "https://www.zhihu.com/question/2113639528821019280",
+     "title": "为什么很多年纪大的人夹菜喜欢在盘子里翻来覆去，夹起来又放下去，反复几次才夹起来吃？",
+     "url": "https://www.zhihu.com/question/6386058711",
      "hot": ""
     },
     {
-     "title": "教育部提出将扩大 2027 届硕士研究生招生规模，哪些专业和领域有望成为扩招重点？此举将带来哪些影响？",
-     "url": "https://www.zhihu.com/question/2113625920615608822",
+     "title": "有一张余额为1元的卡，如果你不动卡里的钱，余额将每天翻一倍，你会选择从第几天起，再去动这张卡里的钱？",
+     "url": "https://www.zhihu.com/question/2112424919866857454",
      "hot": ""
     },
     {
-     "title": "有老外称学中文就去东北，在东北学习中文有哪些独特优势？",
-     "url": "https://www.zhihu.com/question/2110022340297991935",
+     "title": "中戏演员称自己能十分钟脱稿表演、反季节穿甲拍戏，但片酬一天600实在没法接，这个价格是高了还是低了？",
+     "url": "https://www.zhihu.com/question/2112142056915329102",
      "hot": ""
     },
     {
-     "title": "《流浪地球3》为什么分上、下部而不是把上部叫3，下部叫4？",
-     "url": "https://www.zhihu.com/question/2112487632051749581",
+     "title": "音乐软件进入付费时代，腾讯音乐两年月活流失达 6400 万，为何会出现这种情况？QQ 音乐究竟怎么了？",
+     "url": "https://www.zhihu.com/question/2113935603964420421",
      "hot": ""
     },
     {
-     "title": "妻儿因木桥断裂坠河离世，丈夫称木桥存在管理过失，当地表示已履行警示职责，政府无责，这个说法站得住脚吗？",
-     "url": "https://www.zhihu.com/question/2111866023108526196",
+     "title": "美国现任空军准将塔德·克拉克现身珠海航展观摩中国战机，他有何来头？此次现身释放了哪些信号？",
+     "url": "https://www.zhihu.com/question/2113657037091628893",
      "hot": ""
     },
     {
-     "title": "媒体称字节调整组织架构，抖音、TikTok、红果等业务整合，CEO梁汝波兼任大模型负责人，怎样解读？",
-     "url": "https://www.zhihu.com/question/2113719403187662925",
+     "title": "美联储加息25基点，预计2027年还要加2～3次，特朗普炮轰美联储扼杀经济，美联储鹰派节奏还能走多远？",
+     "url": "https://www.zhihu.com/question/2114260558400770721",
      "hot": ""
     }
    ]
   },
   "douyin": {
    "name": "抖音热点",
-   "updateTime": "2026-12-08 17:30",
+   "updateTime": "2026-12-10 11:29",
    "url": "https://www.douyin.com/hot",
    "data": [
     {
-     "title": "多家车企智驾要收费了",
-     "url": "https://www.douyin.com/search/%E5%A4%9A%E5%AE%B6%E8%BD%A6%E4%BC%81%E6%99%BA%E9%A9%BE%E8%A6%81%E6%94%B6%E8%B4%B9%E4%BA%86",
-     "hot": 12111533
+     "title": "皇马4:2阿森纳",
+     "url": "https://www.douyin.com/search/%E7%9A%87%E9%A9%AC4%3A2%E9%98%BF%E6%A3%AE%E7%BA%B3",
+     "hot": 12147293
     },
     {
      "title": "第十六届中国航展",
      "url": "https://www.douyin.com/search/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95",
-     "hot": 11809120
+     "hot": 11803847
     },
     {
-     "title": "推动中国经济航船破浪前行",
-     "url": "https://www.douyin.com/search/%E6%8E%A8%E5%8A%A8%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%88%AA%E8%88%B9%E7%A0%B4%E6%B5%AA%E5%89%8D%E8%A1%8C",
-     "hot": 11677005
+     "title": "就业“蓄水池”又添新活水",
+     "url": "https://www.douyin.com/search/%E5%B0%B1%E4%B8%9A%E2%80%9C%E8%93%84%E6%B0%B4%E6%B1%A0%E2%80%9D%E5%8F%88%E6%B7%BB%E6%96%B0%E6%B4%BB%E6%B0%B4",
+     "hot": 11290264
     },
     {
-     "title": "勇士120:119险胜鹈鹕",
-     "url": "https://www.douyin.com/search/%E5%8B%87%E5%A3%AB120%3A119%E9%99%A9%E8%83%9C%E9%B9%88%E9%B9%95",
-     "hot": 11117473
+     "title": "漠河迎-40℃极寒天气",
+     "url": "https://www.douyin.com/search/%E6%BC%A0%E6%B2%B3%E8%BF%8E-40%E2%84%83%E6%9E%81%E5%AF%92%E5%A4%A9%E6%B0%94",
+     "hot": 11149012
     },
     {
-     "title": "杨瀚森有望13日对阵老鹰复出",
-     "url": "https://www.douyin.com/search/%E6%9D%A8%E7%80%9A%E6%A3%AE%E6%9C%89%E6%9C%9B13%E6%97%A5%E5%AF%B9%E9%98%B5%E8%80%81%E9%B9%B0%E5%A4%8D%E5%87%BA",
-     "hot": 10543490
+     "title": "这是我的跨年穿搭",
+     "url": "https://www.douyin.com/search/%E8%BF%99%E6%98%AF%E6%88%91%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD",
+     "hot": 10545625
     },
     {
-     "title": "2026我的旅途之最",
-     "url": "https://www.douyin.com/search/2026%E6%88%91%E7%9A%84%E6%97%85%E9%80%94%E4%B9%8B%E6%9C%80",
-     "hot": 10466200
+     "title": "英伟达回应黄仁勋降薪",
+     "url": "https://www.douyin.com/search/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9B%9E%E5%BA%94%E9%BB%84%E4%BB%81%E5%8B%8B%E9%99%8D%E8%96%AA",
+     "hot": 10522726
     },
     {
-     "title": "潮汕XL版鱼丸名不虚传",
-     "url": "https://www.douyin.com/search/%E6%BD%AE%E6%B1%95XL%E7%89%88%E9%B1%BC%E4%B8%B8%E5%90%8D%E4%B8%8D%E8%99%9A%E4%BC%A0",
-     "hot": 9353055
+     "title": "胡先煦听伯伯的话咱去天津",
+     "url": "https://www.douyin.com/search/%E8%83%A1%E5%85%88%E7%85%A6%E5%90%AC%E4%BC%AF%E4%BC%AF%E7%9A%84%E8%AF%9D%E5%92%B1%E5%8E%BB%E5%A4%A9%E6%B4%A5",
+     "hot": 9395236
     },
     {
-     "title": "热爱生活的人永远闪闪发光",
-     "url": "https://www.douyin.com/search/%E7%83%AD%E7%88%B1%E7%94%9F%E6%B4%BB%E7%9A%84%E4%BA%BA%E6%B0%B8%E8%BF%9C%E9%97%AA%E9%97%AA%E5%8F%91%E5%85%89",
-     "hot": 9347613
+     "title": "飞行员郑鑫处置险情荣立一等功",
+     "url": "https://www.douyin.com/search/%E9%A3%9E%E8%A1%8C%E5%91%98%E9%83%91%E9%91%AB%E5%A4%84%E7%BD%AE%E9%99%A9%E6%83%85%E8%8D%A3%E7%AB%8B%E4%B8%80%E7%AD%89%E5%8A%9F",
+     "hot": 9353148
     },
     {
-     "title": "许昕这把给甲亢哥整懵了",
-     "url": "https://www.douyin.com/search/%E8%AE%B8%E6%98%95%E8%BF%99%E6%8A%8A%E7%BB%99%E7%94%B2%E4%BA%A2%E5%93%A5%E6%95%B4%E6%87%B5%E4%BA%86",
-     "hot": 9194750
+     "title": "美联储宣布加息25个基点",
+     "url": "https://www.douyin.com/search/%E7%BE%8E%E8%81%94%E5%82%A8%E5%AE%A3%E5%B8%83%E5%8A%A0%E6%81%AF25%E4%B8%AA%E5%9F%BA%E7%82%B9",
+     "hot": 9310129
     },
     {
-     "title": "抖音落日合唱派对宁波场官宣",
-     "url": "https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E8%90%BD%E6%97%A5%E5%90%88%E5%94%B1%E6%B4%BE%E5%AF%B9%E5%AE%81%E6%B3%A2%E5%9C%BA%E5%AE%98%E5%AE%A3",
-     "hot": 9146154
+     "title": "多特蒙德2:1国际米兰",
+     "url": "https://www.douyin.com/search/%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B72%3A1%E5%9B%BD%E9%99%85%E7%B1%B3%E5%85%B0",
+     "hot": 9304533
     },
     {
-     "title": "堆雪人大赛开始了",
-     "url": "https://www.douyin.com/search/%E5%A0%86%E9%9B%AA%E4%BA%BA%E5%A4%A7%E8%B5%9B%E5%BC%80%E5%A7%8B%E4%BA%86",
-     "hot": 9133228
+     "title": "三角洲纵横巅峰赛即将上线",
+     "url": "https://www.douyin.com/search/%E4%B8%89%E8%A7%92%E6%B4%B2%E7%BA%B5%E6%A8%AA%E5%B7%85%E5%B3%B0%E8%B5%9B%E5%8D%B3%E5%B0%86%E4%B8%8A%E7%BA%BF",
+     "hot": 9240752
     },
     {
-     "title": "送你一朵雪玫瑰",
-     "url": "https://www.douyin.com/search/%E9%80%81%E4%BD%A0%E4%B8%80%E6%9C%B5%E9%9B%AA%E7%8E%AB%E7%91%B0",
-     "hot": 9121893
+     "title": "碣石民俗巡游太震撼了",
+     "url": "https://www.douyin.com/search/%E7%A2%A3%E7%9F%B3%E6%B0%91%E4%BF%97%E5%B7%A1%E6%B8%B8%E5%A4%AA%E9%9C%87%E6%92%BC%E4%BA%86",
+     "hot": 9202291
     }
    ]
   },
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-10 02:13",
+   "updateTime": "2026-12-10 11:29",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
      "title": "沈腾·斯内普在霍格沃茨的第一堂课",
      "url": "https://www.bilibili.com/video/BV1uPCvzzEGC",
-     "hot": 2182530
-    },
-    {
-     "title": "MJ宇宙校园扎啤灭建国整上加攻速的了【全民AI制作人】",
-     "url": "https://www.bilibili.com/video/BV16XCbzrEVr",
-     "hot": 779474
-    },
-    {
-     "title": "去了一趟杭州。",
-     "url": "https://www.bilibili.com/video/BV1BUCiztE9z",
-     "hot": 1026175
+     "hot": 3251919
     },
     {
      "title": "日月双轮弹指改，“扎啤”二字逐家寻",
      "url": "https://www.bilibili.com/video/BV1BxCcz4EXR",
-     "hot": 631511
-    },
-    {
-     "title": "【自制ai动画】聊斋系列之《陆判》（上）",
-     "url": "https://www.bilibili.com/video/BV15ikQzZET6",
-     "hot": 1885934
-    },
-    {
-     "title": "被困在失去她的那一天，《她死在分手那天》如果注定要分别，那我们为何要相遇？【B站AI影视片场】",
-     "url": "https://www.bilibili.com/video/BV1YvkSzDENs",
-     "hot": 1338102
+     "hot": 1270990
     },
     {
      "title": "《异环》异能者群像丨造访格赫罗斯岛",
      "url": "https://www.bilibili.com/video/BV13DkZzkE2w",
-     "hot": 918792
+     "hot": 1179312
     },
     {
-     "title": "行吧",
-     "url": "https://www.bilibili.com/video/BV1TACczGEoD",
-     "hot": 3185444
+     "title": "去了一趟杭州。",
+     "url": "https://www.bilibili.com/video/BV1BUCiztE9z",
+     "hot": 1562969
     },
     {
-     "title": "谁是2026年最烂的电影？爆笑盘点年度十大烂片！烂出精彩烂出水平！",
-     "url": "https://www.bilibili.com/video/BV1ytCazxEon",
-     "hot": 742249
+     "title": "《归环》「再日谈测试」招募实机PV",
+     "url": "https://www.bilibili.com/video/BV1gE1Wz7EwV",
+     "hot": 6780150
     },
     {
-     "title": "天妒英才！日本音乐制作人麻枝准生涯十曲全回顾，享年51岁！（谨以此视频悼念这位把「爱」与「羁绊」带给我们的伟大音乐人）",
-     "url": "https://www.bilibili.com/video/BV1XRCFzmEkj",
-     "hot": 911633
+     "title": "MJ宇宙校园扎啤灭建国整上加攻速的了【全民AI制作人】",
+     "url": "https://www.bilibili.com/video/BV16XCbzrEVr",
+     "hot": 1265947
     },
     {
-     "title": "什么？宗门师兄师姐为守护小师妹，全国各地飞来开启最强形态",
-     "url": "https://www.bilibili.com/video/BV1NNkfzPEdi",
-     "hot": 1337077
+     "title": "操控文具做的飞机和战车？童年幻想成真！我做了一款以文具为主角的射击游戏！《桌面前线》",
+     "url": "https://www.bilibili.com/video/BV1mZkdzFEQc",
+     "hot": 276180
     },
     {
-     "title": "《宇宙级运动员》",
-     "url": "https://www.bilibili.com/video/BV1SqCYzMEZN",
-     "hot": 1025352
+     "title": "观众苦等10年，9.2分悬疑神剧回归！跨越时空，重写结局！韩剧《信号》续作《第二个信号》",
+     "url": "https://www.bilibili.com/video/BV18pCizLE2N",
+     "hot": 645204
+    },
+    {
+     "title": "玉米投手为什么能投出黄油?【动画】",
+     "url": "https://www.bilibili.com/video/BV1WXkfzcEH8",
+     "hot": 2701528
+    },
+    {
+     "title": "灭霸：我会找到完美时间线 - 《扎啤者联盟》【AI全民制作人】",
+     "url": "https://www.bilibili.com/video/BV16ECczwEmm",
+     "hot": 392081
+    },
+    {
+     "title": "十五五，中国如何把工业优势变成AI优势？",
+     "url": "https://www.bilibili.com/video/BV16NCizoEcW",
+     "hot": 814612
+    },
+    {
+     "title": "“我能听见旁白在说什么，可它……好没素质！”（圣诞小剧场～）",
+     "url": "https://www.bilibili.com/video/BV1rFCizcEfG",
+     "hot": 321927
     }
    ]
   }
@@ -550,63 +550,63 @@ var WB_DATA = {
  ],
  "techNews": [
   {
-   "title": "102万员工一年社保交200亿！比亚迪高管：要求合作伙伴也足额交社保",
-   "url": "https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcnsey2476157.shtml",
+   "title": "英伟达将黄仁勋年薪降至1美元 提交10-Q文件",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqver6053995.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "OpenAI 与微软联手出击，用最新 AI 模型成功化解 .NET 严重安全危机",
-   "url": "https://finance.sina.com.cn/tech/digi/2026-12-09/doc-inkcnset2759948.shtml",
+   "title": "SpaceX CFO 称仍希望与特斯拉保持合作",
+   "url": "https://finance.sina.com.cn/tech/digi/2026-12-10/doc-inkcqznr3702500.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "去了趟开源鸿蒙养老院  我发现老人们过得比我还科幻",
-   "url": "https://finance.sina.com.cn/tech/it/2026-12-08/doc-inkckphr6750422.shtml",
+   "title": "张雪要向美的学管理！未来或聘请CEO",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-10/doc-inkcqeie6815134.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "一瓶卖10亿！“土味饮料”逆势翻红  山姆、胖东来又出“断货王”",
-   "url": "https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcnwnr2749516.shtml",
+   "title": "波音裁员近 500 人，公司称不影响提升 737 MAX 客机产量",
+   "url": "https://finance.sina.com.cn/tech/digi/2026-12-10/doc-inkcqznu6472686.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "火星人副总朱福县身兼三职 去年董事长薪酬缩水他加薪71万",
-   "url": "https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcnwnw2436293.shtml",
+   "title": "张雪向方洪波取经！互赠硬核手办 聊管理直言两千人都管得累死",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-10/doc-inkcqznr3700358.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "OpenAI新模型藏不住了！GPT-6.3实测曝光：速度更快 成本不到对手一半",
-   "url": "https://finance.sina.com.cn/tech/discovery/2026-12-09/doc-inkcnwnu5660671.shtml",
+   "title": "顺丰回应“货到付款”事件：涉事人员全部停职 相关货款已冻结",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-10/doc-inkcqeie6820731.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "从“一人多端”到“组织可托付”：快手技术沙龙探讨大前端AI交付实践路径",
-   "url": "http://client.sina.com.cn/pmnews/2026-12-08/doc-inkcmqtk6078884.shtml",
+   "title": "小红书回应孵化社交类产品“PhaseNow”：站内社交功能探索，功能还在持续孵化迭代",
+   "url": "https://finance.sina.com.cn/tob/2026-12-10/doc-inkcrfuq9753827.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "2026华为运动健康沟通会：以持续技术创新让主动健康管理走进日常",
-   "url": "https://finance.sina.com.cn/tech/mobile/n/n/2026-12-09/doc-inkcqehz3979391.shtml",
+   "title": "比亚迪杜国忠：搭载辅助驾驶车型保有量突破419万台，天神之眼坚持软件标配，不搞订阅收费",
+   "url": "https://finance.sina.com.cn/tech/2026-12-10/doc-inkcrfum6052438.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "血糖血压双线协同，华为穿戴以全栈医疗生态重构慢病管理格局",
-   "url": "https://finance.sina.com.cn/tech/mobile/n/n/2026-12-09/doc-inkcqeic0018215.shtml",
+   "title": "小米公开循环语言模型MiMiMo：罗福莉带队，大幅提升参数效率和Token效率",
+   "url": "https://finance.sina.com.cn/tech/2026-12-10/doc-inkcrfuq9715779.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "美联储主席沃什预计将再次在利率问题上违逆特朗普",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcqeia9980886.shtml",
+   "title": "上海人形机器人青少年科技教育基地开幕",
+   "url": "https://finance.sina.com.cn/tech/2026-12-10/doc-inkcrfuq9714903.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "网易云音乐董事会变动：李勇辞任执行董事，技术副总裁陈锦海接任",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcpxyz6321613.shtml",
+   "title": "吉利银河M8上市：全系标配激光雷达与千里浩瀚H5辅助驾驶方案，限时先享价16.98万元起",
+   "url": "https://finance.sina.com.cn/tech/2026-12-10/doc-inkcrfus6484692.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "得冷率83%！美的“理想家V”中央空调发布，高管喊话行业“不服来战”",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcpxzh6841143.shtml",
+   "title": "阿里健康与千问达成战略合作：供应链接入千问，共建AI健康管家",
+   "url": "https://finance.sina.com.cn/tech/2026-12-10/doc-inkcrfup3726390.shtml",
    "source": "新浪科技"
   }
  ]
