@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-11 21:17",
+ "updatedAt": "2026-12-12 05:12",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-11 21:17",
+   "updateTime": "2026-12-12 05:12",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
+     "title": "《崩坏：星穹铁道》无名底片PV：「终点站：第1场」",
+     "url": "https://www.bilibili.com/video/BV19ECLztELy",
+     "hot": 2336189
+    },
+    {
      "title": "《无礼治无理》1-4合集【AI月月抢位赛】",
      "url": "https://www.bilibili.com/video/BV1EVC7zzEFw",
-     "hot": 4198983
+     "hot": 5110551
     },
     {
-     "title": "异种危机，死亡潜伏 |《穿越火线：潜伏》 TGA 宣传视频",
-     "url": "https://www.bilibili.com/video/BV1nrCizAE1Z",
-     "hot": 1717213
-    },
-    {
-     "title": "尸潮将至｜《喋血复仇2》首曝PV",
-     "url": "https://www.bilibili.com/video/BV16PCiztEJM",
-     "hot": 1918615
-    },
-    {
-     "title": "【纪录片】人生一串 第四季 06 相契相忘",
-     "url": "https://www.bilibili.com/video/BV1hLCezGEdb",
-     "hot": 1267404
-    },
-    {
-     "title": "【独家】《镇魂街 第五季》第1集 王国行动【12月国创】",
-     "url": "https://www.bilibili.com/video/BV1CWCEzDEHr",
-     "hot": 2351180
-    },
-    {
-     "title": "《白银之城》TGA 2026宣传PV | 踏火而行",
-     "url": "https://www.bilibili.com/video/BV1WWCEzQEVr",
-     "hot": 1111378
-    },
-    {
-     "title": "《崩坏：星穹铁道》TGA参展视频：「两片星空，一场邂逅」",
-     "url": "https://www.bilibili.com/video/BV1MyCWzkE84",
-     "hot": 2155320
-    },
-    {
-     "title": "【oc/手书】【譬如我】生日作",
-     "url": "https://www.bilibili.com/video/BV1M5CzzEEum",
-     "hot": 817816
-    },
-    {
-     "title": "【考前一晚速通四六级】蒙题技巧、抢分秘诀",
-     "url": "https://www.bilibili.com/video/BV15WCJz6ESg",
-     "hot": 695847
-    },
-    {
-     "title": "【25分钟速通四六级】听读写译⚡️抢分焚决⚡️",
-     "url": "https://www.bilibili.com/video/BV1UDCjzsEaA",
-     "hot": 842215
+     "title": "情书",
+     "url": "https://www.bilibili.com/video/BV1STCxz1Evr",
+     "hot": 517896
     },
     {
      "title": "“如果不帮 他妈妈会很难过吧”",
      "url": "https://www.bilibili.com/video/BV1F8CzzMEyr",
-     "hot": 2551268
+     "hot": 3243342
+    },
+    {
+     "title": "【独家】《镇魂街 第五季》第1集 王国行动【12月国创】",
+     "url": "https://www.bilibili.com/video/BV1CWCEzDEHr",
+     "hot": 2854385
+    },
+    {
+     "title": "【考前一晚速通四六级】蒙题技巧、抢分秘诀",
+     "url": "https://www.bilibili.com/video/BV15WCJz6ESg",
+     "hot": 1264175
+    },
+    {
+     "title": "这天气德爷跟贝爷来了也得喊爸爸",
+     "url": "https://www.bilibili.com/video/BV1LiCtzeE9p",
+     "hot": 595676
+    },
+    {
+     "title": "【oc/手书】【譬如我】生日作",
+     "url": "https://www.bilibili.com/video/BV1M5CzzEEum",
+     "hot": 1129317
+    },
+    {
+     "title": "《绝区零》绳网热门丨发牌888",
+     "url": "https://www.bilibili.com/video/BV19ZCszQEFD",
+     "hot": 457743
     },
     {
      "title": "零门槛看懂《复联5》！两万字讲透《复联4》后33部影视剧！进影院前必看！",
      "url": "https://www.bilibili.com/video/BV13DCEzPEi7",
-     "hot": 927689
+     "hot": 1157419
+    },
+    {
+     "title": "《 结 婚 》",
+     "url": "https://www.bilibili.com/video/BV1MBCJzcESP",
+     "hot": 940330
+    },
+    {
+     "title": "实拍白内障手术，医生在你的眼球里做了什么？",
+     "url": "https://www.bilibili.com/video/BV1rCCszwEzx",
+     "hot": 553011
     }
    ]
   }
@@ -580,6 +580,26 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
+   "title": "基金经理：AI投资下一阶段将更有利于前沿模型开发商",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcusnx3303315.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "可灵AI 4.5 preview模型已开启内测",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcusnx3297583.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "脑虎科技“三全”言语脑机接口启动GCP注册临床试验",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcunfm6334585.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "AI提效成果显现 高盛据悉考虑削减初级银行家招聘规模",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcunez3373040.shtml",
+   "source": "新浪科技"
+  },
+  {
    "title": "欧莱雅诉盒马商标侵权案12月9日开庭",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcunfe5863768.shtml",
    "source": "新浪科技"
@@ -587,26 +607,6 @@ var WB_DATA = {
   {
    "title": "B站因电信网络诈骗问题被约谈 官方暂无回应",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcunfm6268355.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "国产GPU跑通331亿参数视频模型后训练，炫佳科技在无锡完成阶段性验证",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcufxh5952053.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "从徐汇滨江出发，把华东算力“串”成一张网",
-   "url": "https://finance.sina.com.cn/wm/2026-12-11/doc-inkcufxh5951134.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "10%股权转让披露延期，阿维塔：意向受让方需就交易细节做进一步确认，信息披露期进行依规延长",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcufxm4953924.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "连续24个季度全球第一，联发科旗舰芯片高端化势头强劲",
-   "url": "https://finance.sina.com.cn/tech/mobile/n/2026-12-11/doc-inkcufxm4914763.shtml",
    "source": "新浪科技"
   }
  ]
