@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-11 14:04",
+ "updatedAt": "2026-12-11 21:17",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-11 14:04",
+   "updateTime": "2026-12-11 21:17",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "《崩坏：星穹铁道》TGA参展视频：「两片星空，一场邂逅」",
-     "url": "https://www.bilibili.com/video/BV1MyCWzkE84",
-     "hot": 1063686
-    },
-    {
-     "title": "《明日方舟：终末地》TGA2026宣传PV",
-     "url": "https://www.bilibili.com/video/BV1VeCWzJEgS",
-     "hot": 762827
-    },
-    {
-     "title": "《鸣潮》TGA2026宣传视频 | 隧铠充能已完毕",
-     "url": "https://www.bilibili.com/video/BV1BBCEz3E5z",
-     "hot": 646092
-    },
-    {
-     "title": "【纪录片】人生一串 第四季 06 相契相忘",
-     "url": "https://www.bilibili.com/video/BV1hLCezGEdb",
-     "hot": 948283
-    },
-    {
-     "title": "【独家】《镇魂街 第五季》第1集 王国行动【12月国创】",
-     "url": "https://www.bilibili.com/video/BV1CWCEzDEHr",
-     "hot": 771159
-    },
-    {
-     "title": "“如果不帮 他妈妈会很难过吧”",
-     "url": "https://www.bilibili.com/video/BV1F8CzzMEyr",
-     "hot": 1107383
+     "title": "《无礼治无理》1-4合集【AI月月抢位赛】",
+     "url": "https://www.bilibili.com/video/BV1EVC7zzEFw",
+     "hot": 4198983
     },
     {
      "title": "异种危机，死亡潜伏 |《穿越火线：潜伏》 TGA 宣传视频",
      "url": "https://www.bilibili.com/video/BV1nrCizAE1Z",
-     "hot": 272820
+     "hot": 1717213
     },
     {
-     "title": "零门槛看懂《复联5》！两万字讲透《复联4》后33部影视剧！进影院前必看！",
-     "url": "https://www.bilibili.com/video/BV13DCEzPEi7",
-     "hot": 466808
+     "title": "尸潮将至｜《喋血复仇2》首曝PV",
+     "url": "https://www.bilibili.com/video/BV16PCiztEJM",
+     "hot": 1918615
     },
     {
-     "title": "还原我车祸昏迷后做的梦",
-     "url": "https://www.bilibili.com/video/BV13CCqzDEhw",
-     "hot": 790925
+     "title": "【纪录片】人生一串 第四季 06 相契相忘",
+     "url": "https://www.bilibili.com/video/BV1hLCezGEdb",
+     "hot": 1267404
     },
     {
-     "title": "我剪了个指甲，我家猫以为我的爪子被咬掉了",
-     "url": "https://www.bilibili.com/video/BV1saCezhEDj",
-     "hot": 1244739
+     "title": "【独家】《镇魂街 第五季》第1集 王国行动【12月国创】",
+     "url": "https://www.bilibili.com/video/BV1CWCEzDEHr",
+     "hot": 2351180
     },
     {
-     "title": "【萌黄一槽】旗木卡卡西·宇智波带土[神威连结]全技能爆料！神威空间接力选手上线！",
-     "url": "https://www.bilibili.com/video/BV1QDCEzAEfJ",
-     "hot": 1471447
+     "title": "《白银之城》TGA 2026宣传PV | 踏火而行",
+     "url": "https://www.bilibili.com/video/BV1WWCEzQEVr",
+     "hot": 1111378
+    },
+    {
+     "title": "《崩坏：星穹铁道》TGA参展视频：「两片星空，一场邂逅」",
+     "url": "https://www.bilibili.com/video/BV1MyCWzkE84",
+     "hot": 2155320
     },
     {
      "title": "【oc/手书】【譬如我】生日作",
      "url": "https://www.bilibili.com/video/BV1M5CzzEEum",
-     "hot": 345840
+     "hot": 817816
+    },
+    {
+     "title": "【考前一晚速通四六级】蒙题技巧、抢分秘诀",
+     "url": "https://www.bilibili.com/video/BV15WCJz6ESg",
+     "hot": 695847
+    },
+    {
+     "title": "【25分钟速通四六级】听读写译⚡️抢分焚决⚡️",
+     "url": "https://www.bilibili.com/video/BV1UDCjzsEaA",
+     "hot": 842215
+    },
+    {
+     "title": "“如果不帮 他妈妈会很难过吧”",
+     "url": "https://www.bilibili.com/video/BV1F8CzzMEyr",
+     "hot": 2551268
+    },
+    {
+     "title": "零门槛看懂《复联5》！两万字讲透《复联4》后33部影视剧！进影院前必看！",
+     "url": "https://www.bilibili.com/video/BV13DCEzPEi7",
+     "hot": 927689
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "出售中国区业务？万豪国际集团否认相关传闻",
-   "url": "https://finance.sina.com.cn/tob/2026-12-11/doc-inkctvin5939018.shtml",
+   "title": "欧莱雅诉盒马商标侵权案12月9日开庭",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcunfe5863768.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "网易《燕云十六声》获TGA 2026“最佳移动游戏”",
-   "url": "https://finance.sina.com.cn/tob/2026-12-11/doc-inkctqzm3428716.shtml",
+   "title": "B站因电信网络诈骗问题被约谈 官方暂无回应",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcunfm6268355.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "高德发布全空间智能无人体系运营平台，携手横琴打造全国首个全空间无人体系智慧岛",
-   "url": "https://finance.sina.com.cn/tob/2026-12-11/doc-inkctqzv6381542.shtml",
+   "title": "国产GPU跑通331亿参数视频模型后训练，炫佳科技在无锡完成阶段性验证",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcufxh5952053.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "中国最北闪充站！比亚迪漠河闪充站投运，极寒实测12分钟充饱",
-   "url": "https://finance.sina.com.cn/tech/2026-12-11/doc-inkctqzv6380597.shtml",
+   "title": "从徐汇滨江出发，把华东算力“串”成一张网",
+   "url": "https://finance.sina.com.cn/wm/2026-12-11/doc-inkcufxh5951134.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "拼多多人事调整：财务副总裁刘珺因个人原因辞职，李炯接任",
-   "url": "https://finance.sina.com.cn/tob/2026-12-11/doc-inkctqzq6003085.shtml",
+   "title": "10%股权转让披露延期，阿维塔：意向受让方需就交易细节做进一步确认，信息披露期进行依规延长",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcufxm4953924.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "一加 Turbo 7 Pro 首发风神战甲散热系统，解锁 Turbo 档 185FPS 持久满帧体验",
-   "url": "https://finance.sina.com.cn/tech/mobile/n/n/2026-12-11/doc-inkctqzv6363298.shtml",
+   "title": "连续24个季度全球第一，联发科旗舰芯片高端化势头强劲",
+   "url": "https://finance.sina.com.cn/tech/mobile/n/2026-12-11/doc-inkcufxm4914763.shtml",
    "source": "新浪科技"
   }
  ]
