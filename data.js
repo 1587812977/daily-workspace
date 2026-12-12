@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-12 21:23",
+ "updatedAt": "2026-12-13 03:56",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-12 21:23",
+   "updateTime": "2026-12-13 03:56",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "《白银之城》角色PV - 灰姑娘：灰烬的童话",
-     "url": "https://www.bilibili.com/video/BV11pCEzHEA2",
-     "hot": 2951112
+     "title": "《猫咪代码解析》",
+     "url": "https://www.bilibili.com/video/BV1AECxzTEbv",
+     "hot": 1913937
     },
     {
-     "title": "新番时光机！太逆天了！十年前的观众都在看什么？「2016年10月篇」泛式",
-     "url": "https://www.bilibili.com/video/BV15kywztEF9",
-     "hot": 169774
+     "title": "大家四六级考试顺利",
+     "url": "https://www.bilibili.com/video/BV1ZDC4zNEyN",
+     "hot": 1209320
     },
     {
      "title": "【独家】《凡人修仙传之慕兰之战》第28集【总第204集】",
      "url": "https://www.bilibili.com/video/BV1fwCozJEgq",
-     "hot": 3904227
-    },
-    {
-     "title": "【逆水寒×洛天依】新歌首曝 |《跳出虚拟》：我想要站在你面前！",
-     "url": "https://www.bilibili.com/video/BV1LjC7zqESQ",
-     "hot": 999652
-    },
-    {
-     "title": "《猫咪代码解析》",
-     "url": "https://www.bilibili.com/video/BV1AECxzTEbv",
-     "hot": 929836
+     "hot": 4606603
     },
     {
      "title": "搞笑小品之当人工智能有意识",
      "url": "https://www.bilibili.com/video/BV1wikUzwET7",
-     "hot": 1208185
+     "hot": 1629380
     },
     {
-     "title": "我用10000张卡纸，做星月夜",
-     "url": "https://www.bilibili.com/video/BV1J8CtzBE6k",
-     "hot": 1709291
+     "title": "特厨探店|标准，好吃，好看的天津菜！",
+     "url": "https://www.bilibili.com/video/BV1gpCfzyEzN",
+     "hot": 855088
     },
     {
-     "title": "考研政治抄材料（2小时速成大题）",
-     "url": "https://www.bilibili.com/video/BV1EUCfzoEmC",
-     "hot": 414727
+     "title": "我逃离了全世界最恐怖的监狱",
+     "url": "https://www.bilibili.com/video/BV1oMCozLEPz",
+     "hot": 970000
     },
     {
-     "title": "尸潮将至｜《喋血复仇2》首曝PV",
-     "url": "https://www.bilibili.com/video/BV16PCiztEJM",
-     "hot": 5032449
+     "title": "大肥鱼适合做女朋友吗？（5）",
+     "url": "https://www.bilibili.com/video/BV18fCpzVEma",
+     "hot": 532607
+    },
+    {
+     "title": "“睡 莲”",
+     "url": "https://www.bilibili.com/video/BV1XFCxznEMy",
+     "hot": 871423
+    },
+    {
+     "title": "新番时光机！太逆天了！十年前的观众都在看什么？「2016年10月篇」泛式",
+     "url": "https://www.bilibili.com/video/BV15kywztEF9",
+     "hot": 392324
     },
     {
      "title": "【纪录片】守护解放西·传承季 第4集 角落的微痕",
      "url": "https://www.bilibili.com/video/BV1g6CWzLEQ3",
-     "hot": 1842174
+     "hot": 2022818
     },
     {
-     "title": "不是武峰不给面子",
-     "url": "https://www.bilibili.com/video/BV1iQCszdEWV",
-     "hot": 1318597
+     "title": "考研政治抄材料（2小时速成大题）",
+     "url": "https://www.bilibili.com/video/BV1EUCfzoEmC",
+     "hot": 537963
     },
     {
-     "title": "「第2晚」假如每晚停电一小时，黑暗里会多出一只怪物",
-     "url": "https://www.bilibili.com/video/BV1VrCtzcEa5",
-     "hot": 1054347
+     "title": "【音乐剧】\"我们早就是共犯了啊\"|刻绫同人",
+     "url": "https://www.bilibili.com/video/BV1gACxzJE6T",
+     "hot": 432222
     }
    ]
   }
@@ -580,6 +580,26 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
+   "title": "特朗普称俄乌实现和平后，他将赴乌克兰访问",
+   "url": "https://finance.sina.com.cn/7x24/2026-12-13/doc-inkcxfzt2585584.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "特朗普签署临时支出法案，避免政府停摆",
+   "url": "https://finance.sina.com.cn/7x24/2026-12-13/doc-inkcxhac5540420.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "印度收紧WhatsApp等通讯软件SIM卡绑定规定",
+   "url": "https://finance.sina.com.cn/7x24/2026-12-12/doc-inkcwvmx2765412.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "Anthropic将于12月21日加入纳斯达克100指数 CoreWeave将被移除",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcwvnf4229551.shtml",
+   "source": "新浪科技"
+  },
+  {
    "title": "消息称腾讯将取消晋升答辩，官方暂无回应",
    "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcwrei4276877.shtml",
    "source": "新浪科技"
@@ -587,26 +607,6 @@ var WB_DATA = {
   {
    "title": "Kimi与华为昇腾完成K3.1Pro超节点训推适配",
    "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcwkwc2886125.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "纳米大片流水线桌面版上线：AI接手电脑，本地生成0费用",
-   "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcwkwh5301386.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "追觅回应旗下多家公司股权冻结：不等同于资产处置，不影响日常经营",
-   "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcwkwh5291945.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "OpenAI推迟公布首款消费级硬件设备，亮相时间由2026年延至2027年",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcweqk5404750.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "奇瑞、蔚来、江淮等联手！拟成立合营企业：业务范围曝光",
-   "url": "https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcweqp4403049.shtml",
    "source": "新浪科技"
   }
  ]
