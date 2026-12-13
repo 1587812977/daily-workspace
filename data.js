@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-13 19:17",
+ "updatedAt": "2026-12-14 03:21",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-13 19:18",
+   "updateTime": "2026-12-14 03:21",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "我体验了美国华人警察的一天！随时准备清空弹夹？",
-     "url": "https://www.bilibili.com/video/BV1wQyAz3ELp",
-     "hot": 1943914
-    },
-    {
-     "title": "《最后の晚餐》",
-     "url": "https://www.bilibili.com/video/BV1N2CHzYEkK",
-     "hot": 1820434
-    },
-    {
-     "title": "作者饿坏了做出来的游戏",
-     "url": "https://www.bilibili.com/video/BV13HCLzxEBG",
-     "hot": 1090546
-    },
-    {
-     "title": "【纪录片】单挑荒野：火之章 01 厄瓜多尔（上）",
-     "url": "https://www.bilibili.com/video/BV1xsCaztEcb",
-     "hot": 3747773
-    },
-    {
-     "title": "《白银之城》角色PV - 灰姑娘：灰烬的童话",
-     "url": "https://www.bilibili.com/video/BV11pCEzHEA2",
-     "hot": 5077177
-    },
-    {
-     "title": "酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒",
-     "url": "https://www.bilibili.com/video/BV1qdyczfEPu",
-     "hot": 669557
-    },
-    {
-     "title": "“小时候的抽象行为，你还记得几条？”",
-     "url": "https://www.bilibili.com/video/BV1NSCdzbEWK",
-     "hot": 3693804
-    },
-    {
-     "title": "如何造假一件国宝？",
-     "url": "https://www.bilibili.com/video/BV1vzCtzaECm",
-     "hot": 1585904
-    },
-    {
-     "title": "【AI娘在大学】9~12集合集篇【AI整活放映厅】",
-     "url": "https://www.bilibili.com/video/BV1TZywz7EAK",
-     "hot": 928160
-    },
-    {
-     "title": "【独家】牧神记 第113集 父与子",
-     "url": "https://www.bilibili.com/video/BV1x7ywzyEJ9",
-     "hot": 1361733
+     "title": "赛博朋克：大卫，你太依赖“使俺胃舒坦”了",
+     "url": "https://www.bilibili.com/video/BV1A3yNzjEVt",
+     "hot": 397331
     },
     {
      "title": "被嫌弃的番茄的一生：它到底背过多少黑锅？",
      "url": "https://www.bilibili.com/video/BV1qTyMz1EKj",
-     "hot": 765154
+     "hot": 1686966
+    },
+    {
+     "title": "Justin Bieber《库奇玛齐以给给，废废已废废》",
+     "url": "https://www.bilibili.com/video/BV1fEyNz6ED5",
+     "hot": 772737
+    },
+    {
+     "title": "【纪录片】单挑荒野：火之章 01 厄瓜多尔（上）",
+     "url": "https://www.bilibili.com/video/BV1xsCaztEcb",
+     "hot": 4050527
+    },
+    {
+     "title": "悟空：我留下的证据",
+     "url": "https://www.bilibili.com/video/BV1aMyPzbEh8",
+     "hot": 717816
+    },
+    {
+     "title": "“小时候的抽象行为，你还记得几条？”",
+     "url": "https://www.bilibili.com/video/BV1NSCdzbEWK",
+     "hot": 3989756
+    },
+    {
+     "title": "救援者反被遇难家属告上法庭，4.21秦岭徒步穿越事件",
+     "url": "https://www.bilibili.com/video/BV1X8yNzAEhP",
+     "hot": 1043272
     },
     {
      "title": "为什么美国宁可逼出中国自研，也要卡死英伟达？｜脱下皮衣的黄仁勋是英伟达 2.0 的启幕",
      "url": "https://www.bilibili.com/video/BV11EyFzKEWv",
-     "hot": 983224
+     "hot": 1261972
+    },
+    {
+     "title": "我体验了美国华人警察的一天！随时准备清空弹夹？",
+     "url": "https://www.bilibili.com/video/BV1wQyAz3ELp",
+     "hot": 2773499
+    },
+    {
+     "title": "【独家】牧神记 第113集 父与子",
+     "url": "https://www.bilibili.com/video/BV1x7ywzyEJ9",
+     "hot": 1835152
+    },
+    {
+     "title": "《癫佬外传2》一口气纯享版【AI全民制作人】",
+     "url": "https://www.bilibili.com/video/BV1R6Czz8EZZ",
+     "hot": 1419168
+    },
+    {
+     "title": "酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒",
+     "url": "https://www.bilibili.com/video/BV1qdyczfEPu",
+     "hot": 994514
     }
    ]
   }
@@ -580,6 +580,16 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
+   "title": "昇腾携手联盟机构与产业伙伴发布AI开源开放生态共建倡议，已与90多个主流开源社区深度融合",
+   "url": "https://finance.sina.com.cn/tech/2026-12-13/doc-inkcyyma4472392.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "普京称俄罗斯萨尔马特导弹系统已投入战斗值班",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-13/doc-inkcyyma4445217.shtml",
+   "source": "新浪科技"
+  },
+  {
    "title": "雷鸟创新发布第四代彩色光学系统，雷鸟iO+首发搭载",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcypvh4586374.shtml",
    "source": "新浪科技"
@@ -597,16 +607,6 @@ var WB_DATA = {
   {
    "title": "卡地亚咖啡单把“意式”写成“意试”，门店称系第三方制作",
    "url": "https://finance.sina.com.cn/tech/2026-12-13/doc-inkcycfn4745510.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "AI再次挑战百年数学难题！OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcycfr3744155.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "IDC：追觅扫地机前三季度欧洲第一，销额份额达35.8%",
-   "url": "https://finance.sina.com.cn/tech/internet/2026-12-13/doc-inkcycfn4715765.shtml",
    "source": "新浪科技"
   }
  ]
