@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-13 12:49",
+ "updatedAt": "2026-12-13 19:17",
  "aihotHot": [
   {
    "rank": 1,
@@ -131,94 +131,94 @@ var WB_DATA = {
  "hotLists": {
   "weibo": {
    "name": "微博热搜",
-   "updateTime": "2026-12-13 12:49",
+   "updateTime": "2026-12-13 19:18",
    "url": "https://s.weibo.com/top/summary",
    "data": [
     {
-     "title": "南京大屠杀",
-     "url": "https://s.weibo.com/weibo?q=%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80",
-     "hot": 1145220
+     "title": "仅3C认证的充电宝或不能登机",
+     "url": "https://s.weibo.com/weibo?q=%E4%BB%853C%E8%AE%A4%E8%AF%81%E7%9A%84%E5%85%85%E7%94%B5%E5%AE%9D%E6%88%96%E4%B8%8D%E8%83%BD%E7%99%BB%E6%9C%BA",
+     "hot": 1108586
     },
     {
-     "title": "今年国家公祭仪式没有幸存者到场",
-     "url": "https://s.weibo.com/weibo?q=%E4%BB%8A%E5%B9%B4%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E4%BB%AA%E5%BC%8F%E6%B2%A1%E6%9C%89%E5%B9%B8%E5%AD%98%E8%80%85%E5%88%B0%E5%9C%BA",
-     "hot": 815346
+     "title": "国家公祭日南京地铁有1站只过不停",
+     "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E6%9C%891%E7%AB%99%E5%8F%AA%E8%BF%87%E4%B8%8D%E5%81%9C",
+     "hot": 799238
     },
     {
-     "title": "9图了解G20知识点",
-     "url": "https://s.weibo.com/weibo?q=9%E5%9B%BE%E4%BA%86%E8%A7%A3G20%E7%9F%A5%E8%AF%86%E7%82%B9",
-     "hot": 805198
+     "title": "多项举措推动经济持续向新向优向好",
+     "url": "https://s.weibo.com/weibo?q=%E5%A4%9A%E9%A1%B9%E4%B8%BE%E6%8E%AA%E6%8E%A8%E5%8A%A8%E7%BB%8F%E6%B5%8E%E6%8C%81%E7%BB%AD%E5%90%91%E6%96%B0%E5%90%91%E4%BC%98%E5%90%91%E5%A5%BD",
+     "hot": 645479
     },
     {
-     "title": "孙颖莎鹰眼挑战成功",
-     "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E9%B9%B0%E7%9C%BC%E6%8C%91%E6%88%98%E6%88%90%E5%8A%9F",
-     "hot": 796713
+     "title": "医保不再为价高药多付费",
+     "url": "https://s.weibo.com/weibo?q=%E5%8C%BB%E4%BF%9D%E4%B8%8D%E5%86%8D%E4%B8%BA%E4%BB%B7%E9%AB%98%E8%8D%AF%E5%A4%9A%E4%BB%98%E8%B4%B9",
+     "hot": 645080
     },
     {
-     "title": "这是今日的南京",
-     "url": "https://s.weibo.com/weibo?q=%E8%BF%99%E6%98%AF%E4%BB%8A%E6%97%A5%E7%9A%84%E5%8D%97%E4%BA%AC",
-     "hot": 778075
+     "title": "日右翼围攻我驻日使馆国家公祭日帖文",
+     "url": "https://s.weibo.com/weibo?q=%E6%97%A5%E5%8F%B3%E7%BF%BC%E5%9B%B4%E6%94%BB%E6%88%91%E9%A9%BB%E6%97%A5%E4%BD%BF%E9%A6%86%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5%E5%B8%96%E6%96%87",
+     "hot": 644101
     },
     {
-     "title": "孙颖莎4比1胜蒯曼",
-     "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E4%E6%AF%941%E8%83%9C%E8%92%AF%E6%9B%BC",
-     "hot": 775203
+     "title": "奥迪A4L跌到19.5万",
+     "url": "https://s.weibo.com/weibo?q=%E5%A5%A5%E8%BF%AAA4L%E8%B7%8C%E5%88%B019.5%E4%B8%87",
+     "hot": 642194
     },
     {
-     "title": "军队文职",
-     "url": "https://s.weibo.com/weibo?q=%E5%86%9B%E9%98%9F%E6%96%87%E8%81%8C",
-     "hot": 763476
+     "title": "友且仅友",
+     "url": "https://s.weibo.com/weibo?q=%E5%8F%8B%E4%B8%94%E4%BB%85%E5%8F%8B",
+     "hot": 641251
     },
     {
-     "title": "理发师回应男子35元剪发付了1035元",
-     "url": "https://s.weibo.com/weibo?q=%E7%90%86%E5%8F%91%E5%B8%88%E5%9B%9E%E5%BA%94%E7%94%B7%E5%AD%9035%E5%85%83%E5%89%AA%E5%8F%91%E4%BB%98%E4%BA%861035%E5%85%83",
-     "hot": 747525
+     "title": "后会友期",
+     "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F",
+     "hot": 639490
     },
     {
-     "title": "现在就出发4",
-     "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%914",
-     "hot": 730941
+     "title": "国乒男单该警惕王楚钦单核支撑局面",
+     "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E4%B9%92%E7%94%B7%E5%8D%95%E8%AF%A5%E8%AD%A6%E6%83%95%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%8D%95%E6%A0%B8%E6%94%AF%E6%92%91%E5%B1%80%E9%9D%A2",
+     "hot": 639218
     },
     {
-     "title": "孙颖莎晋级单打决赛",
-     "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E6%99%8B%E7%BA%A7%E5%8D%95%E6%89%93%E5%86%B3%E8%B5%9B",
-     "hot": 716952
+     "title": "PEL",
+     "url": "https://s.weibo.com/weibo?q=PEL",
+     "hot": 637931
     },
     {
-     "title": "霍启山娜然接吻霍启刚郭晶晶表情",
-     "url": "https://s.weibo.com/weibo?q=%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E6%8E%A5%E5%90%BB%E9%9C%8D%E5%90%AF%E5%88%9A%E9%83%AD%E6%99%B6%E6%99%B6%E8%A1%A8%E6%83%85",
-     "hot": 703546
+     "title": "曝娜然婚纱价格一万多",
+     "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%BA%B1%E4%BB%B7%E6%A0%BC%E4%B8%80%E4%B8%87%E5%A4%9A",
+     "hot": 635782
     },
     {
-     "title": "刘奕君质疑身份被盗用",
-     "url": "https://s.weibo.com/weibo?q=%E5%88%98%E5%A5%95%E5%90%9B%E8%B4%A8%E7%96%91%E8%BA%AB%E4%BB%BD%E8%A2%AB%E7%9B%97%E7%94%A8",
-     "hot": 703486
+     "title": "医保局通报集采药支付新规",
+     "url": "https://s.weibo.com/weibo?q=%E5%8C%BB%E4%BF%9D%E5%B1%80%E9%80%9A%E6%8A%A5%E9%9B%86%E9%87%87%E8%8D%AF%E6%94%AF%E4%BB%98%E6%96%B0%E8%A7%84",
+     "hot": 634443
     }
    ]
   },
   "zhihu": {
    "name": "知乎热榜",
-   "updateTime": "2026-12-13 12:49",
+   "updateTime": "2026-12-13 19:18",
    "url": "https://www.zhihu.com/hot",
    "data": [
-    {
-     "title": "匡威等帆布鞋头部品牌营收暴跌，为什么曾经人手一双的帆布鞋不香了？",
-     "url": "https://www.zhihu.com/question/2104983362112902658",
-     "hot": ""
-    },
     {
      "title": "民航局公开征求意见，拟禁止在飞机上使用充电宝，如何看待这项调整？安全和出行便利该如何平衡？",
      "url": "https://www.zhihu.com/question/2114768718823679989",
      "hot": ""
     },
     {
-     "title": "如何看待华为昇腾UBL128与某竞品（疑似为英伟达NVL72）的推理效率差距？",
-     "url": "https://www.zhihu.com/question/2111198110630295372",
+     "title": "匡威等帆布鞋头部品牌营收暴跌，为什么曾经人手一双的帆布鞋不香了？",
+     "url": "https://www.zhihu.com/question/2104983362112902658",
      "hot": ""
     },
     {
      "title": "野猪群和狼群交战时，小猪为什么不躲起来，反而会跟随大猪冲锋？",
      "url": "https://www.zhihu.com/question/2104594693237498154",
+     "hot": ""
+    },
+    {
+     "title": "比亚迪在德国黑五把部分车型降价近 40%，靠低价能抢下欧洲最大汽车市场吗？",
+     "url": "https://www.zhihu.com/question/2110830220714496491",
      "hot": ""
     },
     {
@@ -237,28 +237,28 @@ var WB_DATA = {
      "hot": ""
     },
     {
-     "title": "浙江一大学教师要求签到造假学生凭器官捐献登记截图恢复考试资格，校方称系个人不当行为，如何看待此事？",
-     "url": "https://www.zhihu.com/question/2114824509643671316",
+     "title": "母猪产后突发胀气，兽医扎针点火针孔喷出火焰，为什么这样处置？有哪些科学依据？",
+     "url": "https://www.zhihu.com/question/2035690099396933126",
+     "hot": ""
+    },
+    {
+     "title": "怎么评价 Blacklight 团队发现 500 篇论文用随机数生成器伪造数据？",
+     "url": "https://www.zhihu.com/question/2115125423986295776",
+     "hot": ""
+    },
+    {
+     "title": "为什么品质不错的咖啡店容易撑不下去，靠营销的店却天天排队？",
+     "url": "https://www.zhihu.com/question/2106440494200918339",
+     "hot": ""
+    },
+    {
+     "title": "如何看待华为昇腾UBL128与某竞品（疑似为英伟达NVL72）的推理效率差距？",
+     "url": "https://www.zhihu.com/question/2111198110630295372",
      "hot": ""
     },
     {
      "title": "AI影视能快速产出低成本短剧，长期来看，是拉低观众审美，还是给小众创作者更低门槛的创作机会？",
      "url": "https://www.zhihu.com/question/2104229786180645670",
-     "hot": ""
-    },
-    {
-     "title": "教师和学生互扇巴掌后被解聘，称对学校将自己姓名对外公布一事感到不适，学校的做法合适吗？教师能追责吗？",
-     "url": "https://www.zhihu.com/question/2115383333303612024",
-     "hot": ""
-    },
-    {
-     "title": "如何评价OpenAI刚刚发布证明拓展黎曼、ABC、Schanuel 猜想，以及算术张量几何新分支？",
-     "url": "https://www.zhihu.com/question/2115273409206694942",
-     "hot": ""
-    },
-    {
-     "title": "霍启山与娜然在香港举行婚礼，婚宴以私人方式举行，为何如此低调？如何看待这样的婚礼安排？",
-     "url": "https://www.zhihu.com/question/2115112120237023996",
      "hot": ""
     }
    ]
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-13 12:49",
+   "updateTime": "2026-12-13 19:18",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "第十三个南京大屠杀死难者国家公祭日，请留一分钟",
-     "url": "https://www.bilibili.com/video/BV1pTyAz3EHY",
-     "hot": 576550
-    },
-    {
-     "title": "《白银之城》角色PV - 灰姑娘：灰烬的童话",
-     "url": "https://www.bilibili.com/video/BV11pCEzHEA2",
-     "hot": 3721584
+     "title": "我体验了美国华人警察的一天！随时准备清空弹夹？",
+     "url": "https://www.bilibili.com/video/BV1wQyAz3ELp",
+     "hot": 1943914
     },
     {
      "title": "《最后の晚餐》",
      "url": "https://www.bilibili.com/video/BV1N2CHzYEkK",
-     "hot": 1188642
+     "hot": 1820434
+    },
+    {
+     "title": "作者饿坏了做出来的游戏",
+     "url": "https://www.bilibili.com/video/BV13HCLzxEBG",
+     "hot": 1090546
     },
     {
      "title": "【纪录片】单挑荒野：火之章 01 厄瓜多尔（上）",
      "url": "https://www.bilibili.com/video/BV1xsCaztEcb",
-     "hot": 3070169
+     "hot": 3747773
     },
     {
-     "title": "《猫咪代码解析》",
-     "url": "https://www.bilibili.com/video/BV1AECxzTEbv",
-     "hot": 3070904
+     "title": "《白银之城》角色PV - 灰姑娘：灰烬的童话",
+     "url": "https://www.bilibili.com/video/BV11pCEzHEA2",
+     "hot": 5077177
+    },
+    {
+     "title": "酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒",
+     "url": "https://www.bilibili.com/video/BV1qdyczfEPu",
+     "hot": 669557
+    },
+    {
+     "title": "“小时候的抽象行为，你还记得几条？”",
+     "url": "https://www.bilibili.com/video/BV1NSCdzbEWK",
+     "hot": 3693804
+    },
+    {
+     "title": "如何造假一件国宝？",
+     "url": "https://www.bilibili.com/video/BV1vzCtzaECm",
+     "hot": 1585904
     },
     {
      "title": "【AI娘在大学】9~12集合集篇【AI整活放映厅】",
      "url": "https://www.bilibili.com/video/BV1TZywz7EAK",
-     "hot": 436242
-    },
-    {
-     "title": "挑战从中国跑步绕地球一圈（一镜到底版）",
-     "url": "https://www.bilibili.com/video/BV1g8yczmEAg",
-     "hot": 670636
-    },
-    {
-     "title": "大肥鱼适合做女朋友吗？（5）",
-     "url": "https://www.bilibili.com/video/BV18fCpzVEma",
-     "hot": 1127676
-    },
-    {
-     "title": "在这个小镇上，每个人都玩战争雷霆......",
-     "url": "https://www.bilibili.com/video/BV1APyczvETw",
-     "hot": 890042
+     "hot": 928160
     },
     {
      "title": "【独家】牧神记 第113集 父与子",
      "url": "https://www.bilibili.com/video/BV1x7ywzyEJ9",
-     "hot": 423592
+     "hot": 1361733
     },
     {
-     "title": "我体验了美国华人警察的一天！随时准备清空弹夹？",
-     "url": "https://www.bilibili.com/video/BV1wQyAz3ELp",
-     "hot": 644544
+     "title": "被嫌弃的番茄的一生：它到底背过多少黑锅？",
+     "url": "https://www.bilibili.com/video/BV1qTyMz1EKj",
+     "hot": 765154
     },
     {
-     "title": "尸潮将至｜《喋血复仇2》首曝PV",
-     "url": "https://www.bilibili.com/video/BV16PCiztEJM",
-     "hot": 6469852
+     "title": "为什么美国宁可逼出中国自研，也要卡死英伟达？｜脱下皮衣的黄仁勋是英伟达 2.0 的启幕",
+     "url": "https://www.bilibili.com/video/BV11EyFzKEWv",
+     "hot": 983224
     }
    ]
   }
@@ -580,6 +580,16 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
+   "title": "雷鸟创新发布第四代彩色光学系统，雷鸟iO+首发搭载",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcypvh4586374.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "三星电子会长李在镕长女，入职谷歌",
+   "url": "https://finance.sina.com.cn/roll/2026-12-13/doc-inkcyipp3687412.shtml",
+   "source": "新浪科技"
+  },
+  {
    "title": "76年前图灵猜想新突破！造出超级智能，或根本不用复刻整个人脑",
    "url": "https://finance.sina.com.cn/tech/internet/2026-12-13/doc-inkcycfr3771539.shtml",
    "source": "新浪科技"
@@ -590,23 +600,13 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
+   "title": "AI再次挑战百年数学难题！OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcycfr3744155.shtml",
+   "source": "新浪科技"
+  },
+  {
    "title": "IDC：追觅扫地机前三季度欧洲第一，销额份额达35.8%",
    "url": "https://finance.sina.com.cn/tech/internet/2026-12-13/doc-inkcycfn4715765.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "OpenAI，炸场！",
-   "url": "https://finance.sina.com.cn/tech/internet/2026-12-13/doc-inkcycfi2294800.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "领克900L上市邀请函被指“撞图”比亚迪大唐，网友调侃“宣发费各出一半”",
-   "url": "https://finance.sina.com.cn/tech/it/2026-12-13/doc-inkcycfr3725265.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "OpenAI再出黎曼猜想与abc猜想新证明！连发12篇论文向数学皇冠发起总攻",
-   "url": "https://finance.sina.com.cn/roll/2026-12-13/doc-inkcxsrv3889557.shtml",
    "source": "新浪科技"
   }
  ]
