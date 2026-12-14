@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-14 11:56",
+ "updatedAt": "2026-12-14 20:01",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-14 11:56",
+   "updateTime": "2026-12-14 20:01",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "断眉劝你别读博",
-     "url": "https://www.bilibili.com/video/BV13RCCzqEUX",
-     "hot": 637424
-    },
-    {
-     "title": "假如你每年增长一岁，会怎样？",
-     "url": "https://www.bilibili.com/video/BV153C1zyEvx",
-     "hot": 1053526
+     "title": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
+     "url": "https://www.bilibili.com/video/BV1qPCFzQEBR",
+     "hot": 448339
     },
     {
      "title": "《白银之城》公测PV | 破幕时刻",
      "url": "https://www.bilibili.com/video/BV1V5CozGEua",
-     "hot": 340070
+     "hot": 2531428
     },
     {
-     "title": "悟空：我留下的证据",
-     "url": "https://www.bilibili.com/video/BV1aMyPzbEh8",
-     "hot": 1506057
+     "title": "断眉劝你别读博",
+     "url": "https://www.bilibili.com/video/BV13RCCzqEUX",
+     "hot": 2142640
     },
     {
-     "title": "你偷开十吨吸粪车冒充消防车混进校园演习，想在校花面前英雄救美",
-     "url": "https://www.bilibili.com/video/BV19WyAzbEVH",
-     "hot": 807567
-    },
-    {
-     "title": "我的乐队不可能那么二次元！【AI全民制作人】",
-     "url": "https://www.bilibili.com/video/BV16LCkzLEbA",
-     "hot": 325696
-    },
-    {
-     "title": "新三国up锐评楚汉传奇32：怎么全是新三国镜头？",
-     "url": "https://www.bilibili.com/video/BV1ENCmz4Ev7",
-     "hot": 85386
-    },
-    {
-     "title": "山区支教老师早6晚12给学生加餐的一天!看着孩子们大口吃饭、笑容灿烂，这就是我努力的意义吧。",
-     "url": "https://www.bilibili.com/video/BV1YGCCzKEQ8",
-     "hot": 397199
-    },
-    {
-     "title": "赛博朋克：大卫，你太依赖“使俺胃舒坦”了",
-     "url": "https://www.bilibili.com/video/BV1A3yNzjEVt",
-     "hot": 639291
-    },
-    {
-     "title": "【独家】牧神记 第113集 父与子",
-     "url": "https://www.bilibili.com/video/BV1x7ywzyEJ9",
-     "hot": 1943504
-    },
-    {
-     "title": "被嫌弃的番茄的一生：它到底背过多少黑锅？",
-     "url": "https://www.bilibili.com/video/BV1qTyMz1EKj",
-     "hot": 2136316
+     "title": "《原神》角色预告-「安娜丝塔夏：破晓」",
+     "url": "https://www.bilibili.com/video/BV1JGCQzMECs",
+     "hot": 1263386
     },
     {
      "title": "“福尔摩斯”会不会请神上身？【小约翰】",
      "url": "https://www.bilibili.com/video/BV1MUCxzmEQy",
-     "hot": 168124
+     "hot": 910360
+    },
+    {
+     "title": "假如你每年增长一岁，会怎样？",
+     "url": "https://www.bilibili.com/video/BV153C1zyEvx",
+     "hot": 2222381
+    },
+    {
+     "title": "悟空：我留下的证据【AI全民制作人】",
+     "url": "https://www.bilibili.com/video/BV1aMyPzbEh8",
+     "hot": 3154852
+    },
+    {
+     "title": "全球陷入国债危机，各国政府怎么救？",
+     "url": "https://www.bilibili.com/video/BV1mJCXzHE6q",
+     "hot": 127439
+    },
+    {
+     "title": "画了几个小时，就为了这一秒",
+     "url": "https://www.bilibili.com/video/BV1YCywzoEyu",
+     "hot": 841667
+    },
+    {
+     "title": "【速凌宇宙大结局上】最终决战开启！暗星燃料计划浮出水面！凌霄近战模式！黑狼开启极限超载！",
+     "url": "https://www.bilibili.com/video/BV1zWC2zsEDy",
+     "hot": 743028
+    },
+    {
+     "title": "异人之下游戏｜代言人彭于晏｜千招万式，唯有「纯」字",
+     "url": "https://www.bilibili.com/video/BV1NwyAzyE5s",
+     "hot": 758821
+    },
+    {
+     "title": "【白银之城】公测开荒如何最速变强？全面解析：战斗/配队/养成/玩法/肉鸽黑科技构筑",
+     "url": "https://www.bilibili.com/video/BV19nyczXEyd",
+     "hot": 1045948
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "“骑手生日当天被封号登热搜”，美团辟谣",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-14/doc-inkeannk4023406.shtml",
+   "title": "合见工软推出Agent Manager，推动EDA走向团队式智能协作",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkecckf2995072.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "千里科技开源LoopDrive，让智驾模型学会“循环思考”",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-14/doc-inkeannp3034021.shtml",
+   "title": "美团创始人王兴减持理想汽车套现超8亿港元，理想汽车：个人行为，不涉及美团持股部分",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkeccki4647408.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "未获版号，《GTA6》国内全面禁播，平台回应",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-14/doc-inkeannk4015201.shtml",
+   "title": "OpenAI新版模型Astra 6.3表现亮眼 前代产品曾遭用户诟病",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkecckm2353874.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "阅文CEO侯晓楠发全员信：汇报关系不超过三层，干部深入一线",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-14/doc-inkeahen4105650.shtml",
+   "title": "华尔街投行唱多Anthropic声音增强 研究限制解除后买入评级纷至沓来",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkecckm2351528.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "贾跃亭：FF正式出售整车业务及资产，将All in三大业务和机器人",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-14/doc-inkeaher3101331.shtml",
+   "title": "印度最大航空公司捷蓝取消12%的航班 受微软Azure存储服务故障影响",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkecckm2344494.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "vivo S70体验：人像旗舰，从这里开始",
-   "url": "https://finance.sina.com.cn/tech/mobile/n/c/2026-12-14/doc-inkeaher3062637.shtml",
+   "title": "阳光乳业上市四年半：两个首发募投项目先后终止 累计投资额仅占承诺投资额的21%",
+   "url": "https://finance.sina.com.cn/stock/observe/2026-12-14/doc-inkeaxai3058863.shtml",
    "source": "新浪科技"
   }
  ]
