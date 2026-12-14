@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-14 20:01",
+ "updatedAt": "2026-12-15 05:22",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-14 20:01",
+   "updateTime": "2026-12-15 05:22",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
      "title": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
      "url": "https://www.bilibili.com/video/BV1qPCFzQEBR",
-     "hot": 448339
-    },
-    {
-     "title": "《白银之城》公测PV | 破幕时刻",
-     "url": "https://www.bilibili.com/video/BV1V5CozGEua",
-     "hot": 2531428
-    },
-    {
-     "title": "断眉劝你别读博",
-     "url": "https://www.bilibili.com/video/BV13RCCzqEUX",
-     "hot": 2142640
+     "hot": 1186776
     },
     {
      "title": "《原神》角色预告-「安娜丝塔夏：破晓」",
      "url": "https://www.bilibili.com/video/BV1JGCQzMECs",
-     "hot": 1263386
+     "hot": 1849444
+    },
+    {
+     "title": "来到一家荒废游乐场里的动物园，没有热闹的人流，园长依旧按时喂食打扫，用心照顾每一只小动物，日复一日的坚持，希望能被更多人看见。",
+     "url": "https://www.bilibili.com/video/BV1NWCXzSEBT",
+     "hot": 325966
+    },
+    {
+     "title": "断眉劝你别读博",
+     "url": "https://www.bilibili.com/video/BV13RCCzqEUX",
+     "hot": 3217205
+    },
+    {
+     "title": "为了和爸妈旅行不吵架，我们想了一个好点子！（第二期）",
+     "url": "https://www.bilibili.com/video/BV19MCnzzEFE",
+     "hot": 382850
+    },
+    {
+     "title": "【真人版】假如绝区零里也有短视频",
+     "url": "https://www.bilibili.com/video/BV1sXC2zvEsN",
+     "hot": 813539
+    },
+    {
+     "title": "【自制ai动画】聊斋系列之《陆判》（下）",
+     "url": "https://www.bilibili.com/video/BV18DCDzpEkE",
+     "hot": 427657
     },
     {
      "title": "“福尔摩斯”会不会请神上身？【小约翰】",
      "url": "https://www.bilibili.com/video/BV1MUCxzmEQy",
-     "hot": 910360
+     "hot": 1796393
+    },
+    {
+     "title": "【勾指起誓】当我把同一套提示词分别交给gpt和claude做动画，谁更胜一筹？",
+     "url": "https://www.bilibili.com/video/BV1kVCyzWEAd",
+     "hot": 227514
     },
     {
      "title": "假如你每年增长一岁，会怎样？",
      "url": "https://www.bilibili.com/video/BV153C1zyEvx",
-     "hot": 2222381
+     "hot": 3275703
     },
     {
-     "title": "悟空：我留下的证据【AI全民制作人】",
-     "url": "https://www.bilibili.com/video/BV1aMyPzbEh8",
-     "hot": 3154852
-    },
-    {
-     "title": "全球陷入国债危机，各国政府怎么救？",
-     "url": "https://www.bilibili.com/video/BV1mJCXzHE6q",
-     "hot": 127439
-    },
-    {
-     "title": "画了几个小时，就为了这一秒",
-     "url": "https://www.bilibili.com/video/BV1YCywzoEyu",
-     "hot": 841667
+     "title": "谁不想工作一天急头白脸吃一碗美味盒饭呢",
+     "url": "https://www.bilibili.com/video/BV1ASyNznEXF",
+     "hot": 1114621
     },
     {
      "title": "【速凌宇宙大结局上】最终决战开启！暗星燃料计划浮出水面！凌霄近战模式！黑狼开启极限超载！",
      "url": "https://www.bilibili.com/video/BV1zWC2zsEDy",
-     "hot": 743028
-    },
-    {
-     "title": "异人之下游戏｜代言人彭于晏｜千招万式，唯有「纯」字",
-     "url": "https://www.bilibili.com/video/BV1NwyAzyE5s",
-     "hot": 758821
-    },
-    {
-     "title": "【白银之城】公测开荒如何最速变强？全面解析：战斗/配队/养成/玩法/肉鸽黑科技构筑",
-     "url": "https://www.bilibili.com/video/BV19nyczXEyd",
-     "hot": 1045948
+     "hot": 1112959
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "合见工软推出Agent Manager，推动EDA走向团队式智能协作",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkecckf2995072.shtml",
+   "title": "伊朗安全官员称将打击美方用于发动袭击的军事基地 无论远近",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkecuhe7684889.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "美团创始人王兴减持理想汽车套现超8亿港元，理想汽车：个人行为，不涉及美团持股部分",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkeccki4647408.shtml",
+   "title": "马斯克和阿莫迪等将出席特朗普G20晚宴 黄仁勋不在名单上",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkecuhc2235178.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "OpenAI新版模型Astra 6.3表现亮眼 前代产品曾遭用户诟病",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkecckm2353874.shtml",
+   "title": "谷歌进军消费级AI智能体市场 可代用户购物及致电商家",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkecufx2807629.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "华尔街投行唱多Anthropic声音增强 研究限制解除后买入评级纷至沓来",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkecckm2351528.shtml",
+   "title": "欧洲股市小幅走低 矿业股三连跌",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkecufz4506395.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "印度最大航空公司捷蓝取消12%的航班 受微软Azure存储服务故障影响",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkecckm2344494.shtml",
+   "title": "普京在G20峰会上称制裁只会让所有人付出更大代价",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkecufx2793075.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "阳光乳业上市四年半：两个首发募投项目先后终止 累计投资额仅占承诺投资额的21%",
-   "url": "https://finance.sina.com.cn/stock/observe/2026-12-14/doc-inkeaxai3058863.shtml",
+   "title": "欧洲债市：德国国债上涨 天然气价格大跌 比利时国债下跌",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkecufx2792982.shtml",
    "source": "新浪科技"
   }
  ]
