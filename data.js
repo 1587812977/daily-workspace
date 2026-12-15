@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-15 18:15",
+ "updatedAt": "2026-12-16 01:58",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-15 18:16",
+   "updateTime": "2026-12-16 01:58",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "《卫青传》实机首曝宣传片",
-     "url": "https://www.bilibili.com/video/BV11sCRzdEA2",
-     "hot": 1496691
-    },
-    {
-     "title": "《原神》角色预告-「达妮卡：锚刃旋游」",
-     "url": "https://www.bilibili.com/video/BV1WBUAz9ERF",
-     "hot": 1258149
-    },
-    {
-     "title": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
-     "url": "https://www.bilibili.com/video/BV1qPCFzQEBR",
-     "hot": 2034602
-    },
-    {
-     "title": "从榨干全球到剥削全民，大英帝国的辉煌是怎么来的？【维多利亚时代】",
-     "url": "https://www.bilibili.com/video/BV1skyAz7EaS",
-     "hot": 861828
-    },
-    {
-     "title": "断眉劝你别读博",
-     "url": "https://www.bilibili.com/video/BV13RCCzqEUX",
-     "hot": 3662567
-    },
-    {
      "title": "来到一家荒废游乐场里的动物园，没有热闹的人流，园长依旧按时喂食打扫，用心照顾每一只小动物，日复一日的坚持，希望能被更多人看见。",
      "url": "https://www.bilibili.com/video/BV1NWCXzSEBT",
-     "hot": 1414946
-    },
-    {
-     "title": "《白银之城》公测主题曲MV——「破晓」",
-     "url": "https://www.bilibili.com/video/BV1dMUcziEfB",
-     "hot": 678768
+     "hot": 2367806
     },
     {
      "title": "新 宿 决 战 E01",
      "url": "https://www.bilibili.com/video/BV1zPUczuEFq",
-     "hot": 400885
+     "hot": 1012191
     },
     {
-     "title": "奶龙：给豆包买瓜子儿去！",
-     "url": "https://www.bilibili.com/video/BV19RC1z5EYf",
-     "hot": 1503030
+     "title": "《卫青传》实机首曝宣传片",
+     "url": "https://www.bilibili.com/video/BV11sCRzdEA2",
+     "hot": 3052881
     },
     {
-     "title": "《原神》角色预告-「安娜丝塔夏：破晓」",
-     "url": "https://www.bilibili.com/video/BV1JGCQzMECs",
-     "hot": 2333707
+     "title": "断眉劝你别读博",
+     "url": "https://www.bilibili.com/video/BV13RCCzqEUX",
+     "hot": 4058820
     },
     {
-     "title": "村里的航展",
-     "url": "https://www.bilibili.com/video/BV1xQyTzoEct",
-     "hot": 2313900
+     "title": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
+     "url": "https://www.bilibili.com/video/BV1qPCFzQEBR",
+     "hot": 2397372
     },
     {
-     "title": "糖丸的故事",
-     "url": "https://www.bilibili.com/video/BV1CVCyzWEW5",
-     "hot": 1316504
+     "title": "假如我是美少女侦探！？丨魔法Zc目录",
+     "url": "https://www.bilibili.com/video/BV1nQUTzhEYm",
+     "hot": 646713
+    },
+    {
+     "title": "这么好的地方怎么不早点告诉我？探索东北恒大废弃售楼部！",
+     "url": "https://www.bilibili.com/video/BV1UVCEztEQ3",
+     "hot": 3140846
+    },
+    {
+     "title": "本期规则：一人只能说一个字！！！",
+     "url": "https://www.bilibili.com/video/BV1eBUPzCEfz",
+     "hot": 441759
+    },
+    {
+     "title": "💲如果有一天我变得很有钱...💲",
+     "url": "https://www.bilibili.com/video/BV1vSCRzzEvg",
+     "hot": 358308
+    },
+    {
+     "title": "改画哪有不疯的！（第36期）",
+     "url": "https://www.bilibili.com/video/BV1fZCQziEAR",
+     "hot": 1039256
+    },
+    {
+     "title": "《原神》角色预告-「达妮卡：锚刃旋游」",
+     "url": "https://www.bilibili.com/video/BV1WBUAz9ERF",
+     "hot": 1714692
+    },
+    {
+     "title": "你管这叫观赏鱼???",
+     "url": "https://www.bilibili.com/video/BV1aWUAzPEc2",
+     "hot": 396938
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "无界动力自研具身通用大脑MWA™落地咖啡店场景，K15机器人在Grid咖啡试点“上岗”",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefhim2124930.shtml",
+   "title": "特朗普媒体与科技集团股东批准与核聚变开发商TAE Technologies的合并",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkefsxf2098929.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "vivo S70系列正式发布：带来前后置4K闪光Live，售价3399元起",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefhii4415363.shtml",
+   "title": "韩国AI高考数学得22分，李在明回应：刚出生的孩子比不了哈佛学生",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkefsxh7333965.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "商汤SenseNova 6.9 Flash发布，复杂任务处理性能比肩3T参数模型",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefhin7386284.shtml",
+   "title": "AI能初筛简历、能面试，但它替不了的恰恰是最关键的判断",
+   "url": "https://finance.sina.com.cn/wm/2026-12-15/doc-inkefnri2125573.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "荣耀机器人闪电亮相墨西哥城漫威主题路跑，荣耀600 Elite等终端产品同步展示",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefhim2075771.shtml",
+   "title": "脉脉林凡：迈向组织智能的首场硬仗，是抢到能用AI改流程、拿结果的人",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefnrm9571437.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "以色列走到十字路口：加迪·艾森科特领导的新政府将走向何方？",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkefhim2065545.shtml",
+   "title": "360推出首个企业级主权AI操作系统，宣布落地七大行业",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefnrf4352265.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "涉百万元坏账? 曝追觅将被停用飞书账号，双方暂无回应",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefhim2064136.shtml",
+   "title": "纳米Work发起百媒AI影像计划，面向全国媒体提供AI视频创作支持",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefhii4468223.shtml",
    "source": "新浪科技"
   }
  ]
