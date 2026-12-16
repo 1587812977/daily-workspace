@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-16 23:32",
+ "updatedAt": "2026-12-17 05:20",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-16 23:32",
+   "updateTime": "2026-12-17 05:20",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "大牙 || 27考研政治——分析题抄材料教程！",
-     "url": "https://www.bilibili.com/video/BV1R9mSzKET1",
-     "hot": 430857
-    },
-    {
-     "title": "《蓝色星原：旅谣》源千代PV | 此身此刃",
-     "url": "https://www.bilibili.com/video/BV1sBUNzaEJY",
-     "hot": 1225030
-    },
-    {
      "title": "这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！",
      "url": "https://www.bilibili.com/video/BV12cUTzvEWa",
-     "hot": 1678495
+     "hot": 1838552
+    },
+    {
+     "title": "大牙 || 27考研政治——分析题抄材料教程！",
+     "url": "https://www.bilibili.com/video/BV1R9mSzKET1",
+     "hot": 636534
+    },
+    {
+     "title": "穷人写爽文 VS 穷人写落魄",
+     "url": "https://www.bilibili.com/video/BV1MkmUzREtw",
+     "hot": 547898
     },
     {
      "title": "精编回顾！白月魁大战马克燃炸现场【2026 灵笼盛典】",
      "url": "https://www.bilibili.com/video/BV1cCUAzHEua",
-     "hot": 1367578
-    },
-    {
-     "title": "【萌黄一槽】弥彦[青年]全技能爆料！少年执刃，水起惊澜！",
-     "url": "https://www.bilibili.com/video/BV1nWmDz1Eb8",
-     "hot": 421672
-    },
-    {
-     "title": "K:吼辣~我要炸了| Au:？！刚刚炸了啥！？我再睡会",
-     "url": "https://www.bilibili.com/video/BV1yfUwznEG2",
-     "hot": 1144970
-    },
-    {
-     "title": "《复联5》无剧透点评！哈哈！",
-     "url": "https://www.bilibili.com/video/BV1xNm2zGEAD",
-     "hot": 1434915
-    },
-    {
-     "title": "难道还有我不知道的线索！【水无月菌】",
-     "url": "https://www.bilibili.com/video/BV1o6m1zbEzT",
-     "hot": 398474
+     "hot": 1459339
     },
     {
      "title": "我超威！《复联5》49分拉胯开局！真的那么烂？",
      "url": "https://www.bilibili.com/video/BV1nJmUz6EvR",
-     "hot": 624861
+     "hot": 956422
+    },
+    {
+     "title": "毁灭博士喝大了！非得跟他们打",
+     "url": "https://www.bilibili.com/video/BV16EmUz3EH1",
+     "hot": 386279
     },
     {
      "title": "她每天都来杀我【AI全民制作人】",
      "url": "https://www.bilibili.com/video/BV15KCCzgEbN",
-     "hot": 1383549
+     "hot": 1601531
     },
     {
-     "title": "吴一把！",
-     "url": "https://www.bilibili.com/video/BV1ZZUNzUEPu",
-     "hot": 798903
+     "title": "齐 天 大 圣【astra6.3＋kling4.5】",
+     "url": "https://www.bilibili.com/video/BV1E5UTzoEoC",
+     "hot": 615235
     },
     {
-     "title": "🔍要和我一起玩侦探的游戏吗？",
-     "url": "https://www.bilibili.com/video/BV1CgUuzTEaU",
-     "hot": 419194
+     "title": "《闺蜜，这瓜保熟？》华强丢瓜摊打架，古风闺蜜接盘！",
+     "url": "https://www.bilibili.com/video/BV1VemUzcEJD",
+     "hot": 221570
+    },
+    {
+     "title": "完美的时间线",
+     "url": "https://www.bilibili.com/video/BV16nU3zME8q",
+     "hot": 287188
+    },
+    {
+     "title": "【零基础学中餐】第一课：刀工入门！厨房小白也能听懂的基本功",
+     "url": "https://www.bilibili.com/video/BV1v6CDzFExM",
+     "hot": 804685
+    },
+    {
+     "title": "《复联5》无剧透点评！哈哈！",
+     "url": "https://www.bilibili.com/video/BV1xNm2zGEAD",
+     "hot": 1742337
     }
    ]
   }
@@ -575,38 +575,38 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "美国12月住宅建筑商信心指数降至24 创2012年以来低点",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaec1781559.shtml",
+   "title": "苹果缩减Vision Pro头显销售 上市不到三年已乏人问津",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhmz1750431.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "美债六年凛冬或迎曙光 5%收益率重燃华尔街配置热情",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaec1781247.shtml",
+   "title": "民主党参议员沃伦将出任参议院银行委员会主席",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhnh1151279.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "荣耀走过的十年 从“敢想”到“成了”",
-   "url": "https://finance.sina.com.cn/tech/mobile/n/c/2026-12-16/doc-inkekaek1182182.shtml",
+   "title": "谷歌因涉嫌侵犯儿童隐私将支付10亿美元与FTC和解",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhmz1749514.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "特斯拉股价自一年前创下历史新高以来重挫25%",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeivwn1269036.shtml",
+   "title": "纽约汇市：美元延续涨势 兑所有其他G-10货币走高",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhmz1748844.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "特朗普谈英伟达与黄仁勋：我不想在任内经历一场大萧条",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeivwf1863340.shtml",
+   "title": "欧洲股市延续跌势 欧元区经济活动意外放缓",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhnn0946238.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "KBE社区、Calamus智能体与2027全域无人装备系列赛正式启动",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkeivwh6891357.shtml",
+   "title": "OpenAI最早或于明年2月公开IPO文件 春季可能上市",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhmz1694208.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "杨浦“燎原计划”亮相2026冬季火山引擎Force原动力大会",
-   "url": "https://finance.sina.com.cn/wm/2026-12-16/doc-inkeivwq4492702.shtml",
+   "title": "欧洲债市：德国和英国10年期国债持稳 收益率曲线进一步趋陡",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhnn0937721.shtml",
    "source": "新浪科技"
   }
  ]
