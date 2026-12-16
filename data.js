@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-16 18:50",
+ "updatedAt": "2026-12-16 23:32",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-16 18:50",
+   "updateTime": "2026-12-16 23:32",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！",
-     "url": "https://www.bilibili.com/video/BV12cUTzvEWa",
-     "hot": 1209278
-    },
-    {
-     "title": "混乱稀碎！《复联5》看完主观评价！电影到底如何？",
-     "url": "https://www.bilibili.com/video/BV1nGm2zqEL9",
-     "hot": 544660
-    },
-    {
-     "title": "以后，人们不再为了效率，去牺牲艺术。",
-     "url": "https://www.bilibili.com/video/BV1cVUTztEFq",
-     "hot": 1723326
-    },
-    {
-     "title": "精编回顾！白月魁大战马克燃炸现场【2026 灵笼盛典】",
-     "url": "https://www.bilibili.com/video/BV1cCUAzHEua",
-     "hot": 749096
-    },
-    {
-     "title": "《复联5》无剧透点评！哈哈！",
-     "url": "https://www.bilibili.com/video/BV1xNm2zGEAD",
-     "hot": 711752
-    },
-    {
-     "title": "须鲸：独属此生此世的奇观",
-     "url": "https://www.bilibili.com/video/BV16VUTz4E5g",
-     "hot": 99770
-    },
-    {
-     "title": "“起初人们以为只是一场普通的雪...”",
-     "url": "https://www.bilibili.com/video/BV1GwUPzuE2a",
-     "hot": 1813805
-    },
-    {
-     "title": "阿牛，你为什么这么喜欢姐姐呀？",
-     "url": "https://www.bilibili.com/video/BV1BjUTzsEUe",
-     "hot": 384614
-    },
-    {
-     "title": "顺直大改造S2EP4----金牌调解rapper和小蛋糕的世纪争端！",
-     "url": "https://www.bilibili.com/video/BV1u7UMzCE8N",
-     "hot": 274055
-    },
-    {
-     "title": "我高先生一尺身，先生高我一昆仑",
-     "url": "https://www.bilibili.com/video/BV1h8UTz1ENd",
-     "hot": 860346
-    },
-    {
-     "title": "12月25日 周年破界 | 袁和平指导，新武器「盘龙棍」幕后",
-     "url": "https://www.bilibili.com/video/BV165UTzdEVv",
-     "hot": 1166397
+     "title": "大牙 || 27考研政治——分析题抄材料教程！",
+     "url": "https://www.bilibili.com/video/BV1R9mSzKET1",
+     "hot": 430857
     },
     {
      "title": "《蓝色星原：旅谣》源千代PV | 此身此刃",
      "url": "https://www.bilibili.com/video/BV1sBUNzaEJY",
-     "hot": 464770
+     "hot": 1225030
+    },
+    {
+     "title": "这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！",
+     "url": "https://www.bilibili.com/video/BV12cUTzvEWa",
+     "hot": 1678495
+    },
+    {
+     "title": "精编回顾！白月魁大战马克燃炸现场【2026 灵笼盛典】",
+     "url": "https://www.bilibili.com/video/BV1cCUAzHEua",
+     "hot": 1367578
+    },
+    {
+     "title": "【萌黄一槽】弥彦[青年]全技能爆料！少年执刃，水起惊澜！",
+     "url": "https://www.bilibili.com/video/BV1nWmDz1Eb8",
+     "hot": 421672
+    },
+    {
+     "title": "K:吼辣~我要炸了| Au:？！刚刚炸了啥！？我再睡会",
+     "url": "https://www.bilibili.com/video/BV1yfUwznEG2",
+     "hot": 1144970
+    },
+    {
+     "title": "《复联5》无剧透点评！哈哈！",
+     "url": "https://www.bilibili.com/video/BV1xNm2zGEAD",
+     "hot": 1434915
+    },
+    {
+     "title": "难道还有我不知道的线索！【水无月菌】",
+     "url": "https://www.bilibili.com/video/BV1o6m1zbEzT",
+     "hot": 398474
+    },
+    {
+     "title": "我超威！《复联5》49分拉胯开局！真的那么烂？",
+     "url": "https://www.bilibili.com/video/BV1nJmUz6EvR",
+     "hot": 624861
+    },
+    {
+     "title": "她每天都来杀我【AI全民制作人】",
+     "url": "https://www.bilibili.com/video/BV15KCCzgEbN",
+     "hot": 1383549
+    },
+    {
+     "title": "吴一把！",
+     "url": "https://www.bilibili.com/video/BV1ZZUNzUEPu",
+     "hot": 798903
+    },
+    {
+     "title": "🔍要和我一起玩侦探的游戏吗？",
+     "url": "https://www.bilibili.com/video/BV1CgUuzTEaU",
+     "hot": 419194
     }
    ]
   }
@@ -575,38 +575,38 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "从 1.0 走到 4.0，舒达联手中科院计算所定义「AI 睡眠世界模型」",
-   "url": "https://finance.sina.com.cn/tech/elec/xpfb/2026-12-16/doc-inkeimhn6996255.shtml",
+   "title": "美国12月住宅建筑商信心指数降至24 创2012年以来低点",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaec1781559.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "荣耀Magic9 Pro Max “幸运红”16GB+1TB版本8499元限定开售，新年旗舰再添新选择",
-   "url": "https://finance.sina.com.cn/tech/mobile/n/n/2026-12-16/doc-inkeimhu4654794.shtml",
+   "title": "美债六年凛冬或迎曙光 5%收益率重燃华尔街配置热情",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaec1781247.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "微信上线“声音清晰度增强”功能",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkeimhm1907697.shtml",
+   "title": "荣耀走过的十年 从“敢想”到“成了”",
+   "url": "https://finance.sina.com.cn/tech/mobile/n/c/2026-12-16/doc-inkekaek1182182.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "东风奕派与火山引擎签署战略合作协议，首款AI轿车将于2027年上半年发布",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkeimhu4638100.shtml",
+   "title": "特斯拉股价自一年前创下历史新高以来重挫25%",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeivwn1269036.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "福瑞泰克再获两轮车新车型定点，多款车型已进入开发与测试阶段",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkeimhm1892855.shtml",
+   "title": "特朗普谈英伟达与黄仁勋：我不想在任内经历一场大萧条",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeivwf1863340.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "爱奇艺拟调整ADS兑换比例，20股并1股",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkeimhu4630473.shtml",
+   "title": "KBE社区、Calamus智能体与2027全域无人装备系列赛正式启动",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkeivwh6891357.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "宇树回应用35亿闲置募集资金“理财”：35亿元是最大额度，后续也会根据募投项目进度进行调整",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkeimhu4619482.shtml",
+   "title": "杨浦“燎原计划”亮相2026冬季火山引擎Force原动力大会",
+   "url": "https://finance.sina.com.cn/wm/2026-12-16/doc-inkeivwq4492702.shtml",
    "source": "新浪科技"
   }
  ]
