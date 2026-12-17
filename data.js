@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-17 12:20",
+ "updatedAt": "2026-12-17 19:10",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-17 12:21",
+   "updateTime": "2026-12-17 19:10",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
+     "title": "我四级听力就这么听的",
+     "url": "https://www.bilibili.com/video/BV1XFCUzUE77",
+     "hot": 387016
+    },
+    {
      "title": "大牙 || 27考研政治——分析题抄材料教程！",
      "url": "https://www.bilibili.com/video/BV1R9mSzKET1",
-     "hot": 1177653
+     "hot": 1684265
+    },
+    {
+     "title": "这游戏刚上线，就已经成气候了！",
+     "url": "https://www.bilibili.com/video/BV1amm1z9EXV",
+     "hot": 236481
+    },
+    {
+     "title": "【独家】《第一序列 第二季》第1集 滴水之恩【12月国创】",
+     "url": "https://www.bilibili.com/video/BV1SZCRzPEk5",
+     "hot": 1455366
     },
     {
      "title": "律师盲选大挑战！大家觉得我选的实习律师怎么样？",
      "url": "https://www.bilibili.com/video/BV1cdm2zMErZ",
-     "hot": 623070
+     "hot": 1300278
     },
     {
-     "title": "毁灭博士喝大了！非得跟他们打",
-     "url": "https://www.bilibili.com/video/BV16EmUz3EH1",
-     "hot": 1041083
+     "title": "逆 天 复 联 5",
+     "url": "https://www.bilibili.com/video/BV1immmzaEm4",
+     "hot": 848866
     },
     {
-     "title": "精编回顾！白月魁大战马克燃炸现场【2026 灵笼盛典】",
-     "url": "https://www.bilibili.com/video/BV1cCUAzHEua",
-     "hot": 1733732
+     "title": "《长官我不想干了》",
+     "url": "https://www.bilibili.com/video/BV1ogmQzVERc",
+     "hot": 412698
     },
     {
-     "title": "完美的时间线",
-     "url": "https://www.bilibili.com/video/BV16nU3zME8q",
-     "hot": 649825
+     "title": "2026年底大赛抽象总合集",
+     "url": "https://www.bilibili.com/video/BV17nm2zwEsr",
+     "hot": 483252
     },
     {
-     "title": "须鲸：独属此生此世的奇观",
-     "url": "https://www.bilibili.com/video/BV16VUTz4E5g",
-     "hot": 803128
+     "title": "特厨探店|吃着特别踏实的饭是啥样？！",
+     "url": "https://www.bilibili.com/video/BV1XGmmzxEFX",
+     "hot": 481020
     },
     {
-     "title": "毁灭博士准备征服宇宙，灭霸却让他的军团写作业了【复联5平行宇宙】",
-     "url": "https://www.bilibili.com/video/BV1QQUKzrEwM",
-     "hot": 1426305
+     "title": "【纪录片】人生一串 第四季 07 八仙串店",
+     "url": "https://www.bilibili.com/video/BV1L8U3zAE4d",
+     "hot": 434098
     },
     {
-     "title": "我 要 打 响 指 了！",
-     "url": "https://www.bilibili.com/video/BV1uymUzWE3f",
-     "hot": 551580
+     "title": "《蓝色星原：旅谣》源千代PV | 此身此刃",
+     "url": "https://www.bilibili.com/video/BV1sBUNzaEJY",
+     "hot": 2172370
     },
     {
-     "title": "我和甲亢哥cos 了我最喜欢的角色",
-     "url": "https://www.bilibili.com/video/BV1czmSz2En7",
-     "hot": 409362
-    },
-    {
-     "title": "“全球审美大统一”后，我决定向30年前求救……",
-     "url": "https://www.bilibili.com/video/BV1CFUNztEfE",
-     "hot": 1279498
-    },
-    {
-     "title": "重磅！2027年总台春晚主标识演绎宣传片",
-     "url": "https://www.bilibili.com/video/BV1JGmdzbEhs",
-     "hot": 176872
-    },
-    {
-     "title": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
-     "url": "https://www.bilibili.com/video/BV1tPmUzDEVi",
-     "hot": 319383
+     "title": "20年前几块钱的冰糖苹果，如今一个卖几十块钱，为啥火爆全网？",
+     "url": "https://www.bilibili.com/video/BV15XUcziEaW",
+     "hot": 428917
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "虎鲸文娱鲸锐AI联合首发HappyWan 4K模式",
-   "url": "https://finance.sina.com.cn/tech/internet/2026-12-17/doc-inkemixq6487733.shtml",
+   "title": "宇树公布首批“天才少年”赞助名单：2人来自高中，涉大模型和自动化",
+   "url": "https://finance.sina.com.cn/roll/2026-12-17/doc-inkemupz0428168.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "字节晒“账本”：大模型ARR超500亿，视频生成不占高端算力",
-   "url": "https://finance.sina.com.cn/tob/2026-12-17/doc-inkemcrw1054115.shtml",
+   "title": "泉阳泉正式剥离园区园林：矿泉水带动公司盈利改善背后 毛利率下滑问题依然待解",
+   "url": "https://finance.sina.com.cn/stock/observe/2026-12-17/doc-inkemupz0414834.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
-   "url": "https://finance.sina.com.cn/tob/2026-12-17/doc-inkemcrs6570644.shtml",
+   "title": "璞泰来拟再投105亿扩产：有息负债165亿超同期现金 此前多个募投项目延期变更",
+   "url": "https://finance.sina.com.cn/stock/observe/2026-12-17/doc-inkemupz0413818.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "福龙马携手华为云发布全新一代环卫机器人，打通环卫AI落地最后一公里",
-   "url": "https://finance.sina.com.cn/tob/2026-12-17/doc-inkemcrw0997744.shtml",
+   "title": "影石X6哈利・波特联名限定版上市，售价4999元",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-17/doc-inkemupq0997767.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "荣耀走过的十年 从“敢想”到如今“成了”",
-   "url": "https://finance.sina.com.cn/tech/mobile/n/c/2026-12-17/doc-inkemcsc7330559.shtml",
+   "title": "灵珠AI游戏智能体“魔丸”全新升级，单次创作仅10元",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-17/doc-inkemupq0991223.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "红果短剧客服回应“1.9元免广告”：功能正在优化，暂未对所有用户开放",
-   "url": "https://finance.sina.com.cn/roll/2026-12-16/doc-inkehysr1855215.shtml",
+   "title": "中科闻歌磐石·智研ScienceOra平台接入阿里巴巴千问办公",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-17/doc-inkemupz0394382.shtml",
    "source": "新浪科技"
   }
  ]
