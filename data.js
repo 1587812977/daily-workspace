@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-18 18:43",
+ "updatedAt": "2026-12-19 01:49",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-18 18:43",
+   "updateTime": "2026-12-19 01:49",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "《我家闹人了》",
-     "url": "https://www.bilibili.com/video/BV1XAmRz1EQy",
-     "hot": 1413590
-    },
-    {
      "title": "苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随",
      "url": "https://www.bilibili.com/video/BV1oxmZz4EPL",
-     "hot": 659152
+     "hot": 1726750
     },
     {
-     "title": "代驾迎来最憋屈的一集",
-     "url": "https://www.bilibili.com/video/BV1fzmozfEYt",
-     "hot": 1091437
+     "title": "《你看我像啥》",
+     "url": "https://www.bilibili.com/video/BV1SzUaz1EgB",
+     "hot": 713475
+    },
+    {
+     "title": "命运让他们彼此对立，也让他们彼此靠近【2】",
+     "url": "https://www.bilibili.com/video/BV1K6Utz8ECj",
+     "hot": 770660
     },
     {
      "title": "【独家】《第一序列 第二季》第2集 齐天大圣【12月国创】",
      "url": "https://www.bilibili.com/video/BV1xNCdzbEz8",
-     "hot": 1023814
+     "hot": 1411137
+    },
+    {
+     "title": "《我家闹人了》",
+     "url": "https://www.bilibili.com/video/BV1XAmRz1EQy",
+     "hot": 2755167
+    },
+    {
+     "title": "【深渊的呼唤Ⅹ】宣传视频——《狱城狂欢-Chrome Rebellion》首发： —— “你，对就是你！你对周遭感到憎恶吗？”",
+     "url": "https://www.bilibili.com/video/BV1D6UezXEco",
+     "hot": 1337107
     },
     {
      "title": "伪人能不能上电梯得看我心情",
      "url": "https://www.bilibili.com/video/BV1dEm9z1EPZ",
-     "hot": 1848078
+     "hot": 3729225
     },
     {
-     "title": "《人间异想计划》序章：缝补的爱与未达之愿 | 首测招募开启",
-     "url": "https://www.bilibili.com/video/BV1eUCRzgESX",
-     "hot": 1753787
+     "title": "一口气跳完2026年热门舞蹈！",
+     "url": "https://www.bilibili.com/video/BV1sFUtzoErg",
+     "hot": 919812
     },
     {
-     "title": "2026年的3D打印，进化成什么样了？",
-     "url": "https://www.bilibili.com/video/BV1Y5UYzQErF",
-     "hot": 142637
+     "title": "胡桃单曲《嗷》最终版【原神旅途正长 × bilibilionly】",
+     "url": "https://www.bilibili.com/video/BV19iC2zjEKZ",
+     "hot": 250448
+    },
+    {
+     "title": "互换家乡！东边粉丝勇闯雪山秘境，西边粉丝漫游中式园林",
+     "url": "https://www.bilibili.com/video/BV1m2UezUED9",
+     "hot": 421539
+    },
+    {
+     "title": "“雨爱，但是冻雨”",
+     "url": "https://www.bilibili.com/video/BV1kcUvzuEuW",
+     "hot": 356845
     },
     {
      "title": "《五条悟の小曲》《新宿决战の小曲》认真的雪DJ",
      "url": "https://www.bilibili.com/video/BV1q4U3zPEfL",
-     "hot": 2642970
-    },
-    {
-     "title": "沈 腾·我 是 钢 铁 侠 我 摊 牌 啦！",
-     "url": "https://www.bilibili.com/video/BV1WEmXzoEGc",
-     "hot": 1839289
-    },
-    {
-     "title": "以色列新总理何许人也",
-     "url": "https://www.bilibili.com/video/BV1bjUhzkEJ9",
-     "hot": 650673
-    },
-    {
-     "title": "《复联5》剧透点评！漫威的绝望！哈哈！",
-     "url": "https://www.bilibili.com/video/BV1SEUhz3ERy",
-     "hot": 495200
-    },
-    {
-     "title": "下雪天宅家的快乐，是巧克力草莓蛋糕给的，懒人快乐“解药”",
-     "url": "https://www.bilibili.com/video/BV1oEmdzWEJS",
-     "hot": 948009
+     "hot": 4396728
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "市场监管总局公告批准美团收购麦芽田，美团：将继续开放合作，维护公平竞争",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkeqcun0615518.shtml",
+   "title": "Meta将于1月推出AI token额度管控 控制相关成本",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqkac1252580.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "巨日禄创始人炮轰字节：既当裁判又当运动员，远离Seedance或是唯一出路",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkepxpi6066344.shtml",
+   "title": "魏牌V9X和V8X EV双车上市：全场景物理AI Coffee AIOS 4上车，售价26.98万元起",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkeqkae5951697.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "易鑫8.26亿定向ABN成功发行，连获资产证券化领域多项大奖",
-   "url": "https://finance.sina.com.cn/tech/2026-12-18/doc-inkepxnq0723748.shtml",
+   "title": "报告：“十四五”期间网文海外市场规模倍增至69.8亿元",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkeqkac1230383.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "vivo S70正式发布，天玑8450满血版助力手机综合体验升级",
-   "url": "https://finance.sina.com.cn/tech/mobile/n/n/2026-12-18/doc-inkepxpf9488516.shtml",
+   "title": "Keep运动健康大模型Keepace.ai迎来版本升级，完善AI运动服务能力",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkeqkak0594692.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "国产手游加速精品化，天玑9600 Pro升级移动游戏体验",
-   "url": "https://finance.sina.com.cn/tech/mobile/n/2026-12-18/doc-inkepxni1300257.shtml",
+   "title": "魔芯科技MoWorld世界模型登顶TriWorldBench榜单第一，全栈部署于华为昇腾算力体系",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkeqkak0588102.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "美银称股票资金大举流入，反向买入信号触发",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepxpf9483738.shtml",
+   "title": "中兴终端架构调整：申启纪元市场化独立运作，统筹三大品牌，AI终端进入变革深水区",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkeqkak0587404.shtml",
    "source": "新浪科技"
   }
  ]
