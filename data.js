@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-19 18:14",
+ "updatedAt": "2026-12-20 01:14",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-19 18:14",
+   "updateTime": "2026-12-20 01:14",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "《叙世沙》首曝概念PV｜沙中世界",
-     "url": "https://www.bilibili.com/video/BV1YmUKzLEyc",
-     "hot": 1342060
+     "title": "真的，白银之城，我和解了",
+     "url": "https://www.bilibili.com/video/BV1XVUYzpEVY",
+     "hot": 919557
     },
     {
-     "title": "承太郎 vs DIO 这将是你见过最爽的开罗决战！【年度动画巡礼】",
-     "url": "https://www.bilibili.com/video/BV1cfUezrEzt",
-     "hot": 1289507
+     "title": "《叙世沙》首曝概念PV｜沙中世界",
+     "url": "https://www.bilibili.com/video/BV1YmUKzLEyc",
+     "hot": 2461346
     },
     {
      "title": "【独家】《凡人修仙传之慕兰之战》第29集【总第205集】",
      "url": "https://www.bilibili.com/video/BV1GFUizfE5s",
-     "hot": 2981883
+     "hot": 4200929
     },
     {
-     "title": "《你看我像啥》",
-     "url": "https://www.bilibili.com/video/BV1SzUaz1EgB",
-     "hot": 4036713
+     "title": "承太郎 vs DIO 这将是你见过最爽的开罗决战！【年度动画巡礼】",
+     "url": "https://www.bilibili.com/video/BV1cfUezrEzt",
+     "hot": 1745771
     },
     {
      "title": "“雨爱，但是冻雨”",
      "url": "https://www.bilibili.com/video/BV1kcUvzuEuW",
-     "hot": 3561685
+     "hot": 4654694
     },
     {
-     "title": "“全宇宙文明最猎奇的游戏”",
-     "url": "https://www.bilibili.com/video/BV1uZUhzyEJM",
-     "hot": 998829
-    },
-    {
-     "title": "《绝区零》耀嘉音EP | 十万次心跳",
-     "url": "https://www.bilibili.com/video/BV1mSUez2Epe",
-     "hot": 419058
-    },
-    {
-     "title": "比起对手，我更想成为你的伙伴",
-     "url": "https://www.bilibili.com/video/BV1wRUaziE5z",
-     "hot": 546052
+     "title": "⚡《新念诗之王》｜ 赵本山巡演美国场⚡【AI MV大赛】",
+     "url": "https://www.bilibili.com/video/BV1FLU8zsEkD",
+     "hot": 1527333
     },
     {
      "title": "雾失楼台渡迷津丨江南全新区域「姑苏泽」12月25日上线",
      "url": "https://www.bilibili.com/video/BV17GU5z3EJv",
-     "hot": 913399
+     "hot": 1489284
     },
     {
-     "title": "【纪录片】守护解放西·传承季 第5集 青春“修正”时",
-     "url": "https://www.bilibili.com/video/BV17jU8z9EDo",
-     "hot": 1073428
+     "title": "终于从中国走到欧洲了！拉在路上正式完结",
+     "url": "https://www.bilibili.com/video/BV1eLUvzfELS",
+     "hot": 671090
     },
     {
-     "title": "-30°C中俄边境，东北人vs俄罗斯人，没想到倒霉的是我...",
-     "url": "https://www.bilibili.com/video/BV11RUezVEKJ",
-     "hot": 1051292
+     "title": "2026年全球总决赛LPL纪录片《风起今朝》",
+     "url": "https://www.bilibili.com/video/BV1EkUYzYEko",
+     "hot": 1154027
     },
     {
-     "title": "我做了一个裸眼3D体感游戏，对战DeepSeek大肥鱼！",
-     "url": "https://www.bilibili.com/video/BV16QU8zfEDL",
-     "hot": 864344
+     "title": "大家好，我是m0NESY，今天我终于入驻B站啦！",
+     "url": "https://www.bilibili.com/video/BV1wVUazeEgV",
+     "hot": 693796
+    },
+    {
+     "title": "不通关……就永远无法逃离这场噩梦……",
+     "url": "https://www.bilibili.com/video/BV17SUvziE6f",
+     "hot": 700771
+    },
+    {
+     "title": "《绝区零》耀嘉音EP | 十万次心跳",
+     "url": "https://www.bilibili.com/video/BV1mSUez2Epe",
+     "hot": 712821
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "尊界V800调查结果公布后，华为和余承东保持沉默，此前曾喊话“正义可能会迟到，但永远不会缺席”",
-   "url": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkeshur8788228.shtml",
+   "title": "罗马尼亚在黑海上空击落无人机，货船遇袭事件增多",
+   "url": "https://finance.sina.com.cn/7x24/2026-12-19/doc-inkesxsq3985164.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "奕境注册资本增至55亿元，首款车型奕境X9两个月交付量过万",
-   "url": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkesamq0242191.shtml",
+   "title": "胡塞武装称袭击沙特吉赞地区三座电站",
+   "url": "https://finance.sina.com.cn/7x24/2026-12-19/doc-inkestkm8720237.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "蔚来车友家宴出现过期饮料，官方致歉：如果有任何不适可第一时间联系，会安排就医",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkesamk5421365.shtml",
+   "title": "曹远征谈AI：在伦理和治理上控制AI发展已变成经济学问题",
+   "url": "https://finance.sina.com.cn/chanjing/cyxw/2026-12-19/doc-inkestih0143512.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "尊界V800刹车踏板支架断裂调查结果发布后，懂车帝测试负责人发声",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkesami0794976.shtml",
+   "title": "曹远征：经济全球化是中国国家利益，以单边开放、自主开放捍卫全球化",
+   "url": "https://finance.sina.com.cn/china/2026-12-19/doc-inkestih0137808.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "北京人形熊友军谈大模型冲击：不用焦虑被通吃，具身公司要做差异化",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkesami0794638.shtml",
+   "title": "蔚来全新ET5T发布：整车购买27.88万元起，ET5T用户已超14万",
+   "url": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkestkm8645739.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "熊友军回应具身寒冬论：不是寒冬，是投资人变理性了",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkesami0791579.shtml",
+   "title": "阅文漫剧获火龙漫剧年度优质厂牌",
+   "url": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkesnzk0181662.shtml",
    "source": "新浪科技"
   }
  ]
