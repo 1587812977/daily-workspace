@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-20 18:18",
+ "updatedAt": "2026-12-21 01:28",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-20 18:18",
+   "updateTime": "2026-12-21 01:28",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "《崩坏：星穹铁道》×《绝区零》联动PV——「戏剧之王」",
-     "url": "https://www.bilibili.com/video/BV1WGUpzVEkW",
-     "hot": 2023242
+     "title": "脑婆，你带我走吧带我走吧！！！【泛式】",
+     "url": "https://www.bilibili.com/video/BV1XjUWzbEbT",
+     "hot": 836661
     },
     {
-     "title": "妖怪自来也PV及技能初探 | 豪杰物语 妖世新篇",
-     "url": "https://www.bilibili.com/video/BV1WYUYzzEHG",
-     "hot": 928298
+     "title": "超人嘘嘘模拟器",
+     "url": "https://www.bilibili.com/video/BV1LnUjzCEvf",
+     "hot": 626497
     },
     {
-     "title": "我在一个县城环球旅行！被狂加微信",
-     "url": "https://www.bilibili.com/video/BV16qUJzbEb2",
-     "hot": 500112
+     "title": "倘若我分别不用笔、墨、纸、砚、手写字呢？",
+     "url": "https://www.bilibili.com/video/BV1EyUYzwEtm",
+     "hot": 1073850
     },
     {
      "title": "【独家】牧神记 第114集 父与子",
      "url": "https://www.bilibili.com/video/BV1b1UVzfEzL",
-     "hot": 1271530
+     "hot": 1863601
     },
     {
-     "title": "扎啤者联盟5（速通剧情mj宇宙版）【AI整活放映厅】",
-     "url": "https://www.bilibili.com/video/BV1ovUBzkEGa",
-     "hot": 1756912
+     "title": "《子弹般の拳头》",
+     "url": "https://www.bilibili.com/video/BV1TwUnzVESh",
+     "hot": 804475
     },
     {
-     "title": "约德尔满级大佬演唱《弗雷尔卓德民谣》【AI 音乐】",
-     "url": "https://www.bilibili.com/video/BV1YkULzzEPD",
-     "hot": 1364551
+     "title": "“谁的蓝牙耳机掉这了？”",
+     "url": "https://www.bilibili.com/video/BV1oBUBz6EgJ",
+     "hot": 925798
     },
     {
-     "title": "史密斯先生在备考",
-     "url": "https://www.bilibili.com/video/BV1oQU5zCEzG",
-     "hot": 896922
-    },
-    {
-     "title": "在宿舍举办了一场校运会！",
-     "url": "https://www.bilibili.com/video/BV1sYUvz7EyQ",
-     "hot": 5643268
-    },
-    {
-     "title": "2026年全球总决赛LPL纪录片《风起今朝》",
-     "url": "https://www.bilibili.com/video/BV1EkUYzYEko",
-     "hot": 2805558
+     "title": "GPT6.3+可灵4.5所做出的神级电锯人打雪仗动画。我先眩晕瘫坐了。",
+     "url": "https://www.bilibili.com/video/BV1TsUHzjE4g",
+     "hot": 168560
     },
     {
      "title": "小时候我就这样打架",
      "url": "https://www.bilibili.com/video/BV168U7zxEkC",
-     "hot": 975055
-    },
-    {
-     "title": "结局！假如每过一天，你家附近就会出现一只怪物，第二十天",
-     "url": "https://www.bilibili.com/video/BV15PU7z5ERK",
-     "hot": 801459
+     "hot": 1318646
     },
     {
      "title": "我们拍到了蓝鲸！",
      "url": "https://www.bilibili.com/video/BV1dAUJzQEUs",
-     "hot": 508845
+     "hot": 1334305
+    },
+    {
+     "title": "粉色小蛋糕制作中...",
+     "url": "https://www.bilibili.com/video/BV1DnUWzdEL1",
+     "hot": 539363
+    },
+    {
+     "title": "复联5前传：蜘蛛侠大战死侍＆金刚狼【复联5平行宇宙】",
+     "url": "https://www.bilibili.com/video/BV1WSUnzgEZP",
+     "hot": 433751
+    },
+    {
+     "title": "得了癌症，我们医生可能死的最快，因为太过了解，所以对它的恐惧远超普通人",
+     "url": "https://www.bilibili.com/video/BV1CtCRz9EZa",
+     "hot": 700081
     }
    ]
   }
@@ -580,6 +580,16 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
+   "title": "Alphabet欧洲销售额1000亿美元 在爱尔兰以外欧盟地区仅缴纳3.62亿美元税款",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkevars1517449.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "独家｜贝壳组织调整：贝好家战略地位提升，事业线总经理周颖改向彭永东直接汇报",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeurzu3502479.shtml",
+   "source": "新浪科技"
+  },
+  {
    "title": "优必选发布Thinker-RSI：机器人边干边改，抓放成功率从6%到44%",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeuryi9606372.shtml",
    "source": "新浪科技"
@@ -597,16 +607,6 @@ var WB_DATA = {
   {
    "title": "第三代秦PLUS EV上市：纯电续航505公里，9.69万起售",
    "url": "https://finance.sina.com.cn/tob/2026-12-20/doc-inkeumsm9700836.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "北京首个AI安全产业园开园，360集团提供技术支持",
-   "url": "https://finance.sina.com.cn/tob/2026-12-20/doc-inkeumsm9696668.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "尚界辟谣退出鸿蒙智行：确实是造谣",
-   "url": "https://finance.sina.com.cn/tob/2026-12-20/doc-inkeumtr8154390.shtml",
    "source": "新浪科技"
   }
  ]
