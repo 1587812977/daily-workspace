@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-20 11:18",
+ "updatedAt": "2026-12-20 18:18",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-20 11:19",
+   "updateTime": "2026-12-20 18:18",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
+     "title": "《崩坏：星穹铁道》×《绝区零》联动PV——「戏剧之王」",
+     "url": "https://www.bilibili.com/video/BV1WGUpzVEkW",
+     "hot": 2023242
+    },
+    {
+     "title": "妖怪自来也PV及技能初探 | 豪杰物语 妖世新篇",
+     "url": "https://www.bilibili.com/video/BV1WYUYzzEHG",
+     "hot": 928298
+    },
+    {
+     "title": "我在一个县城环球旅行！被狂加微信",
+     "url": "https://www.bilibili.com/video/BV16qUJzbEb2",
+     "hot": 500112
+    },
+    {
+     "title": "【独家】牧神记 第114集 父与子",
+     "url": "https://www.bilibili.com/video/BV1b1UVzfEzL",
+     "hot": 1271530
+    },
+    {
      "title": "扎啤者联盟5（速通剧情mj宇宙版）【AI整活放映厅】",
      "url": "https://www.bilibili.com/video/BV1ovUBzkEGa",
-     "hot": 640323
+     "hot": 1756912
     },
     {
-     "title": "小时候我就这样打架",
-     "url": "https://www.bilibili.com/video/BV168U7zxEkC",
-     "hot": 401470
+     "title": "约德尔满级大佬演唱《弗雷尔卓德民谣》【AI 音乐】",
+     "url": "https://www.bilibili.com/video/BV1YkULzzEPD",
+     "hot": 1364551
     },
     {
-     "title": "【独家】《凡人修仙传之慕兰之战》第29集【总第205集】",
-     "url": "https://www.bilibili.com/video/BV1GFUizfE5s",
-     "hot": 4540126
+     "title": "史密斯先生在备考",
+     "url": "https://www.bilibili.com/video/BV1oQU5zCEzG",
+     "hot": 896922
     },
     {
-     "title": "在这个世界上，满10岁时，你会被锁在门外【AI全民制作人】",
-     "url": "https://www.bilibili.com/video/BV1V1U4zTEuS",
-     "hot": 1371688
-    },
-    {
-     "title": "《天下第一刀》【年度动画巡礼】",
-     "url": "https://www.bilibili.com/video/BV17mUGzzEYD",
-     "hot": 638403
-    },
-    {
-     "title": "怎么才能破解bug史上最高的山？什么叫去哪其实都是世界顶端！",
-     "url": "https://www.bilibili.com/video/BV14oULzFEnu",
-     "hot": 676619
-    },
-    {
-     "title": "一把提前准备的伞，为什么比一束花更让人心动？",
-     "url": "https://www.bilibili.com/video/BV1HVmUzyEf4",
-     "hot": 787810
-    },
-    {
-     "title": "保持安静，直到好运来",
-     "url": "https://www.bilibili.com/video/BV1dBUBz6EtK",
-     "hot": 578357
+     "title": "在宿舍举办了一场校运会！",
+     "url": "https://www.bilibili.com/video/BV1sYUvz7EyQ",
+     "hot": 5643268
     },
     {
      "title": "2026年全球总决赛LPL纪录片《风起今朝》",
      "url": "https://www.bilibili.com/video/BV1EkUYzYEko",
-     "hot": 1908631
+     "hot": 2805558
+    },
+    {
+     "title": "小时候我就这样打架",
+     "url": "https://www.bilibili.com/video/BV168U7zxEkC",
+     "hot": 975055
     },
     {
      "title": "结局！假如每过一天，你家附近就会出现一只怪物，第二十天",
      "url": "https://www.bilibili.com/video/BV15PU7z5ERK",
-     "hot": 408041
+     "hot": 801459
     },
     {
-     "title": "国民舅舅想和我一起评车，这能行吗？",
-     "url": "https://www.bilibili.com/video/BV1ZjU8zXEXi",
-     "hot": 1382547
-    },
-    {
-     "title": "《平泽唯vs伏黑甚尔》 根本没有这样的轻音少女！",
-     "url": "https://www.bilibili.com/video/BV13sU5zAEji",
-     "hot": 1263144
+     "title": "我们拍到了蓝鲸！",
+     "url": "https://www.bilibili.com/video/BV1dAUJzQEUs",
+     "hot": 508845
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "旅行车是小众市场？李斌：全新ET5T预订量超出内部预期，有信心引领中国旅行车市场进入黄金时代",
-   "url": "https://finance.sina.com.cn/tob/2026-12-20/doc-inketzea3642000.shtml",
+   "title": "优必选发布Thinker-RSI：机器人边干边改，抓放成功率从6%到44%",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeuryi9606372.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "罗马尼亚在黑海上空击落无人机，货船遇袭事件增多",
-   "url": "https://finance.sina.com.cn/7x24/2026-12-19/doc-inkesxsq3985164.shtml",
+   "title": "得物有点东西大会：百余家品牌新品亮相，线上线下触达1800万人次",
+   "url": "https://finance.sina.com.cn/tob/2026-12-20/doc-inkeumtr8212363.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "胡塞武装称袭击沙特吉赞地区三座电站",
-   "url": "https://finance.sina.com.cn/7x24/2026-12-19/doc-inkestkm8720237.shtml",
+   "title": "员工实发8.61元，宏胜剑指300亿：宗馥莉改革两年，娃哈哈越改越乱？",
+   "url": "https://finance.sina.com.cn/tob/2026-12-20/doc-inkeumtr8200262.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "曹远征谈AI：在伦理和治理上控制AI发展已变成经济学问题",
-   "url": "https://finance.sina.com.cn/chanjing/cyxw/2026-12-19/doc-inkestih0143512.shtml",
+   "title": "第三代秦PLUS EV上市：纯电续航505公里，9.69万起售",
+   "url": "https://finance.sina.com.cn/tob/2026-12-20/doc-inkeumsm9700836.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "曹远征：经济全球化是中国国家利益，以单边开放、自主开放捍卫全球化",
-   "url": "https://finance.sina.com.cn/china/2026-12-19/doc-inkestih0137808.shtml",
+   "title": "北京首个AI安全产业园开园，360集团提供技术支持",
+   "url": "https://finance.sina.com.cn/tob/2026-12-20/doc-inkeumsm9696668.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "蔚来全新ET5T发布：整车购买27.88万元起，ET5T用户已超14万",
-   "url": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkestkm8645739.shtml",
+   "title": "尚界辟谣退出鸿蒙智行：确实是造谣",
+   "url": "https://finance.sina.com.cn/tob/2026-12-20/doc-inkeumtr8154390.shtml",
    "source": "新浪科技"
   }
  ]
