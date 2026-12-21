@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-21 01:28",
+ "updatedAt": "2026-12-21 11:40",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-21 01:28",
+   "updateTime": "2026-12-21 11:40",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "脑婆，你带我走吧带我走吧！！！【泛式】",
-     "url": "https://www.bilibili.com/video/BV1XjUWzbEbT",
-     "hot": 836661
+     "title": "根本没有这样的联动方式！！！！！",
+     "url": "https://www.bilibili.com/video/BV1QWUxzaEam",
+     "hot": 393367
     },
     {
-     "title": "超人嘘嘘模拟器",
-     "url": "https://www.bilibili.com/video/BV1LnUjzCEvf",
-     "hot": 626497
-    },
-    {
-     "title": "倘若我分别不用笔、墨、纸、砚、手写字呢？",
-     "url": "https://www.bilibili.com/video/BV1EyUYzwEtm",
-     "hot": 1073850
-    },
-    {
-     "title": "【独家】牧神记 第114集 父与子",
-     "url": "https://www.bilibili.com/video/BV1b1UVzfEzL",
-     "hot": 1863601
-    },
-    {
-     "title": "《子弹般の拳头》",
-     "url": "https://www.bilibili.com/video/BV1TwUnzVESh",
-     "hot": 804475
-    },
-    {
-     "title": "“谁的蓝牙耳机掉这了？”",
-     "url": "https://www.bilibili.com/video/BV1oBUBz6EgJ",
-     "hot": 925798
-    },
-    {
-     "title": "GPT6.3+可灵4.5所做出的神级电锯人打雪仗动画。我先眩晕瘫坐了。",
-     "url": "https://www.bilibili.com/video/BV1TsUHzjE4g",
-     "hot": 168560
-    },
-    {
-     "title": "小时候我就这样打架",
-     "url": "https://www.bilibili.com/video/BV168U7zxEkC",
-     "hot": 1318646
-    },
-    {
-     "title": "我们拍到了蓝鲸！",
-     "url": "https://www.bilibili.com/video/BV1dAUJzQEUs",
-     "hot": 1334305
-    },
-    {
-     "title": "粉色小蛋糕制作中...",
-     "url": "https://www.bilibili.com/video/BV1DnUWzdEL1",
-     "hot": 539363
+     "title": "【复联5】做实验一定要做好防护！！！【假如...死侍拯救了复联5?】",
+     "url": "https://www.bilibili.com/video/BV1vRUWzYE9Q",
+     "hot": 436585
     },
     {
      "title": "复联5前传：蜘蛛侠大战死侍＆金刚狼【复联5平行宇宙】",
      "url": "https://www.bilibili.com/video/BV1WSUnzgEZP",
-     "hot": 433751
+     "hot": 888377
     },
     {
-     "title": "得了癌症，我们医生可能死的最快，因为太过了解，所以对它的恐惧远超普通人",
-     "url": "https://www.bilibili.com/video/BV1CtCRz9EZa",
-     "hot": 700081
+     "title": "【独家】牧神记 第114集 父与子",
+     "url": "https://www.bilibili.com/video/BV1b1UVzfEzL",
+     "hot": 1998647
+    },
+    {
+     "title": "“谁的蓝牙耳机掉这了？”",
+     "url": "https://www.bilibili.com/video/BV1oBUBz6EgJ",
+     "hot": 2324312
+    },
+    {
+     "title": "脑婆，你带我走吧带我走吧！！！【泛式】",
+     "url": "https://www.bilibili.com/video/BV1XjUWzbEbT",
+     "hot": 1184473
+    },
+    {
+     "title": "粉色小蛋糕制作中...",
+     "url": "https://www.bilibili.com/video/BV1DnUWzdEL1",
+     "hot": 781880
+    },
+    {
+     "title": "超人嘘嘘模拟器",
+     "url": "https://www.bilibili.com/video/BV1LnUjzCEvf",
+     "hot": 1276163
+    },
+    {
+     "title": "天理看好了，打个响指你不炸了么？",
+     "url": "https://www.bilibili.com/video/BV11bUHzkEn4",
+     "hot": 378904
+    },
+    {
+     "title": "倘若我分别不用笔、墨、纸、砚、手写字呢？",
+     "url": "https://www.bilibili.com/video/BV1EyUYzwEtm",
+     "hot": 1447932
+    },
+    {
+     "title": "《子弹般の拳头》",
+     "url": "https://www.bilibili.com/video/BV1TwUnzVESh",
+     "hot": 1345392
+    },
+    {
+     "title": "军人吃太甜的不好? 应该开发无糖低脂? 为啥末日硬通货都不太健康?【鉴定网络军事言论】",
+     "url": "https://www.bilibili.com/video/BV1AkU5zDEx2",
+     "hot": 509084
     }
    ]
   }
@@ -550,63 +550,63 @@ var WB_DATA = {
  ],
  "techNews": [
   {
-   "title": "TikTok回应欧盟罚款19.1亿欧元",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkepahu6130780.shtml",
+   "title": "OpenAI 叫停实验性 AI：智能体开始追求自身目标",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxva8594192.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "“一机一码” 机器人将有数字身份",
-   "url": "https://finance.sina.com.cn/roll/2026-12-18/doc-inkepahu6147712.shtml",
+   "title": "Anthropic限制AI研究引争议！英伟达发声",
+   "url": "https://finance.sina.com.cn/tech/discovery/2026-12-21/doc-inkevtpe8713062.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "英伟达：拟每块GPU出租1小时先拿5美元",
-   "url": "https://finance.sina.com.cn/roll/2026-12-18/doc-inkepaiq3219022.shtml",
+   "title": "SpaceX星舰第16次试飞因发射台燃料泄漏推迟",
+   "url": "https://finance.sina.com.cn/stock/t/2026-12-21/doc-inkevxve3071793.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "微信安卓版可被攻破？官方回应",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkeptem1236030.shtml",
+   "title": "每月收几百块其实挺难！李斌称智驾含在车价里在国内沟通更简单",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-21/doc-inkevxva8599651.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "苹果发布Apple账户换区新规，新增90天等待期",
-   "url": "https://finance.sina.com.cn/roll/2026-12-18/doc-inkepnxk3109012.shtml",
+   "title": "Anthropic遭连夜拉黑！英伟达马斯克带头抵制，MIT禁止Claude屠榜GitHub",
+   "url": "https://finance.sina.com.cn/stock/t/2026-12-21/doc-inkevtph3192357.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "小米、美团、滴滴，为什么都盯上了同一种芯片？",
-   "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-18/doc-inkepahy0726446.shtml",
+   "title": "Anthropic和OpenAI即将取代英伟达 成为AI投资风向标",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevpfc7876286.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "Alphabet欧洲销售额1000亿美元 在爱尔兰以外欧盟地区仅缴纳3.62亿美元税款",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkevars1517449.shtml",
+   "title": "贾跃亭：FFR十年后重回CES展会，将发布教育大脑及机器人世界3.0",
+   "url": "https://finance.sina.com.cn/tob/2026-12-21/doc-inkeweav7759813.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "独家｜贝壳组织调整：贝好家战略地位提升，事业线总经理周颖改向彭永东直接汇报",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeurzu3502479.shtml",
+   "title": "操盘必读：影响股市利好或利空消息_2026年12月21日_财经新闻",
+   "url": "https://finance.sina.com.cn/stock/cpbd/2026-12-21/doc-inkevxve3073238.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "优必选发布Thinker-RSI：机器人边干边改，抓放成功率从6%到44%",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeuryi9606372.shtml",
+   "title": "股海导航_2026年12月21日_沪深股市公告与交易提示",
+   "url": "https://finance.sina.com.cn/stock/s/2026-12-21/doc-inkevxva8593543.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "得物有点东西大会：百余家品牌新品亮相，线上线下触达1800万人次",
-   "url": "https://finance.sina.com.cn/tob/2026-12-20/doc-inkeumtr8212363.shtml",
+   "title": "四大证券报头版头条内容精华摘要_2026年12月21日_财经新闻",
+   "url": "https://finance.sina.com.cn/stock/y/2026-12-21/doc-inkevtnz7796384.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "员工实发8.61元，宏胜剑指300亿：宗馥莉改革两年，娃哈哈越改越乱？",
-   "url": "https://finance.sina.com.cn/tob/2026-12-20/doc-inkeumtr8200262.shtml",
+   "title": "探寻通用人工智能的能力边界（“咖”说科技）",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevtnz7779636.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "第三代秦PLUS EV上市：纯电续航505公里，9.69万起售",
-   "url": "https://finance.sina.com.cn/tob/2026-12-20/doc-inkeumsm9700836.shtml",
+   "title": "人民时评：涵养克制使用AI的能力",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevtpe8690675.shtml",
    "source": "新浪科技"
   }
  ]
