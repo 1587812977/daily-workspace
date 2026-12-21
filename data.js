@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-21 20:10",
+ "updatedAt": "2026-12-22 05:15",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-21 20:10",
+   "updateTime": "2026-12-22 05:15",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "“再来一次”",
-     "url": "https://www.bilibili.com/video/BV1ogUxz3Eoi",
-     "hot": 2042473
+     "title": "2026最“荒诞”的网红城市，去了一趟我不烧心了",
+     "url": "https://www.bilibili.com/video/BV1tKUpz7ETa",
+     "hot": 1260773
     },
     {
-     "title": "超人嘘嘘模拟器",
-     "url": "https://www.bilibili.com/video/BV1LnUjzCEvf",
-     "hot": 3217429
-    },
-    {
-     "title": "日本人做的游戏到底有多逆天？让我勾引黑老大的女人？",
-     "url": "https://www.bilibili.com/video/BV1XNmRz5Eeq",
-     "hot": 664782
-    },
-    {
-     "title": "捡的石头，雕刻完，希望能助我激活系统",
-     "url": "https://www.bilibili.com/video/BV1TmUpzJEQC",
-     "hot": 979710
+     "title": "《万家一巷》第一回｜一根面，三百里",
+     "url": "https://www.bilibili.com/video/BV1XDUJzSEvg",
+     "hot": 326525
     },
     {
      "title": "根本没有这样的联动方式！！！！！",
      "url": "https://www.bilibili.com/video/BV1QWUxzaEam",
-     "hot": 941378
+     "hot": 1243262
     },
     {
-     "title": "再次证明了自己",
-     "url": "https://www.bilibili.com/video/BV1y7Ufz1ESt",
-     "hot": 138345
-    },
-    {
-     "title": "《复联6》泄露！《复联5》真该出个导剪版！",
-     "url": "https://www.bilibili.com/video/BV1s7Ufz1EVF",
-     "hot": 189085
-    },
-    {
-     "title": "东北霍格沃茨，满街都是在逃公主和王子",
-     "url": "https://www.bilibili.com/video/BV1N7ULzoEKg",
-     "hot": 2044878
+     "title": "GPT6.3+可灵4.5所做出的神级电锯人打雪仗动画。我先眩晕瘫坐了。",
+     "url": "https://www.bilibili.com/video/BV1TsUHzjE4g",
+     "hot": 707687
     },
     {
      "title": "这将是你见过最震撼的宝可梦神兽对战！固拉多&盖欧卡VS烈空坐 宝可梦AI二创短片【年度动画巡礼】",
      "url": "https://www.bilibili.com/video/BV1gpUWzxEb4",
-     "hot": 571961
+     "hot": 824470
     },
     {
-     "title": "阿Q式取暖法，全靠精神胜利，表上够数，人就暖和",
-     "url": "https://www.bilibili.com/video/BV13nUWzoEPX",
-     "hot": 513072
+     "title": "【萌黄一槽】自来也[妖怪奇谭]全技能爆料！这集“水很深”？！",
+     "url": "https://www.bilibili.com/video/BV1awUfzdEJt",
+     "hot": 826026
     },
     {
-     "title": "低配导师碰上低配学生",
-     "url": "https://www.bilibili.com/video/BV1KmUpzJEfV",
-     "hot": 621663
+     "title": "【明日方舟】我让AI指挥AI指挥AI打卫戍……",
+     "url": "https://www.bilibili.com/video/BV1ckUWzkEEP",
+     "hot": 568104
     },
     {
-     "title": "独居",
-     "url": "https://www.bilibili.com/video/BV1GiUpzoE5U",
-     "hot": 963487
+     "title": "复联5前传：蜘蛛侠大战死侍＆金刚狼【复联5平行宇宙】",
+     "url": "https://www.bilibili.com/video/BV1WSUnzgEZP",
+     "hot": 1692463
+    },
+    {
+     "title": "《复联6》泄露！《复联5》真该出个导剪版！",
+     "url": "https://www.bilibili.com/video/BV1s7Ufz1EVF",
+     "hot": 551132
+    },
+    {
+     "title": "《鬼灭之刃：无限城篇》十五分钟加长版三柱大战上弦之一",
+     "url": "https://www.bilibili.com/video/BV1xKURzqEbi",
+     "hot": 338408
+    },
+    {
+     "title": "捡的石头，雕刻完，希望能助我激活系统",
+     "url": "https://www.bilibili.com/video/BV1TmUpzJEQC",
+     "hot": 1342472
+    },
+    {
+     "title": "STN 收钱办事游戏大奖",
+     "url": "https://www.bilibili.com/video/BV1EQSFzGEZS",
+     "hot": 192121
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "追觅回应供应商欠款、员工工资传言：200亿欠款消息不实，会依规履行相关义务",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkewzhs2996394.shtml",
+   "title": "欧洲股市连续第三日上涨 国防股和卡车制造商领涨",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexsek2836990.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "王传福走上张雪老路",
-   "url": "https://finance.sina.com.cn/tech/csj/2026-12-21/doc-inkewzhs2981823.shtml",
+   "title": "狙击Anthropic？OpenAI准备向企业提供其内部模型",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkexfqi7551013.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "宝马5系降价促销22.98万元起售？宝马：官方建议零售价没有调整，以经销商实际说明为准",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkewzhm7583670.shtml",
+   "title": "媒体爆料：特朗普内阁成员因英伟达相关事项爆发争执",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkexfqn8537683.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "荣耀土耳其工厂正式投产，首款本土制造机型即将在当地上市",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkewzhs2973556.shtml",
+   "title": "峰飞绿色航空产业园开工，建成后将具备年产2000架航空器能力",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkexfqn8535065.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "得物App：全年用户互动超5亿次，00后活跃用户占比超五成",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkewzhm7572757.shtml",
+   "title": "尊界V800召回，车主拉横幅庆祝？官方暂无回应",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkexfqq2912712.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "Anthropic新版Claude限制科研用途 引发黄仁勋、马斯克强烈反对",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewzhm7558637.shtml",
+   "title": "灵溪实验室官宣成立，开源多模态心理大模型Lyncia-o1",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkexfqn8526851.shtml",
    "source": "新浪科技"
   }
  ]
