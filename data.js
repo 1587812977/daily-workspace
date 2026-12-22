@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-22 13:13",
+ "updatedAt": "2026-12-22 19:56",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-22 13:13",
+   "updateTime": "2026-12-22 19:56",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
      "title": "《七界梦谭》公测定档1月8日 | 请神赴会，此生无忧",
      "url": "https://www.bilibili.com/video/BV1X4SwzKEKT",
-     "hot": 797923
-    },
-    {
-     "title": "《万家一巷》第一回｜一根面，三百里",
-     "url": "https://www.bilibili.com/video/BV1XDUJzSEvg",
-     "hot": 1644099
-    },
-    {
-     "title": "2026最“荒诞”的网红城市，去了一趟我不烧心了",
-     "url": "https://www.bilibili.com/video/BV1tKUpz7ETa",
-     "hot": 1760037
-    },
-    {
-     "title": "毁灭博士处决复联",
-     "url": "https://www.bilibili.com/video/BV1NiUZzyEVQ",
-     "hot": 698537
+     "hot": 2978341
     },
     {
      "title": "妈妈，只求你平安喜乐：",
      "url": "https://www.bilibili.com/video/BV1EsUozAE2E",
-     "hot": 698135
+     "hot": 1843466
     },
     {
-     "title": "一杆大枪，练的是周身整劲，￼守的是心底定力",
-     "url": "https://www.bilibili.com/video/BV1ccUWzrELR",
-     "hot": 951334
+     "title": "《万家一巷》第一回｜一根面，三百里",
+     "url": "https://www.bilibili.com/video/BV1XDUJzSEvg",
+     "hot": 2348785
     },
     {
-     "title": "国民舅舅想和我一起评车，这能行吗？",
-     "url": "https://www.bilibili.com/video/BV1ZjU8zXEXi",
-     "hot": 3626749
+     "title": "2026最“荒诞”的网红城市，去了一趟我不烧心了",
+     "url": "https://www.bilibili.com/video/BV1tKUpz7ETa",
+     "hot": 2283633
     },
     {
-     "title": "不存在的“公车上书”！营销大师康有为卑鄙的一生",
-     "url": "https://www.bilibili.com/video/BV1JxUozaExV",
-     "hot": 628747
+     "title": "2026年，灭霸被车裂",
+     "url": "https://www.bilibili.com/video/BV1NFSwzREnr",
+     "hot": 560412
+    },
+    {
+     "title": "《全自动考试》",
+     "url": "https://www.bilibili.com/video/BV1FJSKztEJR",
+     "hot": 556076
+    },
+    {
+     "title": "日族人和夜族人（续集）【AI全民制作人】",
+     "url": "https://www.bilibili.com/video/BV1umUoz7EnH",
+     "hot": 422026
+    },
+    {
+     "title": "再次证明了自己",
+     "url": "https://www.bilibili.com/video/BV1y7Ufz1ESt",
+     "hot": 953422
     },
     {
      "title": "STN 收钱办事游戏大奖",
      "url": "https://www.bilibili.com/video/BV1EQSFzGEZS",
-     "hot": 472890
+     "hot": 806094
+    },
+    {
+     "title": "追不上风的男人",
+     "url": "https://www.bilibili.com/video/BV1t3UfzSES5",
+     "hot": 221598
     },
     {
      "title": "《鬼灭之刃：无限城篇》十五分钟加长版三柱大战上弦之一",
      "url": "https://www.bilibili.com/video/BV1xKURzqEbi",
-     "hot": 481543
+     "hot": 653150
     },
     {
-     "title": "新三国up锐评老三国34：这陈琳比华佗英雄十倍！",
-     "url": "https://www.bilibili.com/video/BV1UJSNzBEs4",
-     "hot": 140440
-    },
-    {
-     "title": "不是，谁家宝塔肉这么高啊！！！",
-     "url": "https://www.bilibili.com/video/BV1TtUdzGEH1",
-     "hot": 623758
+     "title": "恒山手推车",
+     "url": "https://www.bilibili.com/video/BV1mYSFzWEdr",
+     "hot": 715479
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "屈臣氏回应“员工自费冲业绩”：已展开内部核查，禁止任何要求员工自费购买商品的行为",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-22/doc-inkeypka1939376.shtml",
+   "title": "AI使用成本飙升 催生被盗算力交易市场",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezefx5036646.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "优必选与西门子携手做联合仿真：让腿部变形回到控制回路",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-22/doc-inkeypit7275008.shtml",
+   "title": "尚航科技正式终止IPO：转型致负债率攀升 持续多年增收不增利",
+   "url": "https://finance.sina.com.cn/stock/observe/2026-12-22/doc-inkezefx4993675.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "飞猪上线“芝麻800”权益：机票1小时内免费改、酒店当日20点前免费退",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-22/doc-inkeypiy2664903.shtml",
+   "title": "曝京东以折扣价回收追觅国内库存，已支付资金",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkezefv8235969.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "浙江黄龙岛宣布全岛Token Free，上岛最多可领10亿千问办公Token",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-22/doc-inkeypka0990737.shtml",
+   "title": "《中国智能体产业应用发展年度报告2026》发布：腾讯WorkBuddy月访问量近2亿",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkezefm7126724.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "IBM 2027年八大Agent预测：Agent原生Web兴起、独立干活时长又将翻倍、而且“边打工边进化”",
-   "url": "https://finance.sina.com.cn/stock/t/2026-12-22/doc-inkeypka0989623.shtml",
+   "title": "京东集团：决定向追觅科技注资，帮助这家企业尽可能走出眼下困境",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyxxp7242946.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "昆仑万维音乐大模型Mureka V9.6发布，登顶AA榜全球第一",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-22/doc-inkeypiy2643190.shtml",
+   "title": "世境创新猫头鹰夜视AR眼镜正式发布",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyxxw1917246.shtml",
    "source": "新浪科技"
   }
  ]
