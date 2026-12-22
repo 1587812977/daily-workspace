@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-22 19:56",
+ "updatedAt": "2026-12-23 03:34",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-22 19:56",
+   "updateTime": "2026-12-23 03:34",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
      "title": "《七界梦谭》公测定档1月8日 | 请神赴会，此生无忧",
      "url": "https://www.bilibili.com/video/BV1X4SwzKEKT",
-     "hot": 2978341
+     "hot": 4344769
     },
     {
-     "title": "妈妈，只求你平安喜乐：",
-     "url": "https://www.bilibili.com/video/BV1EsUozAE2E",
-     "hot": 1843466
+     "title": "尚气：我刚加入复联没多久，我已经发现三个问题了",
+     "url": "https://www.bilibili.com/video/BV1LaSKzJE7Y",
+     "hot": 798805
     },
     {
      "title": "《万家一巷》第一回｜一根面，三百里",
      "url": "https://www.bilibili.com/video/BV1XDUJzSEvg",
-     "hot": 2348785
+     "hot": 2853711
     },
     {
-     "title": "2026最“荒诞”的网红城市，去了一趟我不烧心了",
-     "url": "https://www.bilibili.com/video/BV1tKUpz7ETa",
-     "hot": 2283633
+     "title": "“我想守护他们，仅此而已！”",
+     "url": "https://www.bilibili.com/video/BV1FqUkzZECP",
+     "hot": 524559
     },
     {
-     "title": "2026年，灭霸被车裂",
-     "url": "https://www.bilibili.com/video/BV1NFSwzREnr",
-     "hot": 560412
+     "title": "“\"男生不回消息的时候都在干嘛\"”",
+     "url": "https://www.bilibili.com/video/BV1aEUvzoERb",
+     "hot": 1725623
     },
     {
-     "title": "《全自动考试》",
-     "url": "https://www.bilibili.com/video/BV1FJSKztEJR",
-     "hot": 556076
+     "title": "根本没有这样的复联😭【复联5平行宇宙】",
+     "url": "https://www.bilibili.com/video/BV1pgUrztETz",
+     "hot": 187220
     },
     {
-     "title": "日族人和夜族人（续集）【AI全民制作人】",
-     "url": "https://www.bilibili.com/video/BV1umUoz7EnH",
-     "hot": 422026
-    },
-    {
-     "title": "再次证明了自己",
-     "url": "https://www.bilibili.com/video/BV1y7Ufz1ESt",
-     "hot": 953422
-    },
-    {
-     "title": "STN 收钱办事游戏大奖",
-     "url": "https://www.bilibili.com/video/BV1EQSFzGEZS",
-     "hot": 806094
-    },
-    {
-     "title": "追不上风的男人",
-     "url": "https://www.bilibili.com/video/BV1t3UfzSES5",
-     "hot": 221598
+     "title": "【BLG】Diable，菠萝来啦！",
+     "url": "https://www.bilibili.com/video/BV1UnUkzzEPA",
+     "hot": 856866
     },
     {
      "title": "《鬼灭之刃：无限城篇》十五分钟加长版三柱大战上弦之一",
      "url": "https://www.bilibili.com/video/BV1xKURzqEbi",
-     "hot": 653150
+     "hot": 820227
     },
     {
-     "title": "恒山手推车",
-     "url": "https://www.bilibili.com/video/BV1mYSFzWEdr",
-     "hot": 715479
+     "title": "妈妈，只求你平安喜乐：",
+     "url": "https://www.bilibili.com/video/BV1EsUozAE2E",
+     "hot": 2704835
+    },
+    {
+     "title": "追不上风的男人",
+     "url": "https://www.bilibili.com/video/BV1t3UfzSES5",
+     "hot": 647526
+    },
+    {
+     "title": "不存在的“公车上书”！营销大师康有为卑鄙的一生",
+     "url": "https://www.bilibili.com/video/BV1JxUozaExV",
+     "hot": 1162459
+    },
+    {
+     "title": "《全自动考试》",
+     "url": "https://www.bilibili.com/video/BV1FJSKztEJR",
+     "hot": 1667141
     }
    ]
   }
@@ -580,6 +580,21 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
+   "title": "风投押注：将有更多初创企业跻身万亿美元市值",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezqvf7043860.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "知情人士：京东注资追觅半月前便已敲定，金额约20亿元",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkezkps0894935.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "追觅俞浩：感谢京东，深刻反思，不辜负每一份信任",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkezkpi7111117.shtml",
+   "source": "新浪科技"
+  },
+  {
    "title": "AI使用成本飙升 催生被盗算力交易市场",
    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezefx5036646.shtml",
    "source": "新浪科技"
@@ -592,21 +607,6 @@ var WB_DATA = {
   {
    "title": "曝京东以折扣价回收追觅国内库存，已支付资金",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkezefv8235969.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "《中国智能体产业应用发展年度报告2026》发布：腾讯WorkBuddy月访问量近2亿",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkezefm7126724.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "京东集团：决定向追觅科技注资，帮助这家企业尽可能走出眼下困境",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyxxp7242946.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "世境创新猫头鹰夜视AR眼镜正式发布",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyxxw1917246.shtml",
    "source": "新浪科技"
   }
  ]
