@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-22 05:15",
+ "updatedAt": "2026-12-22 13:13",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-22 05:15",
+   "updateTime": "2026-12-22 13:13",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "2026最“荒诞”的网红城市，去了一趟我不烧心了",
-     "url": "https://www.bilibili.com/video/BV1tKUpz7ETa",
-     "hot": 1260773
+     "title": "《七界梦谭》公测定档1月8日 | 请神赴会，此生无忧",
+     "url": "https://www.bilibili.com/video/BV1X4SwzKEKT",
+     "hot": 797923
     },
     {
      "title": "《万家一巷》第一回｜一根面，三百里",
      "url": "https://www.bilibili.com/video/BV1XDUJzSEvg",
-     "hot": 326525
+     "hot": 1644099
     },
     {
-     "title": "根本没有这样的联动方式！！！！！",
-     "url": "https://www.bilibili.com/video/BV1QWUxzaEam",
-     "hot": 1243262
+     "title": "2026最“荒诞”的网红城市，去了一趟我不烧心了",
+     "url": "https://www.bilibili.com/video/BV1tKUpz7ETa",
+     "hot": 1760037
     },
     {
-     "title": "GPT6.3+可灵4.5所做出的神级电锯人打雪仗动画。我先眩晕瘫坐了。",
-     "url": "https://www.bilibili.com/video/BV1TsUHzjE4g",
-     "hot": 707687
+     "title": "毁灭博士处决复联",
+     "url": "https://www.bilibili.com/video/BV1NiUZzyEVQ",
+     "hot": 698537
     },
     {
-     "title": "这将是你见过最震撼的宝可梦神兽对战！固拉多&盖欧卡VS烈空坐 宝可梦AI二创短片【年度动画巡礼】",
-     "url": "https://www.bilibili.com/video/BV1gpUWzxEb4",
-     "hot": 824470
+     "title": "妈妈，只求你平安喜乐：",
+     "url": "https://www.bilibili.com/video/BV1EsUozAE2E",
+     "hot": 698135
     },
     {
-     "title": "【萌黄一槽】自来也[妖怪奇谭]全技能爆料！这集“水很深”？！",
-     "url": "https://www.bilibili.com/video/BV1awUfzdEJt",
-     "hot": 826026
+     "title": "一杆大枪，练的是周身整劲，￼守的是心底定力",
+     "url": "https://www.bilibili.com/video/BV1ccUWzrELR",
+     "hot": 951334
     },
     {
-     "title": "【明日方舟】我让AI指挥AI指挥AI打卫戍……",
-     "url": "https://www.bilibili.com/video/BV1ckUWzkEEP",
-     "hot": 568104
+     "title": "国民舅舅想和我一起评车，这能行吗？",
+     "url": "https://www.bilibili.com/video/BV1ZjU8zXEXi",
+     "hot": 3626749
     },
     {
-     "title": "复联5前传：蜘蛛侠大战死侍＆金刚狼【复联5平行宇宙】",
-     "url": "https://www.bilibili.com/video/BV1WSUnzgEZP",
-     "hot": 1692463
-    },
-    {
-     "title": "《复联6》泄露！《复联5》真该出个导剪版！",
-     "url": "https://www.bilibili.com/video/BV1s7Ufz1EVF",
-     "hot": 551132
-    },
-    {
-     "title": "《鬼灭之刃：无限城篇》十五分钟加长版三柱大战上弦之一",
-     "url": "https://www.bilibili.com/video/BV1xKURzqEbi",
-     "hot": 338408
-    },
-    {
-     "title": "捡的石头，雕刻完，希望能助我激活系统",
-     "url": "https://www.bilibili.com/video/BV1TmUpzJEQC",
-     "hot": 1342472
+     "title": "不存在的“公车上书”！营销大师康有为卑鄙的一生",
+     "url": "https://www.bilibili.com/video/BV1JxUozaExV",
+     "hot": 628747
     },
     {
      "title": "STN 收钱办事游戏大奖",
      "url": "https://www.bilibili.com/video/BV1EQSFzGEZS",
-     "hot": 192121
+     "hot": 472890
+    },
+    {
+     "title": "《鬼灭之刃：无限城篇》十五分钟加长版三柱大战上弦之一",
+     "url": "https://www.bilibili.com/video/BV1xKURzqEbi",
+     "hot": 481543
+    },
+    {
+     "title": "新三国up锐评老三国34：这陈琳比华佗英雄十倍！",
+     "url": "https://www.bilibili.com/video/BV1UJSNzBEs4",
+     "hot": 140440
+    },
+    {
+     "title": "不是，谁家宝塔肉这么高啊！！！",
+     "url": "https://www.bilibili.com/video/BV1TtUdzGEH1",
+     "hot": 623758
     }
    ]
   }
@@ -550,63 +550,63 @@ var WB_DATA = {
  ],
  "techNews": [
   {
-   "title": "OpenAI 叫停实验性 AI：智能体开始追求自身目标",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxva8594192.shtml",
+   "title": "6年读博，被GPT-Ada周末超车",
+   "url": "https://finance.sina.com.cn/wm/2026-12-22/doc-inkeyatx7292615.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "Anthropic限制AI研究引争议！英伟达发声",
-   "url": "https://finance.sina.com.cn/tech/discovery/2026-12-21/doc-inkevtpe8713062.shtml",
+   "title": "AI生成之后，谁在付费？",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyauh0970586.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "SpaceX星舰第16次试飞因发射台燃料泄漏推迟",
-   "url": "https://finance.sina.com.cn/stock/t/2026-12-21/doc-inkevxve3071793.shtml",
+   "title": "黄仁勋年终信曝光",
+   "url": "https://finance.sina.com.cn/roll/2026-12-22/doc-inkeyauh0985690.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "每月收几百块其实挺难！李斌称智驾含在车价里在国内沟通更简单",
-   "url": "https://finance.sina.com.cn/tech/roll/2026-12-21/doc-inkevxva8599651.shtml",
+   "title": "比亚迪拿下丰田！王传福再开一枪，杀入日本汽车腹地",
+   "url": "https://finance.sina.com.cn/stock/auto/2026-12-22/doc-inkeyaue2691818.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "Anthropic遭连夜拉黑！英伟达马斯克带头抵制，MIT禁止Claude屠榜GitHub",
-   "url": "https://finance.sina.com.cn/stock/t/2026-12-21/doc-inkevtph3192357.shtml",
+   "title": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-22/doc-inkeyaue2684722.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "Anthropic和OpenAI即将取代英伟达 成为AI投资风向标",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevpfc7876286.shtml",
+   "title": "OpenAI又放大招！GPT-Ada榨干GPU性能 硬件成本最高暴降72%",
+   "url": "https://finance.sina.com.cn/stock/t/2026-12-22/doc-inkexmwq1178399.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "欧洲股市连续第三日上涨 国防股和卡车制造商领涨",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexsek2836990.shtml",
+   "title": "屈臣氏回应“员工自费冲业绩”：已展开内部核查，禁止任何要求员工自费购买商品的行为",
+   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-22/doc-inkeypka1939376.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "狙击Anthropic？OpenAI准备向企业提供其内部模型",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkexfqi7551013.shtml",
+   "title": "优必选与西门子携手做联合仿真：让腿部变形回到控制回路",
+   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-22/doc-inkeypit7275008.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "媒体爆料：特朗普内阁成员因英伟达相关事项爆发争执",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkexfqn8537683.shtml",
+   "title": "飞猪上线“芝麻800”权益：机票1小时内免费改、酒店当日20点前免费退",
+   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-22/doc-inkeypiy2664903.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "峰飞绿色航空产业园开工，建成后将具备年产2000架航空器能力",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkexfqn8535065.shtml",
+   "title": "浙江黄龙岛宣布全岛Token Free，上岛最多可领10亿千问办公Token",
+   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-22/doc-inkeypka0990737.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "尊界V800召回，车主拉横幅庆祝？官方暂无回应",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkexfqq2912712.shtml",
+   "title": "IBM 2027年八大Agent预测：Agent原生Web兴起、独立干活时长又将翻倍、而且“边打工边进化”",
+   "url": "https://finance.sina.com.cn/stock/t/2026-12-22/doc-inkeypka0989623.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "灵溪实验室官宣成立，开源多模态心理大模型Lyncia-o1",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkexfqn8526851.shtml",
+   "title": "昆仑万维音乐大模型Mureka V9.6发布，登顶AA榜全球第一",
+   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-22/doc-inkeypiy2643190.shtml",
    "source": "新浪科技"
   }
  ]
