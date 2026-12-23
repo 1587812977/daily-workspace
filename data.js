@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-23 12:30",
+ "updatedAt": "2026-12-23 19:43",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-23 12:30",
+   "updateTime": "2026-12-23 19:43",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
      "title": "根本没有这样的复联😭【复联5平行宇宙】",
      "url": "https://www.bilibili.com/video/BV1pgUrztETz",
-     "hot": 940227
+     "hot": 2425324
     },
     {
-     "title": "微光原创寓言·古埃及系列｜替法老疼的人",
-     "url": "https://www.bilibili.com/video/BV1LmSNzJEdQ",
-     "hot": 1154363
+     "title": "印度还有地位吗？",
+     "url": "https://www.bilibili.com/video/BV1Z6UkzREKV",
+     "hot": 834973
     },
     {
-     "title": "花了一万一，我才知道陪玩还有这种业务？",
-     "url": "https://www.bilibili.com/video/BV1SfUkzkEaR",
-     "hot": 367342
+     "title": "《反向入侵》第一集",
+     "url": "https://www.bilibili.com/video/BV1HQUrzbENj",
+     "hot": 597969
     },
     {
-     "title": "（临时标题）纱雪的一天",
-     "url": "https://www.bilibili.com/video/BV1BZUrzsEQ9",
-     "hot": 184231
+     "title": "【独家】《三体短篇集：平行之境》第1集 一天【12月国创】",
+     "url": "https://www.bilibili.com/video/BV17fUrz9E6v",
+     "hot": 1585756
+    },
+    {
+     "title": "电影里的菜都是真的吗？国宴大厨点评美食电影",
+     "url": "https://www.bilibili.com/video/BV1ocUQzVEa3",
+     "hot": 245695
     },
     {
      "title": "我妈结婚那天【AI全民制作人】",
      "url": "https://www.bilibili.com/video/BV1JvSAzSE7a",
-     "hot": 714421
+     "hot": 1138397
     },
     {
-     "title": "尚气：我刚加入复联没多久，我已经发现三个问题了",
-     "url": "https://www.bilibili.com/video/BV1LaSKzJE7Y",
-     "hot": 1814824
+     "title": "就你小子叫胖虎啊？【AI MV大赛】",
+     "url": "https://www.bilibili.com/video/BV1J4UfzzETm",
+     "hot": 837612
     },
     {
-     "title": "AI短片《冬泳怪鸽》最穷的顶流网红，冻死迎风站，饿死不弯腰",
-     "url": "https://www.bilibili.com/video/BV1DCUezDE3g",
-     "hot": 1278422
+     "title": "《万家一巷》第二回｜狮子坐头排",
+     "url": "https://www.bilibili.com/video/BV1HDUrzFEfD",
+     "hot": 792188
     },
     {
-     "title": "《望父成龙》【年度动画巡礼】",
-     "url": "https://www.bilibili.com/video/BV1KpUkzMEzs",
-     "hot": 318008
+     "title": "热烈欢迎演员王一楠！“云南野生代言人”楠姐来了～这辈子没见过的云南美食都在这期视频吃上了！",
+     "url": "https://www.bilibili.com/video/BV1nzSNzRET5",
+     "hot": 323376
     },
     {
-     "title": "奏星还没找到整合包吗，奏星其实已经燃尽了",
-     "url": "https://www.bilibili.com/video/BV13kUozDEiP",
-     "hot": 270688
+     "title": "受够了远程软件的会员限制，我花了146亿Token自己做了一个！8K、240帧、全部免费！",
+     "url": "https://www.bilibili.com/video/BV1Z3SFzBEe7",
+     "hot": 247104
     },
     {
-     "title": "【时间系巅峰对决】DIO×神父 VS 迪亚波罗×吉良吉影",
-     "url": "https://www.bilibili.com/video/BV1TFSPzYEBb",
-     "hot": 610721
+     "title": "在进入羊村之前，一定要知道的事...",
+     "url": "https://www.bilibili.com/video/BV1VTUkzEEdK",
+     "hot": 551885
     },
     {
-     "title": "悟吉塔VS贝吉特！超长版！耗费8000元！这才是龙珠该有的打戏！夯爆了！【bilibilionly同人扶持计划】",
-     "url": "https://www.bilibili.com/video/BV1WeUyzBEMo",
-     "hot": 207783
-    },
-    {
-     "title": "如果异种病毒入侵世界，十二星座决定你的专属变身 第一期 （中）",
-     "url": "https://www.bilibili.com/video/BV1x4UkzvE5z",
-     "hot": 380568
+     "title": "微光原创寓言·古埃及系列｜替法老疼的人",
+     "url": "https://www.bilibili.com/video/BV1LmSNzJEdQ",
+     "hot": 2168793
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "B站公布2026年度弹幕“懂你意思” 全年发送超600万次",
-   "url": "https://finance.sina.com.cn/tob/2026-12-23/doc-inkfasik7826771.shtml",
+   "title": "知乎何雨淳：符合市场需求的公式化作品可能达到60分，但未必能被记住或突破流量上限",
+   "url": "https://finance.sina.com.cn/hy/hyjz/2026-12-23/doc-inkfcpny7723343.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "蔚来与宁德时代全面深化战略合作，助力换电生态走向更大规模普及",
-   "url": "https://finance.sina.com.cn/tob/2026-12-23/doc-inkfasik7779930.shtml",
+   "title": "追觅扫地机X60 Pro Steam获2026科技风云榜“年度扫地机领跑奖”",
+   "url": "https://finance.sina.com.cn/hy/hyjz/2026-12-23/doc-inkfcpns1543498.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "逆矩阵发布PhysisSilicon芯片设计框架，正与多家公司推进合作",
-   "url": "https://finance.sina.com.cn/tob/2026-12-23/doc-inkfasht6753079.shtml",
+   "title": "百度搭子获得新浪2026科技风云榜年度创新AI产品",
+   "url": "https://finance.sina.com.cn/tech/mobile/n/n/2026-12-23/doc-inkfcpny7719320.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "操盘必读：影响股市利好或利空消息_2026年12月23日_财经新闻",
-   "url": "https://finance.sina.com.cn/stock/cpbd/2026-12-23/doc-inkfamze1554130.shtml",
+   "title": "松延动力张淼：人形机器人进家庭仍面临三大挑战",
+   "url": "https://finance.sina.com.cn/hy/hyjz/2026-12-23/doc-inkfcpni6687424.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "股海导航_2026年12月23日_沪深股市公告与交易提示",
-   "url": "https://finance.sina.com.cn/stock/s/2026-12-23/doc-inkfamze0620450.shtml",
+   "title": "百度搭子覆盖70+行业场景，百度智能云全栈AI云承接产业智能体全面落地",
+   "url": "https://finance.sina.com.cn/tech/2026-12-23/doc-inkfcpns1537674.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "四大证券报头版头条内容精华摘要_2026年12月23日_财经新闻",
-   "url": "https://finance.sina.com.cn/stock/y/2026-12-23/doc-inkfamzm1152657.shtml",
+   "title": "上海华瑞银行获2026科技风云榜“年度AI风控标杆银行”奖项",
+   "url": "https://finance.sina.com.cn/hy/hyjz/2026-12-23/doc-inkfcpni6684260.shtml",
    "source": "新浪科技"
   }
  ]
