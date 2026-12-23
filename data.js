@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-23 03:34",
+ "updatedAt": "2026-12-23 12:30",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-23 03:34",
+   "updateTime": "2026-12-23 12:30",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "《七界梦谭》公测定档1月8日 | 请神赴会，此生无忧",
-     "url": "https://www.bilibili.com/video/BV1X4SwzKEKT",
-     "hot": 4344769
+     "title": "根本没有这样的复联😭【复联5平行宇宙】",
+     "url": "https://www.bilibili.com/video/BV1pgUrztETz",
+     "hot": 940227
+    },
+    {
+     "title": "微光原创寓言·古埃及系列｜替法老疼的人",
+     "url": "https://www.bilibili.com/video/BV1LmSNzJEdQ",
+     "hot": 1154363
+    },
+    {
+     "title": "花了一万一，我才知道陪玩还有这种业务？",
+     "url": "https://www.bilibili.com/video/BV1SfUkzkEaR",
+     "hot": 367342
+    },
+    {
+     "title": "（临时标题）纱雪的一天",
+     "url": "https://www.bilibili.com/video/BV1BZUrzsEQ9",
+     "hot": 184231
+    },
+    {
+     "title": "我妈结婚那天【AI全民制作人】",
+     "url": "https://www.bilibili.com/video/BV1JvSAzSE7a",
+     "hot": 714421
     },
     {
      "title": "尚气：我刚加入复联没多久，我已经发现三个问题了",
      "url": "https://www.bilibili.com/video/BV1LaSKzJE7Y",
-     "hot": 798805
+     "hot": 1814824
     },
     {
-     "title": "《万家一巷》第一回｜一根面，三百里",
-     "url": "https://www.bilibili.com/video/BV1XDUJzSEvg",
-     "hot": 2853711
+     "title": "AI短片《冬泳怪鸽》最穷的顶流网红，冻死迎风站，饿死不弯腰",
+     "url": "https://www.bilibili.com/video/BV1DCUezDE3g",
+     "hot": 1278422
     },
     {
-     "title": "“我想守护他们，仅此而已！”",
-     "url": "https://www.bilibili.com/video/BV1FqUkzZECP",
-     "hot": 524559
+     "title": "《望父成龙》【年度动画巡礼】",
+     "url": "https://www.bilibili.com/video/BV1KpUkzMEzs",
+     "hot": 318008
     },
     {
-     "title": "“\"男生不回消息的时候都在干嘛\"”",
-     "url": "https://www.bilibili.com/video/BV1aEUvzoERb",
-     "hot": 1725623
+     "title": "奏星还没找到整合包吗，奏星其实已经燃尽了",
+     "url": "https://www.bilibili.com/video/BV13kUozDEiP",
+     "hot": 270688
     },
     {
-     "title": "根本没有这样的复联😭【复联5平行宇宙】",
-     "url": "https://www.bilibili.com/video/BV1pgUrztETz",
-     "hot": 187220
+     "title": "【时间系巅峰对决】DIO×神父 VS 迪亚波罗×吉良吉影",
+     "url": "https://www.bilibili.com/video/BV1TFSPzYEBb",
+     "hot": 610721
     },
     {
-     "title": "【BLG】Diable，菠萝来啦！",
-     "url": "https://www.bilibili.com/video/BV1UnUkzzEPA",
-     "hot": 856866
+     "title": "悟吉塔VS贝吉特！超长版！耗费8000元！这才是龙珠该有的打戏！夯爆了！【bilibilionly同人扶持计划】",
+     "url": "https://www.bilibili.com/video/BV1WeUyzBEMo",
+     "hot": 207783
     },
     {
-     "title": "《鬼灭之刃：无限城篇》十五分钟加长版三柱大战上弦之一",
-     "url": "https://www.bilibili.com/video/BV1xKURzqEbi",
-     "hot": 820227
-    },
-    {
-     "title": "妈妈，只求你平安喜乐：",
-     "url": "https://www.bilibili.com/video/BV1EsUozAE2E",
-     "hot": 2704835
-    },
-    {
-     "title": "追不上风的男人",
-     "url": "https://www.bilibili.com/video/BV1t3UfzSES5",
-     "hot": 647526
-    },
-    {
-     "title": "不存在的“公车上书”！营销大师康有为卑鄙的一生",
-     "url": "https://www.bilibili.com/video/BV1JxUozaExV",
-     "hot": 1162459
-    },
-    {
-     "title": "《全自动考试》",
-     "url": "https://www.bilibili.com/video/BV1FJSKztEJR",
-     "hot": 1667141
+     "title": "如果异种病毒入侵世界，十二星座决定你的专属变身 第一期 （中）",
+     "url": "https://www.bilibili.com/video/BV1x4UkzvE5z",
+     "hot": 380568
     }
    ]
   }
@@ -550,63 +550,63 @@ var WB_DATA = {
  ],
  "techNews": [
   {
-   "title": "6年读博，被GPT-Ada周末超车",
-   "url": "https://finance.sina.com.cn/wm/2026-12-22/doc-inkeyatx7292615.shtml",
+   "title": "人类史上首次轨道火箭“双回收”完成",
+   "url": "https://finance.sina.com.cn/roll/2026-12-23/doc-inkfamzm1174093.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "AI生成之后，谁在付费？",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyauh0970586.shtml",
+   "title": "黄仁勋启动应急接班计划",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-23/doc-inkezvcn0804013.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "黄仁勋年终信曝光",
-   "url": "https://finance.sina.com.cn/roll/2026-12-22/doc-inkeyauh0985690.shtml",
+   "title": "王腾谈京东注资追觅：雪中送炭相比锦上添花要难一万倍",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-23/doc-inkezvct1369257.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "比亚迪拿下丰田！王传福再开一枪，杀入日本汽车腹地",
-   "url": "https://finance.sina.com.cn/stock/auto/2026-12-22/doc-inkeyaue2691818.shtml",
+   "title": "马斯克欢呼：历史性突破！SpaceX星舰首次实现助推器+飞船双回收",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfafsx6880940.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
-   "url": "https://finance.sina.com.cn/tech/roll/2026-12-22/doc-inkeyaue2684722.shtml",
+   "title": "被曝约20亿注资追觅 牵线直达刘强东：京东 “拯救” 俞浩背后仍是生意！",
+   "url": "https://finance.sina.com.cn/tech/discovery/2026-12-23/doc-inkfamzm1162911.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "OpenAI又放大招！GPT-Ada榨干GPU性能 硬件成本最高暴降72%",
-   "url": "https://finance.sina.com.cn/stock/t/2026-12-22/doc-inkexmwq1178399.shtml",
+   "title": "在猴子身上研究5年！马斯克称Neuralink盲视已具备人体植入条件",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-23/doc-inkfamze1570497.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "风投押注：将有更多初创企业跻身万亿美元市值",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezqvf7043860.shtml",
+   "title": "B站公布2026年度弹幕“懂你意思” 全年发送超600万次",
+   "url": "https://finance.sina.com.cn/tob/2026-12-23/doc-inkfasik7826771.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "知情人士：京东注资追觅半月前便已敲定，金额约20亿元",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkezkps0894935.shtml",
+   "title": "蔚来与宁德时代全面深化战略合作，助力换电生态走向更大规模普及",
+   "url": "https://finance.sina.com.cn/tob/2026-12-23/doc-inkfasik7779930.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "追觅俞浩：感谢京东，深刻反思，不辜负每一份信任",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkezkpi7111117.shtml",
+   "title": "逆矩阵发布PhysisSilicon芯片设计框架，正与多家公司推进合作",
+   "url": "https://finance.sina.com.cn/tob/2026-12-23/doc-inkfasht6753079.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "AI使用成本飙升 催生被盗算力交易市场",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezefx5036646.shtml",
+   "title": "操盘必读：影响股市利好或利空消息_2026年12月23日_财经新闻",
+   "url": "https://finance.sina.com.cn/stock/cpbd/2026-12-23/doc-inkfamze1554130.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "尚航科技正式终止IPO：转型致负债率攀升 持续多年增收不增利",
-   "url": "https://finance.sina.com.cn/stock/observe/2026-12-22/doc-inkezefx4993675.shtml",
+   "title": "股海导航_2026年12月23日_沪深股市公告与交易提示",
+   "url": "https://finance.sina.com.cn/stock/s/2026-12-23/doc-inkfamze0620450.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "曝京东以折扣价回收追觅国内库存，已支付资金",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkezefv8235969.shtml",
+   "title": "四大证券报头版头条内容精华摘要_2026年12月23日_财经新闻",
+   "url": "https://finance.sina.com.cn/stock/y/2026-12-23/doc-inkfamzm1152657.shtml",
    "source": "新浪科技"
   }
  ]
