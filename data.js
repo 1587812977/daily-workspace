@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-24 03:14",
+ "updatedAt": "2026-12-24 12:37",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-24 03:14",
+   "updateTime": "2026-12-24 12:37",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "「玲珑心愿」特别纪念PV",
-     "url": "https://www.bilibili.com/video/BV11fUSzdEDQ",
-     "hot": 978886
+     "title": "搞政变为什么不能砍预算？【奇葩小国54】",
+     "url": "https://www.bilibili.com/video/BV1cmUUzLEoY",
+     "hot": 304262
     },
     {
-     "title": "《权御天下》经典开唱，洛天依联动实机来袭！",
-     "url": "https://www.bilibili.com/video/BV1cSUDzQEcY",
-     "hot": 393291
+     "title": "复联五观后感",
+     "url": "https://www.bilibili.com/video/BV1EnUXzJEnn",
+     "hot": 891828
     },
     {
-     "title": "现发团一致好评的冰版冷面！吃过一碗想两碗，根本停不下来~",
-     "url": "https://www.bilibili.com/video/BV12PUCzuE8C",
-     "hot": 591031
+     "title": "群像的背后是更伟大的群像。",
+     "url": "https://www.bilibili.com/video/BV1u7UQzYEuc",
+     "hot": 1507505
     },
     {
-     "title": "【独家】《三体短篇集：平行之境》第1集 一天【12月国创】",
-     "url": "https://www.bilibili.com/video/BV17fUrz9E6v",
-     "hot": 2263636
-    },
-    {
-     "title": "微光原创寓言·古埃及系列｜替法老疼的人",
-     "url": "https://www.bilibili.com/video/BV1LmSNzJEdQ",
-     "hot": 3976965
-    },
-    {
-     "title": "最近有点爱上这鸭子了…",
-     "url": "https://www.bilibili.com/video/BV1P4UkzvE4f",
-     "hot": 1170847
-    },
-    {
-     "title": "计时器游戏之时间感知盲猜比赛！",
-     "url": "https://www.bilibili.com/video/BV1fCUyzhETi",
-     "hot": 1230292
-    },
-    {
-     "title": "根本没有这样的复联😭【复联5平行宇宙】",
-     "url": "https://www.bilibili.com/video/BV1pgUrztETz",
-     "hot": 3337892
-    },
-    {
-     "title": "「特别的一天」纪念录像2026",
-     "url": "https://www.bilibili.com/video/BV17QUUzkEUS",
-     "hot": 506610
-    },
-    {
-     "title": "《反向入侵》第一集",
-     "url": "https://www.bilibili.com/video/BV1HQUrzbENj",
-     "hot": 970720
+     "title": "《最后的无上至尊》01",
+     "url": "https://www.bilibili.com/video/BV1ciUkzbEfN",
+     "hot": 1035937
     },
     {
      "title": "电影里的菜都是真的吗？国宴大厨点评美食电影",
      "url": "https://www.bilibili.com/video/BV1ocUQzVEa3",
-     "hot": 799909
+     "hot": 1604211
     },
     {
-     "title": "【绝区零】听说哲要结婚，13个人冲进教堂抢婚！怎么一看见新娘就要退票？！",
-     "url": "https://www.bilibili.com/video/BV1NUUrzaEFL",
-     "hot": 463314
+     "title": "《阴阳师》×魔卡少女樱第二弹丨联动PV：倚梦飞行",
+     "url": "https://www.bilibili.com/video/BV14kUrzvEGp",
+     "hot": 609547
+    },
+    {
+     "title": "就你小子叫胖虎啊？【AI MV大赛】",
+     "url": "https://www.bilibili.com/video/BV1J4UfzzETm",
+     "hot": 1544628
+    },
+    {
+     "title": "「玲珑心愿」特别纪念PV",
+     "url": "https://www.bilibili.com/video/BV11fUSzdEDQ",
+     "hot": 1286822
+    },
+    {
+     "title": "别在厨房偷吃东西！但不吃你就会饿死！",
+     "url": "https://www.bilibili.com/video/BV1wUUDzpEqh",
+     "hot": 780711
+    },
+    {
+     "title": "消失这么久我去复活仓鼠店了",
+     "url": "https://www.bilibili.com/video/BV13YUXz3EQh",
+     "hot": 278919
+    },
+    {
+     "title": "从卫生间走向婚礼殿堂。",
+     "url": "https://www.bilibili.com/video/BV1TbUWzHEsX",
+     "hot": 1943983
+    },
+    {
+     "title": "当里昂救艾达时忍不住豪了一把！",
+     "url": "https://www.bilibili.com/video/BV1EJURzZEmS",
+     "hot": 648892
     }
    ]
   }
@@ -550,63 +550,63 @@ var WB_DATA = {
  ],
  "techNews": [
   {
-   "title": "人类史上首次轨道火箭“双回收”完成",
-   "url": "https://finance.sina.com.cn/roll/2026-12-23/doc-inkfamzm1174093.shtml",
+   "title": "特斯拉首辆私人版Cybercab交付！",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-24/doc-inkfeqye1313945.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "黄仁勋启动应急接班计划",
-   "url": "https://finance.sina.com.cn/tech/roll/2026-12-23/doc-inkezvcn0804013.shtml",
+   "title": "华谊兄弟要携手《持械入宋》团队拍AI电影了！",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-24/doc-inkfeqyn7481722.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "王腾谈京东注资追觅：雪中送炭相比锦上添花要难一万倍",
-   "url": "https://finance.sina.com.cn/tech/roll/2026-12-23/doc-inkezvct1369257.shtml",
+   "title": "消息称丰田与日产正在洽谈发动机合作",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyaz7367640.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "马斯克欢呼：历史性突破！SpaceX星舰首次实现助推器+飞船双回收",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfafsx6880940.shtml",
+   "title": "腾讯版“龙虾”退场，QClaw微信远程办公AI助手今日停运",
+   "url": "https://finance.sina.com.cn/stock/t/2026-12-24/doc-inkfcyaz7368095.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "被曝约20亿注资追觅 牵线直达刘强东：京东 “拯救” 俞浩背后仍是生意！",
-   "url": "https://finance.sina.com.cn/tech/discovery/2026-12-23/doc-inkfamzm1162911.shtml",
+   "title": "OpenAI CEO奥尔特曼呼吁为AI设定智能上限！确保人类始终掌握未来主导权",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-24/doc-inkfeqyt7132513.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "在猴子身上研究5年！马斯克称Neuralink盲视已具备人体植入条件",
-   "url": "https://finance.sina.com.cn/tech/roll/2026-12-23/doc-inkfamze1570497.shtml",
+   "title": "Anthropic 内部智能体监管评估披露更多细节：85% 模拟违规操作未被自动拦截",
+   "url": "https://finance.sina.com.cn/tech/digi/2026-12-24/doc-inkfeqyt7148191.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "腾讯混元裁员40%？知情人士：此前确有架构调整，网传裁员消息为谣言",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfcyac6571910.shtml",
+   "title": "雷鸟创新CEO质疑同行“预热诉讼”：有深圳同行到处找人，想给雷鸟“扣帽子”",
+   "url": "https://finance.sina.com.cn/tob/2026-12-24/doc-inkfezqh7486088.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "网红老院士给二氧化碳“伸冤”，物理AI还在等“开悟时刻”？ | 2026科技风云榜",
-   "url": "https://finance.sina.com.cn/tech/2026-12-23/doc-inkfctuf6644641.shtml",
+   "title": "刘强东父母被曝冬至现身京东食堂，为员工煮饺子",
+   "url": "https://finance.sina.com.cn/tob/2026-12-24/doc-inkfezqr7673108.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "飞猪《2026旅行AI指数》：Token消耗涨10倍，AI办事为用户省下约20万小时",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfcpns1586086.shtml",
+   "title": "上海出租汽车行业协会携手高德打车推出“上海的士”，乘客可选择打表或线上计费",
+   "url": "https://finance.sina.com.cn/tob/2026-12-24/doc-inkfezpy1294715.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "2026上海西岸10K赛道初体验！",
-   "url": "https://finance.sina.com.cn/wm/2026-12-23/doc-inkfctvc7363673.shtml",
+   "title": "神州租车获得新浪2026科技风云榜年度智能出行先锋平台",
+   "url": "https://finance.sina.com.cn/tech/it/2026-12-24/doc-inkfezqr7632911.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "十几万拿下保时捷？保时捷回应：基于车辆状况未明确的极端个别案例，并非经核实的实际成交价格",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfcppf7465826.shtml",
+   "title": "淘宝闪购×李诞“年度账单”广告刷屏，口碑两极分化",
+   "url": "https://finance.sina.com.cn/tob/2026-12-24/doc-inkfezqr7630255.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "曝京东拟20-30亿元注资追觅，部分可能是货款",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfcpny7749654.shtml",
+   "title": "腾讯QClaw今日起正式停止运营",
+   "url": "https://finance.sina.com.cn/tob/2026-12-24/doc-inkfezqp7049166.shtml",
    "source": "新浪科技"
   }
  ]
