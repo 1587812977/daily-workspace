@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-24 12:37",
+ "updatedAt": "2026-12-24 19:48",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-24 12:37",
+   "updateTime": "2026-12-24 19:49",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
+     "title": "《猫咪代码开源》",
+     "url": "https://www.bilibili.com/video/BV1ZfUDzyEtU",
+     "hot": 1389618
+    },
+    {
+     "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
+     "url": "https://www.bilibili.com/video/BV1cSUDzQEVo",
+     "hot": 353309
+    },
+    {
      "title": "搞政变为什么不能砍预算？【奇葩小国54】",
      "url": "https://www.bilibili.com/video/BV1cmUUzLEoY",
-     "hot": 304262
+     "hot": 885485
     },
     {
-     "title": "复联五观后感",
-     "url": "https://www.bilibili.com/video/BV1EnUXzJEnn",
-     "hot": 891828
+     "title": "【纪录片】人生一串 第四季 08 扬名立万",
+     "url": "https://www.bilibili.com/video/BV1VEUUzNERo",
+     "hot": 584178
     },
     {
-     "title": "群像的背后是更伟大的群像。",
-     "url": "https://www.bilibili.com/video/BV1u7UQzYEuc",
-     "hot": 1507505
+     "title": "【特效向】新宿·终鸡之战",
+     "url": "https://www.bilibili.com/video/BV1pQUCzTEoU",
+     "hot": 363760
     },
     {
-     "title": "《最后的无上至尊》01",
-     "url": "https://www.bilibili.com/video/BV1ciUkzbEfN",
-     "hot": 1035937
+     "title": "2026B站最美的夜跨年主题片《笑忘歌》｜bilibili×五月天阿信",
+     "url": "https://www.bilibili.com/video/BV11XUezyEjh",
+     "hot": 3223001
+    },
+    {
+     "title": "鬼灭之刃·无限城篇 实弥VS黑死眸（3）",
+     "url": "https://www.bilibili.com/video/BV1b2U1zEEWL",
+     "hot": 792857
+    },
+    {
+     "title": "「白首共此约」PV公开——今缔良缘，两情不移。",
+     "url": "https://www.bilibili.com/video/BV1pTUDzHE55",
+     "hot": 562544
+    },
+    {
+     "title": "当豌豆射手模仿寒冰?【动画】",
+     "url": "https://www.bilibili.com/video/BV19oU2z8Efz",
+     "hot": 808653
+    },
+    {
+     "title": "【独家】《第一序列 第二季》第3集 必须有人牺牲【12月国创】",
+     "url": "https://www.bilibili.com/video/BV1bgUSz8Ei6",
+     "hot": 311038
     },
     {
      "title": "电影里的菜都是真的吗？国宴大厨点评美食电影",
      "url": "https://www.bilibili.com/video/BV1ocUQzVEa3",
-     "hot": 1604211
+     "hot": 2353113
     },
     {
-     "title": "《阴阳师》×魔卡少女樱第二弹丨联动PV：倚梦飞行",
-     "url": "https://www.bilibili.com/video/BV14kUrzvEGp",
-     "hot": 609547
-    },
-    {
-     "title": "就你小子叫胖虎啊？【AI MV大赛】",
-     "url": "https://www.bilibili.com/video/BV1J4UfzzETm",
-     "hot": 1544628
-    },
-    {
-     "title": "「玲珑心愿」特别纪念PV",
-     "url": "https://www.bilibili.com/video/BV11fUSzdEDQ",
-     "hot": 1286822
-    },
-    {
-     "title": "别在厨房偷吃东西！但不吃你就会饿死！",
-     "url": "https://www.bilibili.com/video/BV1wUUDzpEqh",
-     "hot": 780711
-    },
-    {
-     "title": "消失这么久我去复活仓鼠店了",
-     "url": "https://www.bilibili.com/video/BV13YUXz3EQh",
-     "hot": 278919
-    },
-    {
-     "title": "从卫生间走向婚礼殿堂。",
-     "url": "https://www.bilibili.com/video/BV1TbUWzHEsX",
-     "hot": 1943983
-    },
-    {
-     "title": "当里昂救艾达时忍不住豪了一把！",
-     "url": "https://www.bilibili.com/video/BV1EJURzZEmS",
-     "hot": 648892
+     "title": "【绝区零】听说哲要结婚，13个人冲进教堂抢婚！怎么一看见新娘就要退票？！",
+     "url": "https://www.bilibili.com/video/BV1NUUrzaEFL",
+     "hot": 1092443
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "雷鸟创新CEO质疑同行“预热诉讼”：有深圳同行到处找人，想给雷鸟“扣帽子”",
-   "url": "https://finance.sina.com.cn/tob/2026-12-24/doc-inkfezqh7486088.shtml",
+   "title": "苹果股价走强，对AI硬件意味着什么？",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwtq1167516.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "刘强东父母被曝冬至现身京东食堂，为员工煮饺子",
-   "url": "https://finance.sina.com.cn/tob/2026-12-24/doc-inkfezqr7673108.shtml",
+   "title": "OpenAI计划上市 900亿美元算力账单或将倒逼其行动",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffsms1272880.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "上海出租汽车行业协会携手高德打车推出“上海的士”，乘客可选择打表或线上计费",
-   "url": "https://finance.sina.com.cn/tob/2026-12-24/doc-inkfezpy1294715.shtml",
+   "title": "小鹏集团副董事长顾宏地减持200万股，套现1012万美元",
+   "url": "https://finance.sina.com.cn/roll/2026-12-24/doc-inkffsmy7420030.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "神州租车获得新浪2026科技风云榜年度智能出行先锋平台",
-   "url": "https://finance.sina.com.cn/tech/it/2026-12-24/doc-inkfezqr7632911.shtml",
+   "title": "大众点评辟谣“差评算法权重更高”：所有评价基础权重相同，遇“差评勒索”可报备",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkffsnf6968876.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "淘宝闪购×李诞“年度账单”广告刷屏，口碑两极分化",
-   "url": "https://finance.sina.com.cn/tob/2026-12-24/doc-inkfezqr7630255.shtml",
+   "title": "自变量开源XR-Harness：首创RAP统一通信协议，真机响应提速10.9倍",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkffsmy7385820.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "腾讯QClaw今日起正式停止运营",
-   "url": "https://finance.sina.com.cn/tob/2026-12-24/doc-inkfezqp7049166.shtml",
+   "title": "茉莉奶白联合优必选，首家茉莉奶白具身智能机器人茶饮旗舰店将开业",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkffsni7544445.shtml",
    "source": "新浪科技"
   }
  ]
