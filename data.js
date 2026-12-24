@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-24 19:48",
+ "updatedAt": "2026-12-25 03:08",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-24 19:49",
+   "updateTime": "2026-12-25 03:08",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "《猫咪代码开源》",
-     "url": "https://www.bilibili.com/video/BV1ZfUDzyEtU",
-     "hot": 1389618
-    },
-    {
      "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
      "url": "https://www.bilibili.com/video/BV1cSUDzQEVo",
-     "hot": 353309
+     "hot": 1225488
     },
     {
-     "title": "搞政变为什么不能砍预算？【奇葩小国54】",
-     "url": "https://www.bilibili.com/video/BV1cmUUzLEoY",
-     "hot": 885485
+     "title": "沈腾·斯内普与魁地奇比赛",
+     "url": "https://www.bilibili.com/video/BV1UnSxztE3B",
+     "hot": 487342
+    },
+    {
+     "title": "2027春晚小品《心病》- 烂梗篇",
+     "url": "https://www.bilibili.com/video/BV1ZfSszkEgj",
+     "hot": 441946
     },
     {
      "title": "【纪录片】人生一串 第四季 08 扬名立万",
      "url": "https://www.bilibili.com/video/BV1VEUUzNERo",
-     "hot": 584178
+     "hot": 1047504
     },
     {
-     "title": "【特效向】新宿·终鸡之战",
-     "url": "https://www.bilibili.com/video/BV1pQUCzTEoU",
-     "hot": 363760
+     "title": "《阴阳师》×魔卡少女樱第二弹丨联动PV：倚梦飞行",
+     "url": "https://www.bilibili.com/video/BV14kUrzvEGp",
+     "hot": 1218714
     },
     {
-     "title": "2026B站最美的夜跨年主题片《笑忘歌》｜bilibili×五月天阿信",
-     "url": "https://www.bilibili.com/video/BV11XUezyEjh",
-     "hot": 3223001
+     "title": "这个技艺不能失手，会它的只剩一个70岁老人",
+     "url": "https://www.bilibili.com/video/BV1uiSszbEDo",
+     "hot": 613394
     },
     {
-     "title": "鬼灭之刃·无限城篇 实弥VS黑死眸（3）",
-     "url": "https://www.bilibili.com/video/BV1b2U1zEEWL",
-     "hot": 792857
+     "title": "《猫咪代码开源》",
+     "url": "https://www.bilibili.com/video/BV1ZfUDzyEtU",
+     "hot": 3107075
     },
     {
-     "title": "「白首共此约」PV公开——今缔良缘，两情不移。",
-     "url": "https://www.bilibili.com/video/BV1pTUDzHE55",
-     "hot": 562544
+     "title": "搞政变为什么不能砍预算？【奇葩小国54】",
+     "url": "https://www.bilibili.com/video/BV1cmUUzLEoY",
+     "hot": 1389445
     },
     {
-     "title": "当豌豆射手模仿寒冰?【动画】",
-     "url": "https://www.bilibili.com/video/BV19oU2z8Efz",
-     "hot": 808653
+     "title": "也就是说...",
+     "url": "https://www.bilibili.com/video/BV1DgSWz4EEj",
+     "hot": 240830
     },
     {
      "title": "【独家】《第一序列 第二季》第3集 必须有人牺牲【12月国创】",
      "url": "https://www.bilibili.com/video/BV1bgUSz8Ei6",
-     "hot": 311038
+     "hot": 528215
     },
     {
-     "title": "电影里的菜都是真的吗？国宴大厨点评美食电影",
-     "url": "https://www.bilibili.com/video/BV1ocUQzVEa3",
-     "hot": 2353113
+     "title": "《假如你是一个破骨细胞》你身上有个细胞，专门啃老？",
+     "url": "https://www.bilibili.com/video/BV1ypUSznEju",
+     "hot": 1812924
     },
     {
-     "title": "【绝区零】听说哲要结婚，13个人冲进教堂抢婚！怎么一看见新娘就要退票？！",
-     "url": "https://www.bilibili.com/video/BV1NUUrzaEFL",
-     "hot": 1092443
+     "title": "「玲珑心愿」特别纪念PV",
+     "url": "https://www.bilibili.com/video/BV11fUSzdEDQ",
+     "hot": 1925709
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "苹果股价走强，对AI硬件意味着什么？",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwtq1167516.shtml",
+   "title": "曝字节跳动Seed吴永辉即将离职",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfhcac7503921.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "OpenAI计划上市 900亿美元算力账单或将倒逼其行动",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffsms1272880.shtml",
+   "title": "英伟达、SpaceX正式加入“前沿模型论坛”",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfhcac7458417.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "小鹏集团副董事长顾宏地减持200万股，套现1012万美元",
-   "url": "https://finance.sina.com.cn/roll/2026-12-24/doc-inkffsmy7420030.shtml",
+   "title": "知情人士：吴永辉即将因“个人原因”离开字节跳动",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwuf7553690.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "大众点评辟谣“差评算法权重更高”：所有评价基础权重相同，遇“差评勒索”可报备",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkffsnf6968876.shtml",
+   "title": "曝Anthropic狂扫亚洲850吨书 扫描后全部销毁",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwtw7359143.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "自变量开源XR-Harness：首创RAP统一通信协议，真机响应提速10.9倍",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkffsmy7385820.shtml",
+   "title": "OPPO A7 Ultra发布：配备12000mAh大容量电池，售价3299元起",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkffwtw7358197.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "茉莉奶白联合优必选，首家茉莉奶白具身智能机器人茶饮旗舰店将开业",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkffsni7544445.shtml",
+   "title": "滞销书接连收到大批订单 出版界要求AI训练支付“合理价格”",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwuc6923254.shtml",
    "source": "新浪科技"
   }
  ]
