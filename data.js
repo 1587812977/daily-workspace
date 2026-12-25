@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-25 19:42",
+ "updatedAt": "2026-12-26 02:55",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-25 19:42",
+   "updateTime": "2026-12-26 02:55",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "史诗级农村大片！化形大妖大战农民！",
-     "url": "https://www.bilibili.com/video/BV1w7SMzqELw",
-     "hot": 1012014
-    },
-    {
-     "title": "【M3|0.9x降调】“请再次震动那颗不服输的心脏！”",
-     "url": "https://www.bilibili.com/video/BV1wKSwzDErt",
-     "hot": 1367630
-    },
-    {
-     "title": "沈腾·斯内普与魁地奇比赛",
-     "url": "https://www.bilibili.com/video/BV1UnSxztE3B",
-     "hot": 2551475
-    },
-    {
-     "title": "【独家】《镇魂街 第五季》第4集 西楚霸王【12月国创】",
-     "url": "https://www.bilibili.com/video/BV1p5SbzFEJP",
-     "hot": 836619
-    },
-    {
      "title": "和Links徒步三天，拍出了影视飓风最长的一期",
      "url": "https://www.bilibili.com/video/BV1knSMzvEic",
-     "hot": 279394
+     "hot": 769004
     },
     {
-     "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
-     "url": "https://www.bilibili.com/video/BV1cSUDzQEVo",
-     "hot": 2581455
-    },
-    {
-     "title": "树 ？！",
-     "url": "https://www.bilibili.com/video/BV1ayUSzKE1b",
-     "hot": 1069986
-    },
-    {
-     "title": "这里是天堂吗",
-     "url": "https://www.bilibili.com/video/BV1bxSTzGE4n",
-     "hot": 118417
-    },
-    {
-     "title": "2027春晚小品《心病》- 烂梗篇",
-     "url": "https://www.bilibili.com/video/BV1ZfSszkEgj",
-     "hot": 1633164
-    },
-    {
-     "title": "也就是说...",
-     "url": "https://www.bilibili.com/video/BV1DgSWz4EEj",
-     "hot": 1013334
+     "title": "鸣人，师傅回来晚了……【可灵AI动画百万挑战赛】",
+     "url": "https://www.bilibili.com/video/BV1PmS4zfESM",
+     "hot": 703368
     },
     {
      "title": "美国队长：宇宙毁灭怎么不找找自己问题",
      "url": "https://www.bilibili.com/video/BV1Q7StzMEbS",
-     "hot": 731063
+     "hot": 1438982
     },
     {
-     "title": "【王昭君-梦江南】皮肤PV上线，邀请林俊杰为皮肤创作特别版《江南》！",
-     "url": "https://www.bilibili.com/video/BV11tStzhEpv",
-     "hot": 927094
+     "title": "【独家】《镇魂街 第五季》第4集 西楚霸王【12月国创】",
+     "url": "https://www.bilibili.com/video/BV1p5SbzFEJP",
+     "hot": 1281233
+    },
+    {
+     "title": "沈腾·斯内普与魁地奇比赛",
+     "url": "https://www.bilibili.com/video/BV1UnSxztE3B",
+     "hot": 3344738
+    },
+    {
+     "title": "【Spirit CS】谢谢你，zont1x",
+     "url": "https://www.bilibili.com/video/BV1s6S3zEEo2",
+     "hot": 269563
+    },
+    {
+     "title": "【M3|0.9x降调】“请再次震动那颗不服输的心脏！”",
+     "url": "https://www.bilibili.com/video/BV1wKSwzDErt",
+     "hot": 2189963
+    },
+    {
+     "title": "《蓝色星原：旅谣》剧情动画 | 予你星光",
+     "url": "https://www.bilibili.com/video/BV1Y6SYzZEZH",
+     "hot": 664719
+    },
+    {
+     "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
+     "url": "https://www.bilibili.com/video/BV1cSUDzQEVo",
+     "hot": 3289302
+    },
+    {
+     "title": "如果人生可以无限存档【AI整活放映厅】",
+     "url": "https://www.bilibili.com/video/BV1AGSKzAECs",
+     "hot": 2509395
+    },
+    {
+     "title": "《钢铁侠4：白罐战甲》复联5片尾托尼到底是谁？假如我是漫威编剧 |  本作品由Seko生成",
+     "url": "https://www.bilibili.com/video/BV1MzSsz4EbM",
+     "hot": 865896
+    },
+    {
+     "title": "【原神】女皇变成两个了？！",
+     "url": "https://www.bilibili.com/video/BV1o1Sxz3EwF",
+     "hot": 686477
     }
    ]
   }
@@ -580,6 +580,26 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
+   "title": "京东PC端上线语音支付功能",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfkfzc6993110.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "范式智能开源端侧机器人模型Phai-E1，跑出GPT-6.3 Astra级规划水平",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfkfzc6971302.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "京东家电直播卖追觅产品：开播15分钟50万观众，主持人直呼“亲上加亲了”",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfkfyz6381815.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "细思极恐！ OpenAI智能体自己生了个“女儿”，还办了场集体“婚礼”？",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfizsw7076183.shtml",
+   "source": "新浪科技"
+  },
+  {
    "title": "亚马逊正洽谈接入Meta与OpenAI的AI智能代理",
    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfizsw7042914.shtml",
    "source": "新浪科技"
@@ -587,26 +607,6 @@ var WB_DATA = {
   {
    "title": "报告：自动驾驶产业加快由制度赋能向运营赋能转变",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfiztf7021664.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "崖州湾国家实验室与华为联合发布农业智能枢纽，水稻基因挖掘时间从数周缩短至12小时",
-   "url": "https://finance.sina.com.cn/tech/2026-12-25/doc-inkfivky7096329.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "天原股份再投万吨钠电项目：应收款飙升270%回款快速恶化 此前锂电募投项目延期后效益仍远不及预期",
-   "url": "https://finance.sina.com.cn/stock/observe/2026-12-25/doc-inkfivmi7106873.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "亚马逊拍出了本年度最受热议的影片之一 随后却选择不予发行",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfivks0891999.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "前宝马电子电气系统总工加入元戎启行，出任欧洲团队负责人",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfivks0828519.shtml",
    "source": "新浪科技"
   }
  ]
