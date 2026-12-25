@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-25 12:17",
+ "updatedAt": "2026-12-25 19:42",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-25 12:17",
+   "updateTime": "2026-12-25 19:42",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
+     "title": "史诗级农村大片！化形大妖大战农民！",
+     "url": "https://www.bilibili.com/video/BV1w7SMzqELw",
+     "hot": 1012014
+    },
+    {
+     "title": "【M3|0.9x降调】“请再次震动那颗不服输的心脏！”",
+     "url": "https://www.bilibili.com/video/BV1wKSwzDErt",
+     "hot": 1367630
+    },
+    {
      "title": "沈腾·斯内普与魁地奇比赛",
      "url": "https://www.bilibili.com/video/BV1UnSxztE3B",
-     "hot": 1542071
+     "hot": 2551475
     },
     {
-     "title": "2027春晚小品《心病》- 烂梗篇",
-     "url": "https://www.bilibili.com/video/BV1ZfSszkEgj",
-     "hot": 996870
+     "title": "【独家】《镇魂街 第五季》第4集 西楚霸王【12月国创】",
+     "url": "https://www.bilibili.com/video/BV1p5SbzFEJP",
+     "hot": 836619
     },
     {
-     "title": "《命运扳机》法莉角色PV：Re Mi Fa",
-     "url": "https://www.bilibili.com/video/BV1RTSxzTEz6",
-     "hot": 811164
-    },
-    {
-     "title": "【纪录片】人生一串 第四季 08 扬名立万",
-     "url": "https://www.bilibili.com/video/BV1VEUUzNERo",
-     "hot": 1132900
+     "title": "和Links徒步三天，拍出了影视飓风最长的一期",
+     "url": "https://www.bilibili.com/video/BV1knSMzvEic",
+     "hot": 279394
     },
     {
      "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
      "url": "https://www.bilibili.com/video/BV1cSUDzQEVo",
-     "hot": 1722166
+     "hot": 2581455
     },
     {
-     "title": "【景区TV】滚啊！你们到底从哪来的啊！",
-     "url": "https://www.bilibili.com/video/BV1ztSHzTEDM",
-     "hot": 684939
+     "title": "树 ？！",
+     "url": "https://www.bilibili.com/video/BV1ayUSzKE1b",
+     "hot": 1069986
     },
     {
-     "title": "这个技艺不能失手，会它的只剩一个70岁老人",
-     "url": "https://www.bilibili.com/video/BV1uiSszbEDo",
-     "hot": 1213280
+     "title": "这里是天堂吗",
+     "url": "https://www.bilibili.com/video/BV1bxSTzGE4n",
+     "hot": 118417
     },
     {
-     "title": "《假如你是一个破骨细胞》你身上有个细胞，专门啃老？",
-     "url": "https://www.bilibili.com/video/BV1ypUSznEju",
-     "hot": 2175962
-    },
-    {
-     "title": "《猫咪代码开源》",
-     "url": "https://www.bilibili.com/video/BV1ZfUDzyEtU",
-     "hot": 3796595
-    },
-    {
-     "title": "【独家】《第一序列 第二季》第3集 必须有人牺牲【12月国创】",
-     "url": "https://www.bilibili.com/video/BV1bgUSz8Ei6",
-     "hot": 582294
+     "title": "2027春晚小品《心病》- 烂梗篇",
+     "url": "https://www.bilibili.com/video/BV1ZfSszkEgj",
+     "hot": 1633164
     },
     {
      "title": "也就是说...",
      "url": "https://www.bilibili.com/video/BV1DgSWz4EEj",
-     "hot": 493709
+     "hot": 1013334
     },
     {
-     "title": "搞政变为什么不能砍预算？【奇葩小国54】",
-     "url": "https://www.bilibili.com/video/BV1cmUUzLEoY",
-     "hot": 1720125
+     "title": "美国队长：宇宙毁灭怎么不找找自己问题",
+     "url": "https://www.bilibili.com/video/BV1Q7StzMEbS",
+     "hot": 731063
+    },
+    {
+     "title": "【王昭君-梦江南】皮肤PV上线，邀请林俊杰为皮肤创作特别版《江南》！",
+     "url": "https://www.bilibili.com/video/BV11tStzhEpv",
+     "hot": 927094
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "绿联公布新国标充电宝“以旧换新计划”，补贴额度最高500元",
-   "url": "https://finance.sina.com.cn/tob/2026-12-25/doc-inkfikve7070018.shtml",
+   "title": "亚马逊正洽谈接入Meta与OpenAI的AI智能代理",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfizsw7042914.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "追觅拿下巨额贷款，俞浩大松了一口气",
-   "url": "https://finance.sina.com.cn/tech/csj/2026-12-25/doc-inkfikvm6555851.shtml",
+   "title": "报告：自动驾驶产业加快由制度赋能向运营赋能转变",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfiztf7021664.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "比亚迪进军F1车队，王传福一鸣惊人",
-   "url": "https://finance.sina.com.cn/tech/csj/2026-12-25/doc-inkfikvm6556022.shtml",
+   "title": "崖州湾国家实验室与华为联合发布农业智能枢纽，水稻基因挖掘时间从数周缩短至12小时",
+   "url": "https://finance.sina.com.cn/tech/2026-12-25/doc-inkfivky7096329.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "小鹏副总裁回应高管减持200万股：所得资金用于参与小鹏机器人股份认购，此前已公开披露",
-   "url": "https://finance.sina.com.cn/tob/2026-12-25/doc-inkfiepr7237395.shtml",
+   "title": "天原股份再投万吨钠电项目：应收款飙升270%回款快速恶化 此前锂电募投项目延期后效益仍远不及预期",
+   "url": "https://finance.sina.com.cn/stock/observe/2026-12-25/doc-inkfivmi7106873.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "京东2026年终奖计划曝光：年终奖提前发放，约90%员工可拿到全薪及以上",
-   "url": "https://finance.sina.com.cn/tob/2026-12-25/doc-inkfiepp6653981.shtml",
+   "title": "亚马逊拍出了本年度最受热议的影片之一 随后却选择不予发行",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfivks0891999.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "60%以上源头直采，一物一码全程可追溯：家门口的超市，变了",
-   "url": "https://finance.sina.com.cn/wm/2026-12-25/doc-inkfikuw0869031.shtml",
+   "title": "前宝马电子电气系统总工加入元戎启行，出任欧洲团队负责人",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfivks0828519.shtml",
    "source": "新浪科技"
   }
  ]
