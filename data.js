@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-25 03:08",
+ "updatedAt": "2026-12-25 12:17",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-25 03:08",
+   "updateTime": "2026-12-25 12:17",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
-     "url": "https://www.bilibili.com/video/BV1cSUDzQEVo",
-     "hot": 1225488
-    },
-    {
      "title": "沈腾·斯内普与魁地奇比赛",
      "url": "https://www.bilibili.com/video/BV1UnSxztE3B",
-     "hot": 487342
+     "hot": 1542071
     },
     {
      "title": "2027春晚小品《心病》- 烂梗篇",
      "url": "https://www.bilibili.com/video/BV1ZfSszkEgj",
-     "hot": 441946
+     "hot": 996870
+    },
+    {
+     "title": "《命运扳机》法莉角色PV：Re Mi Fa",
+     "url": "https://www.bilibili.com/video/BV1RTSxzTEz6",
+     "hot": 811164
     },
     {
      "title": "【纪录片】人生一串 第四季 08 扬名立万",
      "url": "https://www.bilibili.com/video/BV1VEUUzNERo",
-     "hot": 1047504
+     "hot": 1132900
     },
     {
-     "title": "《阴阳师》×魔卡少女樱第二弹丨联动PV：倚梦飞行",
-     "url": "https://www.bilibili.com/video/BV14kUrzvEGp",
-     "hot": 1218714
+     "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
+     "url": "https://www.bilibili.com/video/BV1cSUDzQEVo",
+     "hot": 1722166
+    },
+    {
+     "title": "【景区TV】滚啊！你们到底从哪来的啊！",
+     "url": "https://www.bilibili.com/video/BV1ztSHzTEDM",
+     "hot": 684939
     },
     {
      "title": "这个技艺不能失手，会它的只剩一个70岁老人",
      "url": "https://www.bilibili.com/video/BV1uiSszbEDo",
-     "hot": 613394
-    },
-    {
-     "title": "《猫咪代码开源》",
-     "url": "https://www.bilibili.com/video/BV1ZfUDzyEtU",
-     "hot": 3107075
-    },
-    {
-     "title": "搞政变为什么不能砍预算？【奇葩小国54】",
-     "url": "https://www.bilibili.com/video/BV1cmUUzLEoY",
-     "hot": 1389445
-    },
-    {
-     "title": "也就是说...",
-     "url": "https://www.bilibili.com/video/BV1DgSWz4EEj",
-     "hot": 240830
-    },
-    {
-     "title": "【独家】《第一序列 第二季》第3集 必须有人牺牲【12月国创】",
-     "url": "https://www.bilibili.com/video/BV1bgUSz8Ei6",
-     "hot": 528215
+     "hot": 1213280
     },
     {
      "title": "《假如你是一个破骨细胞》你身上有个细胞，专门啃老？",
      "url": "https://www.bilibili.com/video/BV1ypUSznEju",
-     "hot": 1812924
+     "hot": 2175962
     },
     {
-     "title": "「玲珑心愿」特别纪念PV",
-     "url": "https://www.bilibili.com/video/BV11fUSzdEDQ",
-     "hot": 1925709
+     "title": "《猫咪代码开源》",
+     "url": "https://www.bilibili.com/video/BV1ZfUDzyEtU",
+     "hot": 3796595
+    },
+    {
+     "title": "【独家】《第一序列 第二季》第3集 必须有人牺牲【12月国创】",
+     "url": "https://www.bilibili.com/video/BV1bgUSz8Ei6",
+     "hot": 582294
+    },
+    {
+     "title": "也就是说...",
+     "url": "https://www.bilibili.com/video/BV1DgSWz4EEj",
+     "hot": 493709
+    },
+    {
+     "title": "搞政变为什么不能砍预算？【奇葩小国54】",
+     "url": "https://www.bilibili.com/video/BV1cmUUzLEoY",
+     "hot": 1720125
     }
    ]
   }
@@ -550,63 +550,63 @@ var WB_DATA = {
  ],
  "techNews": [
   {
-   "title": "特斯拉首辆私人版Cybercab交付！",
-   "url": "https://finance.sina.com.cn/tech/roll/2026-12-24/doc-inkfeqye1313945.shtml",
+   "title": "中国空间站实现重大突破！",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-25/doc-inkfhyfk7095207.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "华谊兄弟要携手《持械入宋》团队拍AI电影了！",
-   "url": "https://finance.sina.com.cn/tech/roll/2026-12-24/doc-inkfeqyn7481722.shtml",
+   "title": "八大AI巨头联手制定事故上报规则",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-25/doc-inkfhyfk7123163.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "消息称丰田与日产正在洽谈发动机合作",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyaz7367640.shtml",
+   "title": "胖东来回应卡蓓诺洗发水争议",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-25/doc-inkfhyft7231043.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "腾讯版“龙虾”退场，QClaw微信远程办公AI助手今日停运",
-   "url": "https://finance.sina.com.cn/stock/t/2026-12-24/doc-inkfcyaz7368095.shtml",
+   "title": "联想高管谈大睡理论：批企业用AI只会省钱 这不是裁员的借口",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-25/doc-inkfhyfa0901536.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "OpenAI CEO奥尔特曼呼吁为AI设定智能上限！确保人类始终掌握未来主导权",
-   "url": "https://finance.sina.com.cn/tech/roll/2026-12-24/doc-inkfeqyt7132513.shtml",
+   "title": "微软 Teams 陷专利侵权风波：原告硬刚要求发布永久禁令",
+   "url": "https://finance.sina.com.cn/tech/digi/2026-12-25/doc-inkfhyfr6614033.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "Anthropic 内部智能体监管评估披露更多细节：85% 模拟违规操作未被自动拦截",
-   "url": "https://finance.sina.com.cn/tech/digi/2026-12-24/doc-inkfeqyt7148191.shtml",
+   "title": "AI涨价潮要来！高盛警告：明年消费电子还得涨 内存是最大推手",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-25/doc-inkfhyfr6604985.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "曝字节跳动Seed吴永辉即将离职",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfhcac7503921.shtml",
+   "title": "绿联公布新国标充电宝“以旧换新计划”，补贴额度最高500元",
+   "url": "https://finance.sina.com.cn/tob/2026-12-25/doc-inkfikve7070018.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "英伟达、SpaceX正式加入“前沿模型论坛”",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfhcac7458417.shtml",
+   "title": "追觅拿下巨额贷款，俞浩大松了一口气",
+   "url": "https://finance.sina.com.cn/tech/csj/2026-12-25/doc-inkfikvm6555851.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "知情人士：吴永辉即将因“个人原因”离开字节跳动",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwuf7553690.shtml",
+   "title": "比亚迪进军F1车队，王传福一鸣惊人",
+   "url": "https://finance.sina.com.cn/tech/csj/2026-12-25/doc-inkfikvm6556022.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "曝Anthropic狂扫亚洲850吨书 扫描后全部销毁",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwtw7359143.shtml",
+   "title": "小鹏副总裁回应高管减持200万股：所得资金用于参与小鹏机器人股份认购，此前已公开披露",
+   "url": "https://finance.sina.com.cn/tob/2026-12-25/doc-inkfiepr7237395.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "OPPO A7 Ultra发布：配备12000mAh大容量电池，售价3299元起",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkffwtw7358197.shtml",
+   "title": "京东2026年终奖计划曝光：年终奖提前发放，约90%员工可拿到全薪及以上",
+   "url": "https://finance.sina.com.cn/tob/2026-12-25/doc-inkfiepp6653981.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "滞销书接连收到大批订单 出版界要求AI训练支付“合理价格”",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwuc6923254.shtml",
+   "title": "60%以上源头直采，一物一码全程可追溯：家门口的超市，变了",
+   "url": "https://finance.sina.com.cn/wm/2026-12-25/doc-inkfikuw0869031.shtml",
    "source": "新浪科技"
   }
  ]
