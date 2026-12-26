@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-26 12:15",
+ "updatedAt": "2026-12-26 19:12",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-26 12:15",
+   "updateTime": "2026-12-26 19:12",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
      "title": "【独家】《凡人修仙传之慕兰之战》第30集【总第206集】",
      "url": "https://www.bilibili.com/video/BV1SDSGz8Emo",
-     "hot": 1018429
+     "hot": 3664652
+    },
+    {
+     "title": "这节体育课，咱们上体育！！！",
+     "url": "https://www.bilibili.com/video/BV1vfSazdEsD",
+     "hot": 931978
+    },
+    {
+     "title": "侠客行",
+     "url": "https://www.bilibili.com/video/BV1TZSYzjENX",
+     "hot": 809475
+    },
+    {
+     "title": "最新的1m高大雷霆龙卷风",
+     "url": "https://www.bilibili.com/video/BV1fAUHz8E4r",
+     "hot": 1048893
+    },
+    {
+     "title": "《能不能放过我啊》",
+     "url": "https://www.bilibili.com/video/BV1vHSVzuE6F",
+     "hot": 545460
+    },
+    {
+     "title": "【洛克王国动画】温妮和她的板板壳“大副”",
+     "url": "https://www.bilibili.com/video/BV1iMSTz9Eqa",
+     "hot": 282501
     },
     {
      "title": "3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】",
      "url": "https://www.bilibili.com/video/BV1RiSMzWE3a",
-     "hot": 518741
+     "hot": 1090802
     },
     {
-     "title": "假如你的爸爸是观察者，你的妈妈是静听者",
-     "url": "https://www.bilibili.com/video/BV1T8STz6Ecx",
-     "hot": 1598124
+     "title": "【亚某爆料时间】【王昭君-梦江南】无双皮肤爆料来袭！霜雪风沙尽，一梦到江南",
+     "url": "https://www.bilibili.com/video/BV1p6Suz6Eud",
+     "hot": 1002519
     },
     {
      "title": "蒲公英不屈",
      "url": "https://www.bilibili.com/video/BV1WiSuzVESu",
-     "hot": 1141606
+     "hot": 2249304
     },
     {
-     "title": "史诗级农村大片！化形大妖大战农民！",
-     "url": "https://www.bilibili.com/video/BV1w7SMzqELw",
-     "hot": 1880530
+     "title": "李白全新联动皮肤波风水门登场！",
+     "url": "https://www.bilibili.com/video/BV1kiSTzvEna",
+     "hot": 838785
     },
     {
-     "title": "假如你和十万人一起剪头发【AI全民制作人】",
-     "url": "https://www.bilibili.com/video/BV1o6SxzyECU",
-     "hot": 754108
+     "title": "假如你的爸爸是观察者，你的妈妈是静听者",
+     "url": "https://www.bilibili.com/video/BV1T8STz6Ecx",
+     "hot": 3174673
     },
     {
-     "title": "鸣人，师傅回来晚了……【可灵AI动画百万挑战赛】",
-     "url": "https://www.bilibili.com/video/BV1PmS4zfESM",
-     "hot": 1417877
-    },
-    {
-     "title": "“祖国会记得我们，亲人会感激我们！\"",
-     "url": "https://www.bilibili.com/video/BV1vBSHz8ELD",
-     "hot": 1138235
-    },
-    {
-     "title": "哇哦~你跳的真扎啤",
-     "url": "https://www.bilibili.com/video/BV1RZSaz4EJH",
-     "hot": 576211
-    },
-    {
-     "title": "和Links徒步三天，拍出了影视飓风最长的一期",
-     "url": "https://www.bilibili.com/video/BV1knSMzvEic",
-     "hot": 1146238
-    },
-    {
-     "title": "《旋转の餐厅》",
-     "url": "https://www.bilibili.com/video/BV1eiSMzsEG8",
-     "hot": 1028803
-    },
-    {
-     "title": "【HP】剧版《哈利波特》纯主观剧透点评！真的不错！",
-     "url": "https://www.bilibili.com/video/BV1CrS3zmE94",
-     "hot": 410519
+     "title": "TES.369断开链接",
+     "url": "https://www.bilibili.com/video/BV1oCSjzDEV5",
+     "hot": 491015
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "凌晨突然起火！插线板千万别这样用",
-   "url": "https://finance.sina.com.cn/wm/2026-12-26/doc-inkfmimy0538076.shtml",
+   "title": "东方甄选发布三款自营白酒，覆盖清香、浓香、酱香三种香型",
+   "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfnerw6477246.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
-   "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfksqh0726768.shtml",
+   "title": "报告：中国自动驾驶处于由制度与立法赋能向运营赋能过渡关键阶段",
+   "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfmykf5910243.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "京东PC端上线语音支付功能",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfkfzc6993110.shtml",
+   "title": "英伟达开源新AI智能体：代码生成可编辑三维场景",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfmyiy6535906.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "范式智能开源端侧机器人模型Phai-E1，跑出GPT-6.3 Astra级规划水平",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfkfzc6971302.shtml",
+   "title": "字节发布同质化AI剧治理公告，治理范围内账号将被限制当月AI短剧上传数量",
+   "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfmyis0355643.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "京东家电直播卖追觅产品：开播15分钟50万观众，主持人直呼“亲上加亲了”",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfkfyz6381815.shtml",
+   "title": "杰伦·布朗出任安踏篮球首席创新官，称安踏是真正理解运动员的中国品牌",
+   "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfmuai5990554.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "细思极恐！ OpenAI智能体自己生了个“女儿”，还办了场集体“婚礼”？",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfizsw7076183.shtml",
+   "title": "俞敏洪喊话雷军请吃饭 我免费给小米做广告：后者回应",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-26/doc-inkfmuai5979274.shtml",
    "source": "新浪科技"
   }
  ]
