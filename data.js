@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-26 02:55",
+ "updatedAt": "2026-12-26 12:15",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-26 02:55",
+   "updateTime": "2026-12-26 12:15",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "和Links徒步三天，拍出了影视飓风最长的一期",
-     "url": "https://www.bilibili.com/video/BV1knSMzvEic",
-     "hot": 769004
+     "title": "【独家】《凡人修仙传之慕兰之战》第30集【总第206集】",
+     "url": "https://www.bilibili.com/video/BV1SDSGz8Emo",
+     "hot": 1018429
+    },
+    {
+     "title": "3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】",
+     "url": "https://www.bilibili.com/video/BV1RiSMzWE3a",
+     "hot": 518741
+    },
+    {
+     "title": "假如你的爸爸是观察者，你的妈妈是静听者",
+     "url": "https://www.bilibili.com/video/BV1T8STz6Ecx",
+     "hot": 1598124
+    },
+    {
+     "title": "蒲公英不屈",
+     "url": "https://www.bilibili.com/video/BV1WiSuzVESu",
+     "hot": 1141606
+    },
+    {
+     "title": "史诗级农村大片！化形大妖大战农民！",
+     "url": "https://www.bilibili.com/video/BV1w7SMzqELw",
+     "hot": 1880530
+    },
+    {
+     "title": "假如你和十万人一起剪头发【AI全民制作人】",
+     "url": "https://www.bilibili.com/video/BV1o6SxzyECU",
+     "hot": 754108
     },
     {
      "title": "鸣人，师傅回来晚了……【可灵AI动画百万挑战赛】",
      "url": "https://www.bilibili.com/video/BV1PmS4zfESM",
-     "hot": 703368
+     "hot": 1417877
     },
     {
-     "title": "美国队长：宇宙毁灭怎么不找找自己问题",
-     "url": "https://www.bilibili.com/video/BV1Q7StzMEbS",
-     "hot": 1438982
+     "title": "“祖国会记得我们，亲人会感激我们！\"",
+     "url": "https://www.bilibili.com/video/BV1vBSHz8ELD",
+     "hot": 1138235
     },
     {
-     "title": "【独家】《镇魂街 第五季》第4集 西楚霸王【12月国创】",
-     "url": "https://www.bilibili.com/video/BV1p5SbzFEJP",
-     "hot": 1281233
+     "title": "哇哦~你跳的真扎啤",
+     "url": "https://www.bilibili.com/video/BV1RZSaz4EJH",
+     "hot": 576211
     },
     {
-     "title": "沈腾·斯内普与魁地奇比赛",
-     "url": "https://www.bilibili.com/video/BV1UnSxztE3B",
-     "hot": 3344738
+     "title": "和Links徒步三天，拍出了影视飓风最长的一期",
+     "url": "https://www.bilibili.com/video/BV1knSMzvEic",
+     "hot": 1146238
     },
     {
-     "title": "【Spirit CS】谢谢你，zont1x",
-     "url": "https://www.bilibili.com/video/BV1s6S3zEEo2",
-     "hot": 269563
+     "title": "《旋转の餐厅》",
+     "url": "https://www.bilibili.com/video/BV1eiSMzsEG8",
+     "hot": 1028803
     },
     {
-     "title": "【M3|0.9x降调】“请再次震动那颗不服输的心脏！”",
-     "url": "https://www.bilibili.com/video/BV1wKSwzDErt",
-     "hot": 2189963
-    },
-    {
-     "title": "《蓝色星原：旅谣》剧情动画 | 予你星光",
-     "url": "https://www.bilibili.com/video/BV1Y6SYzZEZH",
-     "hot": 664719
-    },
-    {
-     "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
-     "url": "https://www.bilibili.com/video/BV1cSUDzQEVo",
-     "hot": 3289302
-    },
-    {
-     "title": "如果人生可以无限存档【AI整活放映厅】",
-     "url": "https://www.bilibili.com/video/BV1AGSKzAECs",
-     "hot": 2509395
-    },
-    {
-     "title": "《钢铁侠4：白罐战甲》复联5片尾托尼到底是谁？假如我是漫威编剧 |  本作品由Seko生成",
-     "url": "https://www.bilibili.com/video/BV1MzSsz4EbM",
-     "hot": 865896
-    },
-    {
-     "title": "【原神】女皇变成两个了？！",
-     "url": "https://www.bilibili.com/video/BV1o1Sxz3EwF",
-     "hot": 686477
+     "title": "【HP】剧版《哈利波特》纯主观剧透点评！真的不错！",
+     "url": "https://www.bilibili.com/video/BV1CrS3zmE94",
+     "hot": 410519
     }
    ]
   }
@@ -580,6 +580,16 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
+   "title": "凌晨突然起火！插线板千万别这样用",
+   "url": "https://finance.sina.com.cn/wm/2026-12-26/doc-inkfmimy0538076.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
+   "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfksqh0726768.shtml",
+   "source": "新浪科技"
+  },
+  {
    "title": "京东PC端上线语音支付功能",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfkfzc6993110.shtml",
    "source": "新浪科技"
@@ -597,16 +607,6 @@ var WB_DATA = {
   {
    "title": "细思极恐！ OpenAI智能体自己生了个“女儿”，还办了场集体“婚礼”？",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfizsw7076183.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "亚马逊正洽谈接入Meta与OpenAI的AI智能代理",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfizsw7042914.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "报告：自动驾驶产业加快由制度赋能向运营赋能转变",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfiztf7021664.shtml",
    "source": "新浪科技"
   }
  ]
