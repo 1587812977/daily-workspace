@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-26 19:12",
+ "updatedAt": "2026-12-27 01:48",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-26 19:12",
+   "updateTime": "2026-12-27 01:48",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
      "title": "【独家】《凡人修仙传之慕兰之战》第30集【总第206集】",
      "url": "https://www.bilibili.com/video/BV1SDSGz8Emo",
-     "hot": 3664652
+     "hot": 4892792
+    },
+    {
+     "title": "不该让奶奶看b站的",
+     "url": "https://www.bilibili.com/video/BV1QiSLzqEJK",
+     "hot": 950845
+    },
+    {
+     "title": "洗衣机驾驶证，我只考自动挡！｜鸿蒙智选 创维热泵洗烘一体机Pro",
+     "url": "https://www.bilibili.com/video/BV1hXUkz1E6Q",
+     "hot": 551488
+    },
+    {
+     "title": "粉丝投稿《雨爱》-司凤版 来啦～第一次录一分半的视频...中间有点小失误...希望投稿的粉丝不要太介意...一分半一镜到底真的燃尽啦...",
+     "url": "https://www.bilibili.com/video/BV1qyStzSEPD",
+     "hot": 978109
     },
     {
      "title": "这节体育课，咱们上体育！！！",
      "url": "https://www.bilibili.com/video/BV1vfSazdEsD",
-     "hot": 931978
+     "hot": 1720982
+    },
+    {
+     "title": "【终末地】管理员：“我平等地爱着所有人！！！”",
+     "url": "https://www.bilibili.com/video/BV1RgSTzpEp2",
+     "hot": 1388975
+    },
+    {
+     "title": "赶海看看能抓到啥好东西",
+     "url": "https://www.bilibili.com/video/BV19uStzCEC2",
+     "hot": 1591228
+    },
+    {
+     "title": "大夫，我有病。",
+     "url": "https://www.bilibili.com/video/BV1w7SMzBEk1",
+     "hot": 989725
+    },
+    {
+     "title": "信奉章鱼的邪教组织，竟然227名教徒集体死亡......",
+     "url": "https://www.bilibili.com/video/BV1LfS3zKE5W",
+     "hot": 787260
+    },
+    {
+     "title": "【纪录片】守护解放西·传承季 第6集 看不见的背后",
+     "url": "https://www.bilibili.com/video/BV15zSYzbEEK",
+     "hot": 2218324
     },
     {
      "title": "侠客行",
      "url": "https://www.bilibili.com/video/BV1TZSYzjENX",
-     "hot": 809475
+     "hot": 1221683
     },
     {
-     "title": "最新的1m高大雷霆龙卷风",
-     "url": "https://www.bilibili.com/video/BV1fAUHz8E4r",
-     "hot": 1048893
-    },
-    {
-     "title": "《能不能放过我啊》",
-     "url": "https://www.bilibili.com/video/BV1vHSVzuE6F",
-     "hot": 545460
-    },
-    {
-     "title": "【洛克王国动画】温妮和她的板板壳“大副”",
-     "url": "https://www.bilibili.com/video/BV1iMSTz9Eqa",
-     "hot": 282501
-    },
-    {
-     "title": "3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】",
-     "url": "https://www.bilibili.com/video/BV1RiSMzWE3a",
-     "hot": 1090802
-    },
-    {
-     "title": "【亚某爆料时间】【王昭君-梦江南】无双皮肤爆料来袭！霜雪风沙尽，一梦到江南",
-     "url": "https://www.bilibili.com/video/BV1p6Suz6Eud",
-     "hot": 1002519
-    },
-    {
-     "title": "蒲公英不屈",
-     "url": "https://www.bilibili.com/video/BV1WiSuzVESu",
-     "hot": 2249304
-    },
-    {
-     "title": "李白全新联动皮肤波风水门登场！",
-     "url": "https://www.bilibili.com/video/BV1kiSTzvEna",
-     "hot": 838785
-    },
-    {
-     "title": "假如你的爸爸是观察者，你的妈妈是静听者",
-     "url": "https://www.bilibili.com/video/BV1T8STz6Ecx",
-     "hot": 3174673
-    },
-    {
-     "title": "TES.369断开链接",
-     "url": "https://www.bilibili.com/video/BV1oCSjzDEV5",
-     "hot": 491015
+     "title": "我到长春只办三件事，干饭！干饭！还是干饭！！",
+     "url": "https://www.bilibili.com/video/BV1gMSGzFEBP",
+     "hot": 870951
     }
    ]
   }
@@ -580,6 +580,16 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
+   "title": "被曝强制要求下载App才可住房、乘梯，开元名都最新回应：未强制，之前办实体卡需半小时，现缩短至10分钟内",
+   "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfnkxn0305567.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "华为终端BG CEO何刚：余承东官宣鸿蒙是临时加词，事先未与团队商量",
+   "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfnkxn0291012.shtml",
+   "source": "新浪科技"
+  },
+  {
    "title": "东方甄选发布三款自营白酒，覆盖清香、浓香、酱香三种香型",
    "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfnerw6477246.shtml",
    "source": "新浪科技"
@@ -597,16 +607,6 @@ var WB_DATA = {
   {
    "title": "字节发布同质化AI剧治理公告，治理范围内账号将被限制当月AI短剧上传数量",
    "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfmyis0355643.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "杰伦·布朗出任安踏篮球首席创新官，称安踏是真正理解运动员的中国品牌",
-   "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfmuai5990554.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "俞敏洪喊话雷军请吃饭 我免费给小米做广告：后者回应",
-   "url": "https://finance.sina.com.cn/tech/roll/2026-12-26/doc-inkfmuai5979274.shtml",
    "source": "新浪科技"
   }
  ]
