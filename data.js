@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-27 01:48",
+ "updatedAt": "2026-12-27 11:55",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-27 01:48",
+   "updateTime": "2026-12-27 11:55",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "【独家】《凡人修仙传之慕兰之战》第30集【总第206集】",
-     "url": "https://www.bilibili.com/video/BV1SDSGz8Emo",
-     "hot": 4892792
+     "title": "什么电脑最适合跑AI？Win还是Mac？",
+     "url": "https://www.bilibili.com/video/BV1c3Swz7Ewc",
+     "hot": 1470668
+    },
+    {
+     "title": "假如《电锯人》圣诞特辑大放送！！圣诞快乐",
+     "url": "https://www.bilibili.com/video/BV1T8SuzEEqG",
+     "hot": 387683
     },
     {
      "title": "不该让奶奶看b站的",
      "url": "https://www.bilibili.com/video/BV1QiSLzqEJK",
-     "hot": 950845
-    },
-    {
-     "title": "洗衣机驾驶证，我只考自动挡！｜鸿蒙智选 创维热泵洗烘一体机Pro",
-     "url": "https://www.bilibili.com/video/BV1hXUkz1E6Q",
-     "hot": 551488
-    },
-    {
-     "title": "粉丝投稿《雨爱》-司凤版 来啦～第一次录一分半的视频...中间有点小失误...希望投稿的粉丝不要太介意...一分半一镜到底真的燃尽啦...",
-     "url": "https://www.bilibili.com/video/BV1qyStzSEPD",
-     "hot": 978109
-    },
-    {
-     "title": "这节体育课，咱们上体育！！！",
-     "url": "https://www.bilibili.com/video/BV1vfSazdEsD",
-     "hot": 1720982
-    },
-    {
-     "title": "【终末地】管理员：“我平等地爱着所有人！！！”",
-     "url": "https://www.bilibili.com/video/BV1RgSTzpEp2",
-     "hot": 1388975
-    },
-    {
-     "title": "赶海看看能抓到啥好东西",
-     "url": "https://www.bilibili.com/video/BV19uStzCEC2",
-     "hot": 1591228
-    },
-    {
-     "title": "大夫，我有病。",
-     "url": "https://www.bilibili.com/video/BV1w7SMzBEk1",
-     "hot": 989725
-    },
-    {
-     "title": "信奉章鱼的邪教组织，竟然227名教徒集体死亡......",
-     "url": "https://www.bilibili.com/video/BV1LfS3zKE5W",
-     "hot": 787260
-    },
-    {
-     "title": "【纪录片】守护解放西·传承季 第6集 看不见的背后",
-     "url": "https://www.bilibili.com/video/BV15zSYzbEEK",
-     "hot": 2218324
+     "hot": 1341223
     },
     {
      "title": "侠客行",
      "url": "https://www.bilibili.com/video/BV1TZSYzjENX",
-     "hot": 1221683
+     "hot": 1600729
     },
     {
-     "title": "我到长春只办三件事，干饭！干饭！还是干饭！！",
-     "url": "https://www.bilibili.com/video/BV1gMSGzFEBP",
-     "hot": 870951
+     "title": "接下登场的是忍界双子星，感受压力！",
+     "url": "https://www.bilibili.com/video/BV14rSVzxEuz",
+     "hot": 484010
+    },
+    {
+     "title": "这才是水泊梁山！《水浒传》也有了黑神话式的过场动画【可灵AI动画百万挑战赛】",
+     "url": "https://www.bilibili.com/video/BV1LaSbzmEj5",
+     "hot": 420501
+    },
+    {
+     "title": "信奉章鱼的邪教组织，竟然227名教徒集体死亡......",
+     "url": "https://www.bilibili.com/video/BV1LfS3zKE5W",
+     "hot": 1386860
+    },
+    {
+     "title": "《能不能放过我啊》",
+     "url": "https://www.bilibili.com/video/BV1vHSVzuE6F",
+     "hot": 1200298
+    },
+    {
+     "title": "大力出奇迹",
+     "url": "https://www.bilibili.com/video/BV1WdS7zaEHA",
+     "hot": 588042
+    },
+    {
+     "title": "【纪录片】守护解放西·传承季 第6集 看不见的背后",
+     "url": "https://www.bilibili.com/video/BV15zSYzbEEK",
+     "hot": 2443566
+    },
+    {
+     "title": "【试炼之塔】第2集  同床异梦",
+     "url": "https://www.bilibili.com/video/BV1jXSuzaE1D",
+     "hot": 306939
+    },
+    {
+     "title": "你好，要合租吗？",
+     "url": "https://www.bilibili.com/video/BV1ypSYzgEww",
+     "hot": 1193858
     }
    ]
   }
@@ -580,6 +580,21 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
+   "title": "优必选工业人形机器人累计下线突破5000台",
+   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-27/doc-inkfpstm5413653.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "段永平评茅台“赛马机制”：可能有Bug，基数谁来订？",
+   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-27/doc-inkfpssv9891695.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "那英演唱会回应舞台柱子：别去小红书投诉我，已经尽力了",
+   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-27/doc-inkfpstp5958033.shtml",
+   "source": "新浪科技"
+  },
+  {
    "title": "被曝强制要求下载App才可住房、乘梯，开元名都最新回应：未强制，之前办实体卡需半小时，现缩短至10分钟内",
    "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfnkxn0305567.shtml",
    "source": "新浪科技"
@@ -592,21 +607,6 @@ var WB_DATA = {
   {
    "title": "东方甄选发布三款自营白酒，覆盖清香、浓香、酱香三种香型",
    "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfnerw6477246.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "报告：中国自动驾驶处于由制度与立法赋能向运营赋能过渡关键阶段",
-   "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfmykf5910243.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "英伟达开源新AI智能体：代码生成可编辑三维场景",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfmyiy6535906.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "字节发布同质化AI剧治理公告，治理范围内账号将被限制当月AI短剧上传数量",
-   "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfmyis0355643.shtml",
    "source": "新浪科技"
   }
  ]
