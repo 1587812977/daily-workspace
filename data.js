@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-27 19:20",
+ "updatedAt": "2026-12-28 02:11",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-27 19:20",
+   "updateTime": "2026-12-28 02:11",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "【亚某爆料时间】戈娅FMVP新皮肤【千光之诺】爆料来啦！",
-     "url": "https://www.bilibili.com/video/BV1eLSuzoE6F",
-     "hot": 425393
+     "title": "普通人防呆指南",
+     "url": "https://www.bilibili.com/video/BV13RSjz5EmB",
+     "hot": 1191688
     },
     {
-     "title": "做题王被困在了那年苦夏【可灵AI动画百万挑战赛】",
-     "url": "https://www.bilibili.com/video/BV1NpSGzSENj",
-     "hot": 921332
-    },
-    {
-     "title": "TES.JackeyLove断开连接",
-     "url": "https://www.bilibili.com/video/BV1nT2Lz2Eka",
-     "hot": 1011013
-    },
-    {
-     "title": "【纪录片】守护大三巴 01 共处之城",
-     "url": "https://www.bilibili.com/video/BV1pUSVzDEwa",
-     "hot": 3297704
-    },
-    {
-     "title": "一口气了解2026全球经济",
-     "url": "https://www.bilibili.com/video/BV1ay2Gz9Eb3",
-     "hot": 146065
-    },
-    {
-     "title": "bro以为自己开的是火箭（最帅的一集",
-     "url": "https://www.bilibili.com/video/BV1r1SFzLEEH",
-     "hot": 503919
+     "title": "复联5这么拍！影院炸了我都夸它响！",
+     "url": "https://www.bilibili.com/video/BV1qo2LzGE4X",
+     "hot": 327645
     },
     {
      "title": "一部治愈心灵的法国佳作，被人否定半生，也别急着否定自己",
      "url": "https://www.bilibili.com/video/BV1s7SYzCE4V",
-     "hot": 719157
+     "hot": 1736664
     },
     {
-     "title": "「极」将沸腾！极限战场二测实机公开",
-     "url": "https://www.bilibili.com/video/BV1YfSuztEdt",
-     "hot": 2267492
+     "title": "【纪录片】守护大三巴 01 共处之城",
+     "url": "https://www.bilibili.com/video/BV1pUSVzDEwa",
+     "hot": 4388143
     },
     {
-     "title": "普通人防呆指南",
-     "url": "https://www.bilibili.com/video/BV13RSjz5EmB",
-     "hot": 420852
+     "title": "洗衣机驾驶证，我只考自动挡！｜鸿蒙智选 创维热泵洗烘一体机Pro",
+     "url": "https://www.bilibili.com/video/BV1hXUkz1E6Q",
+     "hot": 772564
+    },
+    {
+     "title": "《鬼灭之刃：无限城篇·黎明倒计时篇》一人历时5天做出103分钟大结局完整版！【年度动画巡礼】",
+     "url": "https://www.bilibili.com/video/BV1dG23zdEX7",
+     "hot": 401738
+    },
+    {
+     "title": "做题王被困在了那年苦夏【可灵AI动画百万挑战赛】",
+     "url": "https://www.bilibili.com/video/BV1NpSGzSENj",
+     "hot": 1318481
+    },
+    {
+     "title": "鲸 叫 合 集 1-11",
+     "url": "https://www.bilibili.com/video/BV1ZX2VzTEEf",
+     "hot": 494721
+    },
+    {
+     "title": "贝利亚奥特曼：第一集",
+     "url": "https://www.bilibili.com/video/BV1ct25z5Eo2",
+     "hot": 148451
     },
     {
      "title": "【独家】牧神记 第115集 率性所行",
      "url": "https://www.bilibili.com/video/BV1jCSjzQE1w",
-     "hot": 1239072
-    },
-    {
-     "title": "泰罗 VS EX泰兰特   版权归属圆谷官方所有 内容仅供娱乐",
-     "url": "https://www.bilibili.com/video/BV1m3SJzgEPg",
-     "hot": 455848
+     "hot": 1704272
     },
     {
      "title": "【导剪完整版】灭建国，一起去吃午饭！！！",
      "url": "https://www.bilibili.com/video/BV1BUSuzNE1j",
-     "hot": 322899
+     "hot": 528913
+    },
+    {
+     "title": "偷名状",
+     "url": "https://www.bilibili.com/video/BV1oj2LzzEXg",
+     "hot": 443975
     }
    ]
   }
@@ -580,6 +580,21 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
+   "title": "芯片、智能眼镜、机器人……行业大咖畅谈智能穿戴未来",
+   "url": "https://finance.sina.com.cn/wm/2026-12-27/doc-inkfqynq5752539.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "比亚迪：超300万天神之眼C用户OTA城市领航，软件及功能终身免费",
+   "url": "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqpwu5907477.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "比亚迪战略投资地平线，或出资约7.8亿港元",
+   "url": "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqpxf0702855.shtml",
+   "source": "新浪科技"
+  },
+  {
    "title": "遭黑客攻击？曝金蝶紧急要求关停银企直联支付服务，阻断资金“非授权支付”",
    "url": "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqpxf0646477.shtml",
    "source": "新浪科技"
@@ -592,21 +607,6 @@ var WB_DATA = {
   {
    "title": "协鑫集成联手德衡数据投建AIDC预制装备研发制造基地",
    "url": "https://finance.sina.com.cn/tech/shenji/2026-12-27/doc-inkfpwzi5328676.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "比亚迪将发布智能化技术，天神之眼C或迎来准城市领航升级",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-27/doc-inkfpwzp0836398.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "优必选工业人形机器人累计下线突破5000台",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-27/doc-inkfpstm5413653.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "段永平评茅台“赛马机制”：可能有Bug，基数谁来订？",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-27/doc-inkfpssv9891695.shtml",
    "source": "新浪科技"
   }
  ]
