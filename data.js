@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-28 21:33",
+ "updatedAt": "2026-12-29 06:53",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-28 21:33",
+   "updateTime": "2026-12-29 06:53",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "《医闹失败》",
-     "url": "https://www.bilibili.com/video/BV1Fs2WzTEqC",
-     "hot": 685535
+     "title": "Молчание",
+     "url": "https://www.bilibili.com/video/BV16J1fzYEg1",
+     "hot": 139188
     },
     {
-     "title": "高市早苗这下玩大了",
-     "url": "https://www.bilibili.com/video/BV17B2jz5EYC",
-     "hot": 1024608
+     "title": "利维坦：一场跨越十四年的深海重逢",
+     "url": "https://www.bilibili.com/video/BV1vr25zeEBR",
+     "hot": 570422
     },
     {
-     "title": "复联5这么拍！影院炸了我都夸它响！",
-     "url": "https://www.bilibili.com/video/BV1qo2LzGE4X",
-     "hot": 3231327
-    },
-    {
-     "title": "走到哪吃到哪，今天来尝尝价值六七万的蓝鳍金枪鱼，口感怎么样～",
-     "url": "https://www.bilibili.com/video/BV1512jzzEEQ",
-     "hot": 1301713
-    },
-    {
-     "title": "灭霸，你无法回去，也没人会再叫你扎啤",
-     "url": "https://www.bilibili.com/video/BV1Hh2EzoEXM",
-     "hot": 297287
-    },
-    {
-     "title": "取代人类后，AI发明了高级AI，普通AI怎么办？",
-     "url": "https://www.bilibili.com/video/BV1ab2LzaEat",
-     "hot": 344599
-    },
-    {
-     "title": "鱼换万物。弄哥烧烤",
-     "url": "https://www.bilibili.com/video/BV1yt2EzfE9r",
-     "hot": 251196
+     "title": "番外篇：Lucius",
+     "url": "https://www.bilibili.com/video/BV1B11ZzoErR",
+     "hot": 488313
     },
     {
      "title": "贝利亚奥特曼：第一集",
      "url": "https://www.bilibili.com/video/BV1ct25z5Eo2",
-     "hot": 1452714
+     "hot": 1721398
     },
     {
-     "title": "这段前奏,能让多少人在同一秒开口?《爱爱爱》20周年纪念视频丨HOPICO",
-     "url": "https://www.bilibili.com/video/BV1zs1fzFEyT",
-     "hot": 91190
-    },
-    {
-     "title": "【剧情】良医 第六季（2022）01【弗莱迪·海默 / 菲奥娜·嘉伯曼】",
-     "url": "https://www.bilibili.com/video/BV18ZUkz5Eth",
-     "hot": 254136
+     "title": "灭霸，你无法回去，也没人会再叫你扎啤",
+     "url": "https://www.bilibili.com/video/BV1Hh2EzoEXM",
+     "hot": 520272
     },
     {
      "title": "《绝区零》卡芙卡角色展示 | 蛛丝码迹",
      "url": "https://www.bilibili.com/video/BV15gSjz5Eh5",
-     "hot": 833320
+     "hot": 1014205
+    },
+    {
+     "title": "【你尽管转生，真人】",
+     "url": "https://www.bilibili.com/video/BV1L22Ez2E56",
+     "hot": 632701
+    },
+    {
+     "title": "这段前奏,能让多少人在同一秒开口?《爱爱爱》20周年纪念视频丨HOPICO",
+     "url": "https://www.bilibili.com/video/BV1zs1fzFEyT",
+     "hot": 255183
+    },
+    {
+     "title": "隋坡的年度top10？！",
+     "url": "https://www.bilibili.com/video/BV1eT2EzVEDT",
+     "hot": 636868
+    },
+    {
+     "title": "【剧情】良医 第六季（2022）01【弗莱迪·海默 / 菲奥娜·嘉伯曼】",
+     "url": "https://www.bilibili.com/video/BV18ZUkz5Eth",
+     "hot": 268921
     },
     {
      "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
      "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
-     "hot": 405668
+     "hot": 657334
+    },
+    {
+     "title": "普通人防呆指南",
+     "url": "https://www.bilibili.com/video/BV13RSjz5EmB",
+     "hot": 2325651
     }
    ]
   }
