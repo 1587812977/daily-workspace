@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-28 02:11",
+ "updatedAt": "2026-12-28 12:22",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-28 02:11",
+   "updateTime": "2026-12-28 12:22",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "普通人防呆指南",
-     "url": "https://www.bilibili.com/video/BV13RSjz5EmB",
-     "hot": 1191688
+     "title": "【亚某爆料时间】【喜羊羊与灰太狼】S46赛季战令爆料来袭！",
+     "url": "https://www.bilibili.com/video/BV1PZ2WzyEU8",
+     "hot": 464466
     },
     {
      "title": "复联5这么拍！影院炸了我都夸它响！",
      "url": "https://www.bilibili.com/video/BV1qo2LzGE4X",
-     "hot": 327645
-    },
-    {
-     "title": "一部治愈心灵的法国佳作，被人否定半生，也别急着否定自己",
-     "url": "https://www.bilibili.com/video/BV1s7SYzCE4V",
-     "hot": 1736664
-    },
-    {
-     "title": "【纪录片】守护大三巴 01 共处之城",
-     "url": "https://www.bilibili.com/video/BV1pUSVzDEwa",
-     "hot": 4388143
-    },
-    {
-     "title": "洗衣机驾驶证，我只考自动挡！｜鸿蒙智选 创维热泵洗烘一体机Pro",
-     "url": "https://www.bilibili.com/video/BV1hXUkz1E6Q",
-     "hot": 772564
-    },
-    {
-     "title": "《鬼灭之刃：无限城篇·黎明倒计时篇》一人历时5天做出103分钟大结局完整版！【年度动画巡礼】",
-     "url": "https://www.bilibili.com/video/BV1dG23zdEX7",
-     "hot": 401738
-    },
-    {
-     "title": "做题王被困在了那年苦夏【可灵AI动画百万挑战赛】",
-     "url": "https://www.bilibili.com/video/BV1NpSGzSENj",
-     "hot": 1318481
-    },
-    {
-     "title": "鲸 叫 合 集 1-11",
-     "url": "https://www.bilibili.com/video/BV1ZX2VzTEEf",
-     "hot": 494721
+     "hot": 1814109
     },
     {
      "title": "贝利亚奥特曼：第一集",
      "url": "https://www.bilibili.com/video/BV1ct25z5Eo2",
-     "hot": 148451
+     "hot": 671196
     },
     {
-     "title": "【独家】牧神记 第115集 率性所行",
-     "url": "https://www.bilibili.com/video/BV1jCSjzQE1w",
-     "hot": 1704272
+     "title": "假如你成了古偶剧里被连累的九族【AI全民制作人】",
+     "url": "https://www.bilibili.com/video/BV13X2EzkEmn",
+     "hot": 727919
     },
     {
-     "title": "【导剪完整版】灭建国，一起去吃午饭！！！",
-     "url": "https://www.bilibili.com/video/BV1BUSuzNE1j",
-     "hot": 528913
+     "title": "⚡️骁龙完全体⚡️爆降10℃！8EE6能效暴力改造计划",
+     "url": "https://www.bilibili.com/video/BV1xp2jzsEt7",
+     "hot": 363946
     },
     {
-     "title": "偷名状",
-     "url": "https://www.bilibili.com/video/BV1oj2LzzEXg",
-     "hot": 443975
+     "title": "隋坡的年度top10？！",
+     "url": "https://www.bilibili.com/video/BV1eT2EzVEDT",
+     "hot": 110479
+    },
+    {
+     "title": "手绘785张！跑起来吧鸣人！",
+     "url": "https://www.bilibili.com/video/BV1yH25z7EkD",
+     "hot": 1186943
+    },
+    {
+     "title": "普通人防呆指南",
+     "url": "https://www.bilibili.com/video/BV13RSjz5EmB",
+     "hot": 1708489
+    },
+    {
+     "title": "一口气了解2026全球经济",
+     "url": "https://www.bilibili.com/video/BV1ay2Gz9Eb3",
+     "hot": 704324
+    },
+    {
+     "title": "互相暗恋的爱情【可灵AI动画百万挑战赛】",
+     "url": "https://www.bilibili.com/video/BV1p42jzQEK7",
+     "hot": 333462
+    },
+    {
+     "title": "走到哪吃到哪，今天来尝尝价值六七万的蓝鳍金枪鱼，口感怎么样～",
+     "url": "https://www.bilibili.com/video/BV1512jzzEEQ",
+     "hot": 614541
+    },
+    {
+     "title": "【绝区零】「艾尔妲，一起玩游戏吧！」",
+     "url": "https://www.bilibili.com/video/BV1x92GzmE4A",
+     "hot": 245092
     }
    ]
   }
@@ -550,63 +550,63 @@ var WB_DATA = {
  ],
  "techNews": [
   {
-   "title": "中国空间站实现重大突破！",
-   "url": "https://finance.sina.com.cn/tech/roll/2026-12-25/doc-inkfhyfk7095207.shtml",
+   "title": "2600亿元资本到账！工行、农行同日定增，六大行注资完成",
+   "url": "https://finance.sina.com.cn/money/bank/bank_hydt/2026-12-28/doc-inkfrvsm4693083.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "八大AI巨头联手制定事故上报规则",
-   "url": "https://finance.sina.com.cn/tech/roll/2026-12-25/doc-inkfhyfk7123163.shtml",
+   "title": "2027科技金融的三道必答题",
+   "url": "https://finance.sina.com.cn/money/bank/bank_hydt/2026-12-28/doc-inkfrvsr0270147.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "胖东来回应卡蓓诺洗发水争议",
-   "url": "https://finance.sina.com.cn/tech/roll/2026-12-25/doc-inkfhyft7231043.shtml",
+   "title": "全隐藏式门把手即将退出市场！新国标2027年1月1日执行 断电后必须能机械开门等",
+   "url": "https://finance.sina.com.cn/tech/discovery/2026-12-28/doc-inkfrrkp4769287.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "联想高管谈大睡理论：批企业用AI只会省钱 这不是裁员的借口",
-   "url": "https://finance.sina.com.cn/tech/roll/2026-12-25/doc-inkfhyfa0901536.shtml",
+   "title": "谷歌将于 2027 年 1 月停用 Gmail 网页版“检查其他账户的邮件”及“Gmailify”2 项功能",
+   "url": "https://finance.sina.com.cn/tech/digi/2026-12-28/doc-inkfrrkp4772107.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "微软 Teams 陷专利侵权风波：原告硬刚要求发布永久禁令",
-   "url": "https://finance.sina.com.cn/tech/digi/2026-12-25/doc-inkfhyfr6614033.shtml",
+   "title": "给安卓平板装上苹果系统！OPPO Pad Mini移植macOS迎重大更新：更流畅 更省电",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrvsp5279018.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "AI涨价潮要来！高盛警告：明年消费电子还得涨 内存是最大推手",
-   "url": "https://finance.sina.com.cn/tech/roll/2026-12-25/doc-inkfhyfr6604985.shtml",
+   "title": "英国运营商沃达丰遭网络攻击，部分客户信息遭未授权访问",
+   "url": "https://finance.sina.com.cn/tech/digi/2026-12-28/doc-inkfrvsm4701496.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "芯片、智能眼镜、机器人……行业大咖畅谈智能穿戴未来",
-   "url": "https://finance.sina.com.cn/wm/2026-12-27/doc-inkfqynq5752539.shtml",
+   "title": "华硕破晓Air上手：质价比拉满的办公好手",
+   "url": "https://finance.sina.com.cn/tech/notebook/new/2026-12-28/doc-inkfshhf4607433.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "比亚迪：超300万天神之眼C用户OTA城市领航，软件及功能终身免费",
-   "url": "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqpwu5907477.shtml",
+   "title": "美妆集合店品牌WOW COLOUR被曝存“变相罚款”等用工争议，官方暂无回应",
+   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-28/doc-inkfrzyi4697403.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "比亚迪战略投资地平线，或出资约7.8亿港元",
-   "url": "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqpxf0702855.shtml",
+   "title": "西贝旗下“天边羊多”首店停业，官方暂无回应",
+   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-28/doc-inkfrzym5245235.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "遭黑客攻击？曝金蝶紧急要求关停银企直联支付服务，阻断资金“非授权支付”",
-   "url": "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqpxf0646477.shtml",
+   "title": "蔚来高管点名汽车圈大V：贼喊捉贼、祸水东引、借刀杀人",
+   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-28/doc-inkfrzyq6097429.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "中科闻歌ScienceOra接入中国科学院数学院智能体",
-   "url": "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqirc5194999.shtml",
+   "title": "零跑宣布完成百万销量目标，朱江明：明年目标140万辆，任命徐军为首任轮值CEO",
+   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-28/doc-inkfrvss6175963.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "协鑫集成联手德衡数据投建AIDC预制装备研发制造基地",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-27/doc-inkfpwzi5328676.shtml",
+   "title": "大疆竞业纠纷迎仲裁结果：取证目的及手段正当，前员工违约事实依法认定",
+   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-28/doc-inkfrvsm4708628.shtml",
    "source": "新浪科技"
   }
  ]
