@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-28 12:22",
+ "updatedAt": "2026-12-28 21:33",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-28 12:22",
+   "updateTime": "2026-12-28 21:33",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "【亚某爆料时间】【喜羊羊与灰太狼】S46赛季战令爆料来袭！",
-     "url": "https://www.bilibili.com/video/BV1PZ2WzyEU8",
-     "hot": 464466
+     "title": "《医闹失败》",
+     "url": "https://www.bilibili.com/video/BV1Fs2WzTEqC",
+     "hot": 685535
+    },
+    {
+     "title": "高市早苗这下玩大了",
+     "url": "https://www.bilibili.com/video/BV17B2jz5EYC",
+     "hot": 1024608
     },
     {
      "title": "复联5这么拍！影院炸了我都夸它响！",
      "url": "https://www.bilibili.com/video/BV1qo2LzGE4X",
-     "hot": 1814109
-    },
-    {
-     "title": "贝利亚奥特曼：第一集",
-     "url": "https://www.bilibili.com/video/BV1ct25z5Eo2",
-     "hot": 671196
-    },
-    {
-     "title": "假如你成了古偶剧里被连累的九族【AI全民制作人】",
-     "url": "https://www.bilibili.com/video/BV13X2EzkEmn",
-     "hot": 727919
-    },
-    {
-     "title": "⚡️骁龙完全体⚡️爆降10℃！8EE6能效暴力改造计划",
-     "url": "https://www.bilibili.com/video/BV1xp2jzsEt7",
-     "hot": 363946
-    },
-    {
-     "title": "隋坡的年度top10？！",
-     "url": "https://www.bilibili.com/video/BV1eT2EzVEDT",
-     "hot": 110479
-    },
-    {
-     "title": "手绘785张！跑起来吧鸣人！",
-     "url": "https://www.bilibili.com/video/BV1yH25z7EkD",
-     "hot": 1186943
-    },
-    {
-     "title": "普通人防呆指南",
-     "url": "https://www.bilibili.com/video/BV13RSjz5EmB",
-     "hot": 1708489
-    },
-    {
-     "title": "一口气了解2026全球经济",
-     "url": "https://www.bilibili.com/video/BV1ay2Gz9Eb3",
-     "hot": 704324
-    },
-    {
-     "title": "互相暗恋的爱情【可灵AI动画百万挑战赛】",
-     "url": "https://www.bilibili.com/video/BV1p42jzQEK7",
-     "hot": 333462
+     "hot": 3231327
     },
     {
      "title": "走到哪吃到哪，今天来尝尝价值六七万的蓝鳍金枪鱼，口感怎么样～",
      "url": "https://www.bilibili.com/video/BV1512jzzEEQ",
-     "hot": 614541
+     "hot": 1301713
     },
     {
-     "title": "【绝区零】「艾尔妲，一起玩游戏吧！」",
-     "url": "https://www.bilibili.com/video/BV1x92GzmE4A",
-     "hot": 245092
+     "title": "灭霸，你无法回去，也没人会再叫你扎啤",
+     "url": "https://www.bilibili.com/video/BV1Hh2EzoEXM",
+     "hot": 297287
+    },
+    {
+     "title": "取代人类后，AI发明了高级AI，普通AI怎么办？",
+     "url": "https://www.bilibili.com/video/BV1ab2LzaEat",
+     "hot": 344599
+    },
+    {
+     "title": "鱼换万物。弄哥烧烤",
+     "url": "https://www.bilibili.com/video/BV1yt2EzfE9r",
+     "hot": 251196
+    },
+    {
+     "title": "贝利亚奥特曼：第一集",
+     "url": "https://www.bilibili.com/video/BV1ct25z5Eo2",
+     "hot": 1452714
+    },
+    {
+     "title": "这段前奏,能让多少人在同一秒开口?《爱爱爱》20周年纪念视频丨HOPICO",
+     "url": "https://www.bilibili.com/video/BV1zs1fzFEyT",
+     "hot": 91190
+    },
+    {
+     "title": "【剧情】良医 第六季（2022）01【弗莱迪·海默 / 菲奥娜·嘉伯曼】",
+     "url": "https://www.bilibili.com/video/BV18ZUkz5Eth",
+     "hot": 254136
+    },
+    {
+     "title": "《绝区零》卡芙卡角色展示 | 蛛丝码迹",
+     "url": "https://www.bilibili.com/video/BV15gSjz5Eh5",
+     "hot": 833320
+    },
+    {
+     "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
+     "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
+     "hot": 405668
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "华硕破晓Air上手：质价比拉满的办公好手",
-   "url": "https://finance.sina.com.cn/tech/notebook/new/2026-12-28/doc-inkfshhf4607433.shtml",
+   "title": "72颗卫星满编，时空道宇的卫星物联网靠什么挣钱？",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfsxcz5190772.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "美妆集合店品牌WOW COLOUR被曝存“变相罚款”等用工争议，官方暂无回应",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-28/doc-inkfrzyi4697403.shtml",
+   "title": "中国科幻剧首次全球同步播出，《我们生活在南京》将上线优酷、Netflix",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfsxcz5187823.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "西贝旗下“天边羊多”首店停业，官方暂无回应",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-28/doc-inkfrzym5245235.shtml",
+   "title": "算法牵线，一“拍”即合！这场青年交友不尬聊",
+   "url": "https://finance.sina.com.cn/wm/2026-12-28/doc-inkftcmz0118898.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "蔚来高管点名汽车圈大V：贼喊捉贼、祸水东引、借刀杀人",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-28/doc-inkfrzyq6097429.shtml",
+   "title": "淘宝闪购王向平：持续夯实即时消费和本地商业数字化基础设施",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfsxeh1694701.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "零跑宣布完成百万销量目标，朱江明：明年目标140万辆，任命徐军为首任轮值CEO",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-28/doc-inkfrvss6175963.shtml",
+   "title": "拓竹回应员工涉大疆竞业纠纷：涉大疆竞业案员工将起诉，公司提供法律援助并承担费用",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfsxec0175151.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "大疆竞业纠纷迎仲裁结果：取证目的及手段正当，前员工违约事实依法认定",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-28/doc-inkfrvsm4708628.shtml",
+   "title": "笃正新能IPO拟募资17亿：储能产品涨价毛利率持续下滑 突击分红近3000万实控人家族收入囊中",
+   "url": "https://finance.sina.com.cn/stock/observe/2026-12-28/doc-inkfsswf0251920.shtml",
    "source": "新浪科技"
   }
  ]
