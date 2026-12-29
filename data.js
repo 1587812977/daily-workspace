@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-29 20:55",
+ "updatedAt": "2026-12-30 04:20",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-29 20:55",
+   "updateTime": "2026-12-30 04:20",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "《原神》安娜丝塔夏 动画MV -「雪落」",
-     "url": "https://www.bilibili.com/video/BV1QE1ZzLEP7",
-     "hot": 1241395
-    },
-    {
      "title": "Молчание",
      "url": "https://www.bilibili.com/video/BV16J1fzYEg1",
-     "hot": 1682710
+     "hot": 2148895
     },
     {
-     "title": "有福同享，粉丝先吃！为了请粉丝吃皇帝蟹，大澳龙，我包下了一个商场！",
-     "url": "https://www.bilibili.com/video/BV19oSEzSEM2",
-     "hot": 1775919
+     "title": "《原神》安娜丝塔夏 动画MV -「雪落」",
+     "url": "https://www.bilibili.com/video/BV1QE1ZzLEP7",
+     "hot": 1615938
     },
     {
-     "title": "《蓝色星原：旅谣》｜冬季特别 PV",
-     "url": "https://www.bilibili.com/video/BV18P2czpEvT",
-     "hot": 507539
+     "title": "《明日方舟：终末地》2.0全面革新「苍白的终结者」版本概念CG",
+     "url": "https://www.bilibili.com/video/BV1wD2KzxEMY",
+     "hot": 813689
     },
     {
-     "title": "利维坦：一场跨越十四年的深海重逢",
-     "url": "https://www.bilibili.com/video/BV1vr25zeEBR",
-     "hot": 2264901
+     "title": "不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚",
+     "url": "https://www.bilibili.com/video/BV1gE1ZzLE8B",
+     "hot": 476206
     },
     {
-     "title": "假如耄耋每次哈气智力翻倍",
-     "url": "https://www.bilibili.com/video/BV1Ta2Fz5E74",
-     "hot": 1245170
+     "title": "《明日方舟：终末地》2.0全面革新「苍白的终结者」版本PV",
+     "url": "https://www.bilibili.com/video/BV1FZ2MzbE1B",
+     "hot": 1567304
+    },
+    {
+     "title": "童年国漫大乱斗【年度动画巡礼】",
+     "url": "https://www.bilibili.com/video/BV1Es1fzcEb7",
+     "hot": 534546
     },
     {
      "title": "2026,你会如何描述这一年？",
      "url": "https://www.bilibili.com/video/BV1cv1ZzeER8",
-     "hot": 226334
+     "hot": 434768
+    },
+    {
+     "title": "舌尖上的中庭【绯铃角魔篇】【AI全民制作人】",
+     "url": "https://www.bilibili.com/video/BV1Xt2PzYEwc",
+     "hot": 466686
+    },
+    {
+     "title": "暖心小故事..",
+     "url": "https://www.bilibili.com/video/BV1j9UUz3Ed2",
+     "hot": 453453
+    },
+    {
+     "title": "抽象新闻：12月人类迷惑行为大赏（中）",
+     "url": "https://www.bilibili.com/video/BV1pe1ZzNE7b",
+     "hot": 1272931
     },
     {
      "title": "【苏星河】一个国产软件里，究竟塞了多少功能？",
      "url": "https://www.bilibili.com/video/BV1b42FzmEsU",
-     "hot": 712510
+     "hot": 902106
     },
     {
-     "title": "老实拍卖 很枯燥吧",
-     "url": "https://www.bilibili.com/video/BV1ST2czJELz",
-     "hot": 461156
-    },
-    {
-     "title": "我把千问大小姐做到了MC里",
-     "url": "https://www.bilibili.com/video/BV1GV1ZzUEDn",
-     "hot": 2100667
-    },
-    {
-     "title": "爆笑盘点2026最火智商税！让医生来卖，谁会是销冠？",
-     "url": "https://www.bilibili.com/video/BV1qb1fz4EvQ",
-     "hot": 664739
-    },
-    {
-     "title": "我是王八",
-     "url": "https://www.bilibili.com/video/BV1DP2czHE3V",
-     "hot": 700070
+     "title": "灭霸，你无法回去，也没人会再叫你扎啤",
+     "url": "https://www.bilibili.com/video/BV1Hh2EzoEXM",
+     "hot": 1111620
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
+   "title": "研究发现：美股企业内部人士利用信托规避赠与税，向继承人转移至少1780亿美元",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvnte1713926.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "谷歌测试环境遭入侵 部分AI模型代码被窃取",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvnta1118177.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "元点机器人M1第5000台下线交付，首次链路开放其自建人形机器人量产工厂",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvhmh1805894.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "OceanBase与穹彻智能达成战略合作，共建具身智能多模态数据底座",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvhky9728883.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "员工AI提效20%，组织为何没跟上？火山引擎给出五步解法",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvhky9723679.shtml",
+   "source": "新浪科技"
+  },
+  {
    "title": "百望股份：财税大模型领跑CTA测评，综合得分率92.46%",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvhme1191345.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "智平方发布并开源类脑具身大模型AlphaBrain 2.0",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvace5647518.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "具身智能赛道再添新军，踏界 Tager Robotics 完成数千万元天使轮融资",
-   "url": "https://finance.sina.com.cn/tech/it/2026-12-29/doc-inkfvack1792363.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "MARSHALL 携手艺术家独眼矮子推出 2027 羊年新春限定系列",
-   "url": "https://finance.sina.com.cn/tech/mobile/n/n/2026-12-29/doc-inkfvach1206397.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "2027年度“AI未来星”项目启动，猿编程CEO黄雨欣：让青少年真正成为AI的驾驭者",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvack1778283.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "京东宣布注资追觅后，追觅将642个商标出质给京东",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvaca9719787.shtml",
    "source": "新浪科技"
   }
  ]
