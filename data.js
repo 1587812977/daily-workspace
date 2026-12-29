@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-29 06:53",
+ "updatedAt": "2026-12-29 13:39",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-29 06:53",
+   "updateTime": "2026-12-29 13:39",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
+     "title": "《原神》安娜丝塔夏 动画MV -「雪落」",
+     "url": "https://www.bilibili.com/video/BV1QE1ZzLEP7",
+     "hot": 434141
+    },
+    {
      "title": "Молчание",
      "url": "https://www.bilibili.com/video/BV16J1fzYEg1",
-     "hot": 139188
+     "hot": 935224
     },
     {
      "title": "利维坦：一场跨越十四年的深海重逢",
      "url": "https://www.bilibili.com/video/BV1vr25zeEBR",
-     "hot": 570422
+     "hot": 1570202
     },
     {
-     "title": "番外篇：Lucius",
-     "url": "https://www.bilibili.com/video/BV1B11ZzoErR",
-     "hot": 488313
+     "title": "致 成 为 神 人 的 你",
+     "url": "https://www.bilibili.com/video/BV11u1fzgE7j",
+     "hot": 294705
     },
     {
-     "title": "贝利亚奥特曼：第一集",
-     "url": "https://www.bilibili.com/video/BV1ct25z5Eo2",
-     "hot": 1721398
+     "title": "《动物迷惑行为大赏336》",
+     "url": "https://www.bilibili.com/video/BV1E62EzDE83",
+     "hot": 1057612
     },
     {
-     "title": "灭霸，你无法回去，也没人会再叫你扎啤",
-     "url": "https://www.bilibili.com/video/BV1Hh2EzoEXM",
-     "hot": 520272
+     "title": "我把千问大小姐做到了MC里",
+     "url": "https://www.bilibili.com/video/BV1GV1ZzUEDn",
+     "hot": 1256555
     },
     {
-     "title": "《绝区零》卡芙卡角色展示 | 蛛丝码迹",
-     "url": "https://www.bilibili.com/video/BV15gSjz5Eh5",
-     "hot": 1014205
+     "title": "假如耄耋每次哈气智力翻倍",
+     "url": "https://www.bilibili.com/video/BV1Ta2Fz5E74",
+     "hot": 681873
     },
     {
-     "title": "【你尽管转生，真人】",
-     "url": "https://www.bilibili.com/video/BV1L22Ez2E56",
-     "hot": 632701
+     "title": "有福同享，粉丝先吃！为了请粉丝吃皇帝蟹，大澳龙，我包下了一个商场！",
+     "url": "https://www.bilibili.com/video/BV19oSEzSEM2",
+     "hot": 930718
     },
     {
-     "title": "这段前奏,能让多少人在同一秒开口?《爱爱爱》20周年纪念视频丨HOPICO",
-     "url": "https://www.bilibili.com/video/BV1zs1fzFEyT",
-     "hot": 255183
-    },
-    {
-     "title": "隋坡的年度top10？！",
-     "url": "https://www.bilibili.com/video/BV1eT2EzVEDT",
-     "hot": 636868
+     "title": "《医闹失败》",
+     "url": "https://www.bilibili.com/video/BV1Fs2WzTEqC",
+     "hot": 2001491
     },
     {
      "title": "【剧情】良医 第六季（2022）01【弗莱迪·海默 / 菲奥娜·嘉伯曼】",
      "url": "https://www.bilibili.com/video/BV18ZUkz5Eth",
-     "hot": 268921
+     "hot": 276415
     },
     {
-     "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
-     "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
-     "hot": 657334
+     "title": "抽象新闻：12月人类迷惑行为大赏（中）",
+     "url": "https://www.bilibili.com/video/BV1pe1ZzNE7b",
+     "hot": 622892
     },
     {
-     "title": "普通人防呆指南",
-     "url": "https://www.bilibili.com/video/BV13RSjz5EmB",
-     "hot": 2325651
+     "title": "【苏星河】一个国产软件里，究竟塞了多少功能？",
+     "url": "https://www.bilibili.com/video/BV1b42FzmEsU",
+     "hot": 380518
     }
    ]
   }
@@ -550,63 +550,63 @@ var WB_DATA = {
  ],
  "techNews": [
   {
-   "title": "2600亿元资本到账！工行、农行同日定增，六大行注资完成",
-   "url": "https://finance.sina.com.cn/money/bank/bank_hydt/2026-12-28/doc-inkfrvsm4693083.shtml",
+   "title": "全网炸锅！Claude客户端内置木马被发现，A社远程激活，全盘扫描",
+   "url": "https://finance.sina.com.cn/wm/2026-12-29/doc-inkftyrq9911696.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "2027科技金融的三道必答题",
-   "url": "https://finance.sina.com.cn/money/bank/bank_hydt/2026-12-28/doc-inkfrvsr0270147.shtml",
+   "title": "AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuexm4747467.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "全隐藏式门把手即将退出市场！新国标2027年1月1日执行 断电后必须能机械开门等",
-   "url": "https://finance.sina.com.cn/tech/discovery/2026-12-28/doc-inkfrrkp4769287.shtml",
+   "title": "OpenAI让iPhone用户造App，苹果审核员要头大了",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuexn9798835.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "谷歌将于 2027 年 1 月停用 Gmail 网页版“检查其他账户的邮件”及“Gmailify”2 项功能",
-   "url": "https://finance.sina.com.cn/tech/digi/2026-12-28/doc-inkfrrkp4772107.shtml",
+   "title": "又一个难题被「彻底解决」？这次轮到了KV Cache",
+   "url": "https://finance.sina.com.cn/wm/2026-12-29/doc-inkftiua1567042.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "给安卓平板装上苹果系统！OPPO Pad Mini移植macOS迎重大更新：更流畅 更省电",
-   "url": "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrvsp5279018.shtml",
+   "title": "联想阿木回应“AI大睡论”：睡不了大觉 AI不是用来减人的",
+   "url": "https://finance.sina.com.cn/roll/2026-12-29/doc-inkftyrs5711873.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "英国运营商沃达丰遭网络攻击，部分客户信息遭未授权访问",
-   "url": "https://finance.sina.com.cn/tech/digi/2026-12-28/doc-inkfrvsm4701496.shtml",
+   "title": "美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkftyru1344120.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "72颗卫星满编，时空道宇的卫星物联网靠什么挣钱？",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfsxcz5190772.shtml",
+   "title": "传西山居开启较大幅度裁员，CEO郭炜炜此前已离职",
+   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-29/doc-inkfumfk9827682.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "中国科幻剧首次全球同步播出，《我们生活在南京》将上线优酷、Netflix",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfsxcz5187823.shtml",
+   "title": "联想戴炜：联想万全（酒泉）混合词元工厂发布，让能源优势转化为绿色高效的词元供给",
+   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-29/doc-inkfumfs1877663.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "算法牵线，一“拍”即合！这场青年交友不尬聊",
-   "url": "https://finance.sina.com.cn/wm/2026-12-28/doc-inkftcmz0118898.shtml",
+   "title": "摩尔线程宣布全国产化“庐山”工程，展出首张“晶圆”产品",
+   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-29/doc-inkfumfq1275552.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "淘宝闪购王向平：持续夯实即时消费和本地商业数字化基础设施",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfsxeh1694701.shtml",
+   "title": "大疆穿戴相机一年登顶全球第一，新一代 Osmo Nano 2 定档 1 月 7 日",
+   "url": "https://finance.sina.com.cn/tech/digi/dc/n/2026-12-29/doc-inkfumfn5645395.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "拓竹回应员工涉大疆竞业纠纷：涉大疆竞业案员工将起诉，公司提供法律援助并承担费用",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfsxec0175151.shtml",
+   "title": "摩尔线程发布推理GPU T1000及超节点C32，性能比肩PRO 5XXX",
+   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-29/doc-inkfumfn5640011.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "笃正新能IPO拟募资17亿：储能产品涨价毛利率持续下滑 突击分红近3000万实控人家族收入囊中",
-   "url": "https://finance.sina.com.cn/stock/observe/2026-12-28/doc-inkfsswf0251920.shtml",
+   "title": "蚂蚁灵波完成60亿元A轮融资，将加大具身原生基础模型研发投入及商业化落地",
+   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-29/doc-inkfuexm4859295.shtml",
    "source": "新浪科技"
   }
  ]
