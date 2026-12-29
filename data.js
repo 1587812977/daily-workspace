@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-29 13:39",
+ "updatedAt": "2026-12-29 20:55",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-29 13:39",
+   "updateTime": "2026-12-29 20:55",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
      "title": "《原神》安娜丝塔夏 动画MV -「雪落」",
      "url": "https://www.bilibili.com/video/BV1QE1ZzLEP7",
-     "hot": 434141
+     "hot": 1241395
     },
     {
      "title": "Молчание",
      "url": "https://www.bilibili.com/video/BV16J1fzYEg1",
-     "hot": 935224
-    },
-    {
-     "title": "利维坦：一场跨越十四年的深海重逢",
-     "url": "https://www.bilibili.com/video/BV1vr25zeEBR",
-     "hot": 1570202
-    },
-    {
-     "title": "致 成 为 神 人 的 你",
-     "url": "https://www.bilibili.com/video/BV11u1fzgE7j",
-     "hot": 294705
-    },
-    {
-     "title": "《动物迷惑行为大赏336》",
-     "url": "https://www.bilibili.com/video/BV1E62EzDE83",
-     "hot": 1057612
-    },
-    {
-     "title": "我把千问大小姐做到了MC里",
-     "url": "https://www.bilibili.com/video/BV1GV1ZzUEDn",
-     "hot": 1256555
-    },
-    {
-     "title": "假如耄耋每次哈气智力翻倍",
-     "url": "https://www.bilibili.com/video/BV1Ta2Fz5E74",
-     "hot": 681873
+     "hot": 1682710
     },
     {
      "title": "有福同享，粉丝先吃！为了请粉丝吃皇帝蟹，大澳龙，我包下了一个商场！",
      "url": "https://www.bilibili.com/video/BV19oSEzSEM2",
-     "hot": 930718
+     "hot": 1775919
     },
     {
-     "title": "《医闹失败》",
-     "url": "https://www.bilibili.com/video/BV1Fs2WzTEqC",
-     "hot": 2001491
+     "title": "《蓝色星原：旅谣》｜冬季特别 PV",
+     "url": "https://www.bilibili.com/video/BV18P2czpEvT",
+     "hot": 507539
     },
     {
-     "title": "【剧情】良医 第六季（2022）01【弗莱迪·海默 / 菲奥娜·嘉伯曼】",
-     "url": "https://www.bilibili.com/video/BV18ZUkz5Eth",
-     "hot": 276415
+     "title": "利维坦：一场跨越十四年的深海重逢",
+     "url": "https://www.bilibili.com/video/BV1vr25zeEBR",
+     "hot": 2264901
     },
     {
-     "title": "抽象新闻：12月人类迷惑行为大赏（中）",
-     "url": "https://www.bilibili.com/video/BV1pe1ZzNE7b",
-     "hot": 622892
+     "title": "假如耄耋每次哈气智力翻倍",
+     "url": "https://www.bilibili.com/video/BV1Ta2Fz5E74",
+     "hot": 1245170
+    },
+    {
+     "title": "2026,你会如何描述这一年？",
+     "url": "https://www.bilibili.com/video/BV1cv1ZzeER8",
+     "hot": 226334
     },
     {
      "title": "【苏星河】一个国产软件里，究竟塞了多少功能？",
      "url": "https://www.bilibili.com/video/BV1b42FzmEsU",
-     "hot": 380518
+     "hot": 712510
+    },
+    {
+     "title": "老实拍卖 很枯燥吧",
+     "url": "https://www.bilibili.com/video/BV1ST2czJELz",
+     "hot": 461156
+    },
+    {
+     "title": "我把千问大小姐做到了MC里",
+     "url": "https://www.bilibili.com/video/BV1GV1ZzUEDn",
+     "hot": 2100667
+    },
+    {
+     "title": "爆笑盘点2026最火智商税！让医生来卖，谁会是销冠？",
+     "url": "https://www.bilibili.com/video/BV1qb1fz4EvQ",
+     "hot": 664739
+    },
+    {
+     "title": "我是王八",
+     "url": "https://www.bilibili.com/video/BV1DP2czHE3V",
+     "hot": 700070
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "传西山居开启较大幅度裁员，CEO郭炜炜此前已离职",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-29/doc-inkfumfk9827682.shtml",
+   "title": "百望股份：财税大模型领跑CTA测评，综合得分率92.46%",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvhme1191345.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "联想戴炜：联想万全（酒泉）混合词元工厂发布，让能源优势转化为绿色高效的词元供给",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-29/doc-inkfumfs1877663.shtml",
+   "title": "智平方发布并开源类脑具身大模型AlphaBrain 2.0",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvace5647518.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "摩尔线程宣布全国产化“庐山”工程，展出首张“晶圆”产品",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-29/doc-inkfumfq1275552.shtml",
+   "title": "具身智能赛道再添新军，踏界 Tager Robotics 完成数千万元天使轮融资",
+   "url": "https://finance.sina.com.cn/tech/it/2026-12-29/doc-inkfvack1792363.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "大疆穿戴相机一年登顶全球第一，新一代 Osmo Nano 2 定档 1 月 7 日",
-   "url": "https://finance.sina.com.cn/tech/digi/dc/n/2026-12-29/doc-inkfumfn5645395.shtml",
+   "title": "MARSHALL 携手艺术家独眼矮子推出 2027 羊年新春限定系列",
+   "url": "https://finance.sina.com.cn/tech/mobile/n/n/2026-12-29/doc-inkfvach1206397.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "摩尔线程发布推理GPU T1000及超节点C32，性能比肩PRO 5XXX",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-29/doc-inkfumfn5640011.shtml",
+   "title": "2027年度“AI未来星”项目启动，猿编程CEO黄雨欣：让青少年真正成为AI的驾驭者",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvack1778283.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "蚂蚁灵波完成60亿元A轮融资，将加大具身原生基础模型研发投入及商业化落地",
-   "url": "https://finance.sina.com.cn/tech/shenji/2026-12-29/doc-inkfuexm4859295.shtml",
+   "title": "京东宣布注资追觅后，追觅将642个商标出质给京东",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvaca9719787.shtml",
    "source": "新浪科技"
   }
  ]
