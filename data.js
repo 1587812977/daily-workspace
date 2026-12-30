@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-30 20:07",
+ "updatedAt": "2026-12-31 03:50",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-30 20:07",
+   "updateTime": "2026-12-31 03:50",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
      "title": "羊村第六季（1）",
      "url": "https://www.bilibili.com/video/BV1Fr2rzJEni",
-     "hot": 390400
+     "hot": 1259766
     },
     {
-     "title": "《原神》特别EP -「雪落」MV",
-     "url": "https://www.bilibili.com/video/BV1jH2KzLEki",
-     "hot": 1342251
+     "title": "细品一下最近的评论区，完全绷不住",
+     "url": "https://www.bilibili.com/video/BV14U2kzYEmc",
+     "hot": 856117
     },
     {
-     "title": "🔔他予回声StarToU |「PH:X」实机舞台",
-     "url": "https://www.bilibili.com/video/BV18h2PzhEx9",
-     "hot": 837137
+     "title": "在你首页上躺一会",
+     "url": "https://www.bilibili.com/video/BV1Yw22znEgh",
+     "hot": 586143
     },
     {
      "title": "【独家】《三体短篇集：平行之境》第3集 弥望塔【12月国创】",
      "url": "https://www.bilibili.com/video/BV14PSKzBEpX",
-     "hot": 626050
-    },
-    {
-     "title": "假如king的帝王引擎真实存在第三集---初相遇",
-     "url": "https://www.bilibili.com/video/BV1XD2Tz5Ez1",
-     "hot": 731649
-    },
-    {
-     "title": "不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚",
-     "url": "https://www.bilibili.com/video/BV1gE1ZzLE8B",
-     "hot": 1475304
+     "hot": 946689
     },
     {
      "title": "地图上显示倒闭的希望小学，还有24个学生和一个“不靠谱”的校长",
      "url": "https://www.bilibili.com/video/BV1AQ2MzYESY",
-     "hot": 716925
+     "hot": 1457576
     },
     {
-     "title": "《假如你是一个成纤维细胞》主人手一痒抠下痂，你又白干了？",
-     "url": "https://www.bilibili.com/video/BV1Kt2TzcEu7",
-     "hot": 1492601
+     "title": "她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】",
+     "url": "https://www.bilibili.com/video/BV1JU2wz3Exb",
+     "hot": 1262839
     },
     {
-     "title": "🍬全听过的也是神人了🍬",
-     "url": "https://www.bilibili.com/video/BV1a22AzhEv5",
-     "hot": 684715
+     "title": "《原神》特别EP -「雪落」MV",
+     "url": "https://www.bilibili.com/video/BV1jH2KzLEki",
+     "hot": 1716793
+    },
+    {
+     "title": "《绝区零》世界观PV | 旧都重建计划",
+     "url": "https://www.bilibili.com/video/BV14u2kzFEwL",
+     "hot": 703006
+    },
+    {
+     "title": "网上下的盗版复仇者联盟4",
+     "url": "https://www.bilibili.com/video/BV1Rg2uzJETB",
+     "hot": 1007130
     },
     {
      "title": "【奥德赛】马特·达蒙又要回家了",
      "url": "https://www.bilibili.com/video/BV1seU2zjE98",
-     "hot": 1907129
+     "hot": 2456665
     },
     {
-     "title": "暖心小故事3..",
-     "url": "https://www.bilibili.com/video/BV1bn2uzCEk9",
-     "hot": 593857
+     "title": "根本没有这样的超次元姐妹！！【绝区零×星穹铁道】",
+     "url": "https://www.bilibili.com/video/BV17W2MzQEww",
+     "hot": 599610
     },
     {
-     "title": "30天，我们为1200公里外的女孩改造了一台代步车",
-     "url": "https://www.bilibili.com/video/BV1KaSTzuENZ",
-     "hot": 1310836
+     "title": "在这个小镇上，每个人都必须串康神",
+     "url": "https://www.bilibili.com/video/BV1q22uzRE6V",
+     "hot": 817299
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "MiniMax 披露内部 AI 攻防实践，推出网络安全解决方案",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfxmkh1348192.shtml",
+   "title": "马斯克：主动停用Anthropic模型 目前双方争端已解决",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyafw0593744.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "豆包公关负责人刘星：字节最近获得的国产算力未用于Seedance推理",
-   "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfxmke0741634.shtml",
+   "title": "马斯克回应：纽约时报撒谎 是我方主动暂停使用 Anthropic",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyafy1172158.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "申启纪元CEO倪飞：AI和游戏是战略主线，正持续推进搭载豆包手机助手的新产品",
-   "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfxmkh1321257.shtml",
+   "title": "纽约汇市：美元触及2025年4月2日以来最高水平 日元走强",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyafw0590459.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "使用8元套餐被移动推销电话称作低端客户，中国移动客服回应",
-   "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfxmiy9261240.shtml",
+   "title": "谷歌发布正式报告：Gemini遭黑客入侵事件具有重大性",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyafu4964100.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "坚果手机：云相册将于2027年3月停止服务，此后数据将面临删除或匿名化",
-   "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfxmkh1314670.shtml",
+   "title": "开云CEO为称古驰大客户是“疯子”的言论公开道歉 承认自己言辞过火",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyafu4947665.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "黄仁勋豪捐20亿，下血本了",
-   "url": "https://finance.sina.com.cn/tech/csj/2026-12-30/doc-inkfxfak1413202.shtml",
+   "title": "SpaceX据报秘密使用Anthropic模型训练Grok 访问权限已遭切断",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyafw0568432.shtml",
    "source": "新浪科技"
   }
  ]
