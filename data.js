@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-30 12:39",
+ "updatedAt": "2026-12-30 20:07",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-30 12:39",
+   "updateTime": "2026-12-30 20:07",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "舌尖上的中庭【绯铃角魔篇】【AI全民制作人】",
-     "url": "https://www.bilibili.com/video/BV1Xt2PzYEwc",
-     "hot": 929983
+     "title": "羊村第六季（1）",
+     "url": "https://www.bilibili.com/video/BV1Fr2rzJEni",
+     "hot": 390400
     },
     {
-     "title": "不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚",
-     "url": "https://www.bilibili.com/video/BV1gE1ZzLE8B",
-     "hot": 948277
+     "title": "《原神》特别EP -「雪落」MV",
+     "url": "https://www.bilibili.com/video/BV1jH2KzLEki",
+     "hot": 1342251
     },
     {
-     "title": "地图上显示倒闭的希望小学，还有24个学生和一个“不靠谱”的校长",
-     "url": "https://www.bilibili.com/video/BV1AQ2MzYESY",
-     "hot": 288146
+     "title": "🔔他予回声StarToU |「PH:X」实机舞台",
+     "url": "https://www.bilibili.com/video/BV18h2PzhEx9",
+     "hot": 837137
     },
     {
-     "title": "真正的埃及人怎么看《替法老疼的人》",
-     "url": "https://www.bilibili.com/video/BV1jT2uzpEqU",
-     "hot": 417067
-    },
-    {
-     "title": "她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】",
-     "url": "https://www.bilibili.com/video/BV1JU2wz3Exb",
-     "hot": 326694
-    },
-    {
-     "title": "《明日方舟：终末地》「一周年庆典」纪念曲《Symphony》",
-     "url": "https://www.bilibili.com/video/BV1uB2MzGEUJ",
-     "hot": 535388
-    },
-    {
-     "title": "我是王八",
-     "url": "https://www.bilibili.com/video/BV1DP2czHE3V",
-     "hot": 1351970
-    },
-    {
-     "title": "看起来很忙就可以了#老外#让老外感受中国文化",
-     "url": "https://www.bilibili.com/video/BV1dA2NzBENi",
-     "hot": 1246123
-    },
-    {
-     "title": "2026,你会如何描述这一年？",
-     "url": "https://www.bilibili.com/video/BV1cv1ZzeER8",
-     "hot": 597418
-    },
-    {
-     "title": "个人原创志怪动画《成仙》开番了",
-     "url": "https://www.bilibili.com/video/BV1je2WzcEtq",
-     "hot": 597043
-    },
-    {
-     "title": "原来卡芙卡是这么捡到流萤的？！【崩铁二创】",
-     "url": "https://www.bilibili.com/video/BV1gE1ZzLEV5",
-     "hot": 584806
+     "title": "【独家】《三体短篇集：平行之境》第3集 弥望塔【12月国创】",
+     "url": "https://www.bilibili.com/video/BV14PSKzBEpX",
+     "hot": 626050
     },
     {
      "title": "假如king的帝王引擎真实存在第三集---初相遇",
      "url": "https://www.bilibili.com/video/BV1XD2Tz5Ez1",
-     "hot": 240821
+     "hot": 731649
+    },
+    {
+     "title": "不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚",
+     "url": "https://www.bilibili.com/video/BV1gE1ZzLE8B",
+     "hot": 1475304
+    },
+    {
+     "title": "地图上显示倒闭的希望小学，还有24个学生和一个“不靠谱”的校长",
+     "url": "https://www.bilibili.com/video/BV1AQ2MzYESY",
+     "hot": 716925
+    },
+    {
+     "title": "《假如你是一个成纤维细胞》主人手一痒抠下痂，你又白干了？",
+     "url": "https://www.bilibili.com/video/BV1Kt2TzcEu7",
+     "hot": 1492601
+    },
+    {
+     "title": "🍬全听过的也是神人了🍬",
+     "url": "https://www.bilibili.com/video/BV1a22AzhEv5",
+     "hot": 684715
+    },
+    {
+     "title": "【奥德赛】马特·达蒙又要回家了",
+     "url": "https://www.bilibili.com/video/BV1seU2zjE98",
+     "hot": 1907129
+    },
+    {
+     "title": "暖心小故事3..",
+     "url": "https://www.bilibili.com/video/BV1bn2uzCEk9",
+     "hot": 593857
+    },
+    {
+     "title": "30天，我们为1200公里外的女孩改造了一台代步车",
+     "url": "https://www.bilibili.com/video/BV1KaSTzuENZ",
+     "hot": 1310836
     }
    ]
   }
@@ -580,33 +580,33 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "美图回应“美图秀秀借35000还42000”：金融产品已于今年5月全部下架，历史问题将协助解决",
-   "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwqes1478431.shtml",
+   "title": "MiniMax 披露内部 AI 攻防实践，推出网络安全解决方案",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfxmkh1348192.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "华为徐直军：持续干部迭代和新陈代谢，对于不胜任的干部及时调整",
-   "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwqen5271607.shtml",
+   "title": "豆包公关负责人刘星：字节最近获得的国产算力未用于Seedance推理",
+   "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfxmke0741634.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "华为徐直军：客户没有义务为华为的生存和发展买单，保持谦虚谨慎，绝不能自我膨胀",
-   "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwqek9424074.shtml",
+   "title": "申启纪元CEO倪飞：AI和游戏是战略主线，正持续推进搭载豆包手机助手的新产品",
+   "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfxmkh1321257.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "华为徐直军：加强战略聚焦和商业闭环，该投入的投足，该收缩的收缩，该关闭的关闭",
-   "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwqes1463189.shtml",
+   "title": "使用8元套餐被移动推销电话称作低端客户，中国移动客服回应",
+   "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfxmiy9261240.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "中国飞鹤总裁蔡方良辞任，2026上半年归母净利润同比下降超16%",
-   "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwqek9408874.shtml",
+   "title": "坚果手机：云相册将于2027年3月停止服务，此后数据将面临删除或匿名化",
+   "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfxmkh1314670.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "华为徐直军：2026年销售收入预计超过1万亿元，创历史新高",
-   "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwqek9408419.shtml",
+   "title": "黄仁勋豪捐20亿，下血本了",
+   "url": "https://finance.sina.com.cn/tech/csj/2026-12-30/doc-inkfxfak1413202.shtml",
    "source": "新浪科技"
   }
  ]
