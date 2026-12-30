@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-30 04:20",
+ "updatedAt": "2026-12-30 12:39",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-30 04:20",
+   "updateTime": "2026-12-30 12:39",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "Молчание",
-     "url": "https://www.bilibili.com/video/BV16J1fzYEg1",
-     "hot": 2148895
-    },
-    {
-     "title": "《原神》安娜丝塔夏 动画MV -「雪落」",
-     "url": "https://www.bilibili.com/video/BV1QE1ZzLEP7",
-     "hot": 1615938
-    },
-    {
-     "title": "《明日方舟：终末地》2.0全面革新「苍白的终结者」版本概念CG",
-     "url": "https://www.bilibili.com/video/BV1wD2KzxEMY",
-     "hot": 813689
+     "title": "舌尖上的中庭【绯铃角魔篇】【AI全民制作人】",
+     "url": "https://www.bilibili.com/video/BV1Xt2PzYEwc",
+     "hot": 929983
     },
     {
      "title": "不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚",
      "url": "https://www.bilibili.com/video/BV1gE1ZzLE8B",
-     "hot": 476206
+     "hot": 948277
     },
     {
-     "title": "《明日方舟：终末地》2.0全面革新「苍白的终结者」版本PV",
-     "url": "https://www.bilibili.com/video/BV1FZ2MzbE1B",
-     "hot": 1567304
+     "title": "地图上显示倒闭的希望小学，还有24个学生和一个“不靠谱”的校长",
+     "url": "https://www.bilibili.com/video/BV1AQ2MzYESY",
+     "hot": 288146
     },
     {
-     "title": "童年国漫大乱斗【年度动画巡礼】",
-     "url": "https://www.bilibili.com/video/BV1Es1fzcEb7",
-     "hot": 534546
+     "title": "真正的埃及人怎么看《替法老疼的人》",
+     "url": "https://www.bilibili.com/video/BV1jT2uzpEqU",
+     "hot": 417067
+    },
+    {
+     "title": "她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】",
+     "url": "https://www.bilibili.com/video/BV1JU2wz3Exb",
+     "hot": 326694
+    },
+    {
+     "title": "《明日方舟：终末地》「一周年庆典」纪念曲《Symphony》",
+     "url": "https://www.bilibili.com/video/BV1uB2MzGEUJ",
+     "hot": 535388
+    },
+    {
+     "title": "我是王八",
+     "url": "https://www.bilibili.com/video/BV1DP2czHE3V",
+     "hot": 1351970
+    },
+    {
+     "title": "看起来很忙就可以了#老外#让老外感受中国文化",
+     "url": "https://www.bilibili.com/video/BV1dA2NzBENi",
+     "hot": 1246123
     },
     {
      "title": "2026,你会如何描述这一年？",
      "url": "https://www.bilibili.com/video/BV1cv1ZzeER8",
-     "hot": 434768
+     "hot": 597418
     },
     {
-     "title": "舌尖上的中庭【绯铃角魔篇】【AI全民制作人】",
-     "url": "https://www.bilibili.com/video/BV1Xt2PzYEwc",
-     "hot": 466686
+     "title": "个人原创志怪动画《成仙》开番了",
+     "url": "https://www.bilibili.com/video/BV1je2WzcEtq",
+     "hot": 597043
     },
     {
-     "title": "暖心小故事..",
-     "url": "https://www.bilibili.com/video/BV1j9UUz3Ed2",
-     "hot": 453453
+     "title": "原来卡芙卡是这么捡到流萤的？！【崩铁二创】",
+     "url": "https://www.bilibili.com/video/BV1gE1ZzLEV5",
+     "hot": 584806
     },
     {
-     "title": "抽象新闻：12月人类迷惑行为大赏（中）",
-     "url": "https://www.bilibili.com/video/BV1pe1ZzNE7b",
-     "hot": 1272931
-    },
-    {
-     "title": "【苏星河】一个国产软件里，究竟塞了多少功能？",
-     "url": "https://www.bilibili.com/video/BV1b42FzmEsU",
-     "hot": 902106
-    },
-    {
-     "title": "灭霸，你无法回去，也没人会再叫你扎啤",
-     "url": "https://www.bilibili.com/video/BV1Hh2EzoEXM",
-     "hot": 1111620
+     "title": "假如king的帝王引擎真实存在第三集---初相遇",
+     "url": "https://www.bilibili.com/video/BV1XD2Tz5Ez1",
+     "hot": 240821
     }
    ]
   }
@@ -550,63 +550,63 @@ var WB_DATA = {
  ],
  "techNews": [
   {
-   "title": "全网炸锅！Claude客户端内置木马被发现，A社远程激活，全盘扫描",
-   "url": "https://finance.sina.com.cn/wm/2026-12-29/doc-inkftyrq9911696.shtml",
+   "title": "AI 2026：国产智能乘势而兴",
+   "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-30/doc-inkfvsyu9617936.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuexm4747467.shtml",
+   "title": "奥尔特曼等五大AI巨头将齐赴国会！美国监管风向或迎转变",
+   "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-30/doc-inkfwcqs5273129.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "OpenAI让iPhone用户造App，苹果审核员要头大了",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuexn9798835.shtml",
+   "title": "FBI正在调查谷歌遭受的网络攻击",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvxhw0984277.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "又一个难题被「彻底解决」？这次轮到了KV Cache",
-   "url": "https://finance.sina.com.cn/wm/2026-12-29/doc-inkftiua1567042.shtml",
+   "title": "特斯拉长期空头体验Cybercab后转为看多，但仍“讨厌马斯克”",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwiwu1452818.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "联想阿木回应“AI大睡论”：睡不了大觉 AI不是用来减人的",
-   "url": "https://finance.sina.com.cn/roll/2026-12-29/doc-inkftyrs5711873.shtml",
+   "title": "明年买新能源车必看！“国补”最高2万元",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwcqw1504207.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkftyru1344120.shtml",
+   "title": "谷歌称黑客窃取了两款Gemini模型代码，正与FBI合作追查攻击者",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvsyw5468756.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "研究发现：美股企业内部人士利用信托规避赠与税，向继承人转移至少1780亿美元",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvnte1713926.shtml",
+   "title": "美图回应“美图秀秀借35000还42000”：金融产品已于今年5月全部下架，历史问题将协助解决",
+   "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwqes1478431.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "谷歌测试环境遭入侵 部分AI模型代码被窃取",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvnta1118177.shtml",
+   "title": "华为徐直军：持续干部迭代和新陈代谢，对于不胜任的干部及时调整",
+   "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwqen5271607.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "元点机器人M1第5000台下线交付，首次链路开放其自建人形机器人量产工厂",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvhmh1805894.shtml",
+   "title": "华为徐直军：客户没有义务为华为的生存和发展买单，保持谦虚谨慎，绝不能自我膨胀",
+   "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwqek9424074.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "OceanBase与穹彻智能达成战略合作，共建具身智能多模态数据底座",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvhky9728883.shtml",
+   "title": "华为徐直军：加强战略聚焦和商业闭环，该投入的投足，该收缩的收缩，该关闭的关闭",
+   "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwqes1463189.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "员工AI提效20%，组织为何没跟上？火山引擎给出五步解法",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvhky9723679.shtml",
+   "title": "中国飞鹤总裁蔡方良辞任，2026上半年归母净利润同比下降超16%",
+   "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwqek9408874.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "百望股份：财税大模型领跑CTA测评，综合得分率92.46%",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvhme1191345.shtml",
+   "title": "华为徐直军：2026年销售收入预计超过1万亿元，创历史新高",
+   "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwqek9408419.shtml",
    "source": "新浪科技"
   }
  ]
