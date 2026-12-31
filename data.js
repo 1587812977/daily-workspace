@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-31 20:36",
+ "updatedAt": "2027-01-01 04:06",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-31 20:36",
+   "updateTime": "2027-01-01 04:06",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "【原创国风动画】-《娘，别烧钱了》老娘烧了八年纸钱，才发现收钱的竟是偷走儿子脸的恶鬼！ #国风 #国漫 #原创动画",
-     "url": "https://www.bilibili.com/video/BV1s52gziE71",
-     "hot": 1703388
-    },
-    {
-     "title": "《猫咪代码详解》",
-     "url": "https://www.bilibili.com/video/BV1xV2yzNEgS",
-     "hot": 1403322
-    },
-    {
-     "title": "【独家】《第一序列 第二季》第4集 壁垒之内【12月国创】",
-     "url": "https://www.bilibili.com/video/BV1Xu2TzGEWv",
-     "hot": 558479
-    },
-    {
-     "title": "《明日方舟：终末地》2.0版本实机展示",
-     "url": "https://www.bilibili.com/video/BV1FM21zbExA",
-     "hot": 172550
+     "title": "【4K 60帧】战歌响起！五月天阿信×BLG战队惊喜联动，《倔强》唱出永不服输的热血【2026B站跨年晚会单品】",
+     "url": "https://www.bilibili.com/video/BV1Af2yzeEkc",
+     "hot": 415272
     },
     {
      "title": "“出生那年，我80岁”——《如果人生反着过》",
      "url": "https://www.bilibili.com/video/BV1rv2rzpEYd",
-     "hot": 528601
+     "hot": 1245776
     },
     {
-     "title": "一部温暖又治愈的法国佳作，我们总以为自己看懂了世界，却常常看不清身边最亲近的人",
-     "url": "https://www.bilibili.com/video/BV1eX2CzUEUu",
-     "hot": 1030588
+     "title": "严苛的训练几乎要了冰岛人的命 | 元旦快乐！【KARDS】",
+     "url": "https://www.bilibili.com/video/BV15k2xzYEwQ",
+     "hot": 268785
     },
     {
-     "title": "地球其实是蛋糕做的",
-     "url": "https://www.bilibili.com/video/BV1pJ2yzcEjX",
-     "hot": 1782731
+     "title": "【独家】《第一序列 第二季》第4集 壁垒之内【12月国创】",
+     "url": "https://www.bilibili.com/video/BV1Xu2TzGEWv",
+     "hot": 702916
     },
     {
-     "title": "一条视频看2026：中美要“独立”，小国争列强，AI解放谁？【王骁年度分享丨存档2026】",
-     "url": "https://www.bilibili.com/video/BV1aK2UzxEdd",
-     "hot": 563268
+     "title": "《猫咪代码详解》",
+     "url": "https://www.bilibili.com/video/BV1xV2yzNEgS",
+     "hot": 2850820
     },
     {
-     "title": "[UT]在这个世界上，不是杀人，就是被杀！Opus5.6",
-     "url": "https://www.bilibili.com/video/BV1iy2TzEERg",
-     "hot": 633570
+     "title": "《蓝色星原：旅谣》1.1版本PV | 吹向未来的风",
+     "url": "https://www.bilibili.com/video/BV1hA22zSEsG",
+     "hot": 584550
     },
     {
-     "title": "《Fix you》",
-     "url": "https://www.bilibili.com/video/BV1DG2zz8Euw",
-     "hot": 681845
+     "title": "震撼首发！世界上第一个三角形涟漪！！",
+     "url": "https://www.bilibili.com/video/BV15A2xzFEeF",
+     "hot": 450541
     },
     {
-     "title": "终极预告！全体集合！共赴这场每年一次的宇宙级狂欢！【2026B站跨年晚会】",
-     "url": "https://www.bilibili.com/video/BV11T2MzYEUE",
-     "hot": 932216
+     "title": "【原创国风动画】-《娘，别烧钱了》老娘烧了八年纸钱，才发现收钱的竟是偷走儿子脸的恶鬼！ #国风 #国漫 #原创动画",
+     "url": "https://www.bilibili.com/video/BV1s52gziE71",
+     "hot": 2471162
     },
     {
-     "title": "在这个小镇上，每个人都必须串康神",
-     "url": "https://www.bilibili.com/video/BV1q22uzRE6V",
-     "hot": 2001982
+     "title": "《绝区零》世界观PV | 旧都重建计划",
+     "url": "https://www.bilibili.com/video/BV14u2kzFEwL",
+     "hot": 2262925
+    },
+    {
+     "title": "这又是谁的高考对手",
+     "url": "https://www.bilibili.com/video/BV1yV2yzNEbe",
+     "hot": 1756522
+    },
+    {
+     "title": "伊利携周深独家共创歌曲《Yilili！一起干杯》",
+     "url": "https://www.bilibili.com/video/BV15N2tziEib",
+     "hot": 867066
+    },
+    {
+     "title": "第一篇章完结：往前走，别回头",
+     "url": "https://www.bilibili.com/video/BV1wV2QzEEKm",
+     "hot": 659697
     }
    ]
   }
@@ -585,6 +585,11 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
+   "title": "Manifold AI流形空间获超3亿元A1轮融资，中关村科学城基金等出资",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzuqw8862607.shtml",
+   "source": "新浪科技"
+  },
+  {
    "title": "最高降1000元！国补退场手机厂商开启促销",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzure0850272.shtml",
    "source": "新浪科技"
@@ -602,11 +607,6 @@ var WB_DATA = {
   {
    "title": "独家|中国电信一子公司全员绩效为零，通知称“今年全额绩效超支，明年也要严控”",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzizh0390275.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "极智嘉宣布中国区服务中心启用，落地苏州",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzizh0365670.shtml",
    "source": "新浪科技"
   }
  ]
