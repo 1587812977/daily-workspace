@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-31 12:45",
+ "updatedAt": "2026-12-31 20:36",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-31 12:45",
+   "updateTime": "2026-12-31 20:36",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "《明日方舟》SideStory「再造霸迩萨」活动宣传PV",
-     "url": "https://www.bilibili.com/video/BV1bZ2DzbEPD",
-     "hot": 606634
+     "title": "【原创国风动画】-《娘，别烧钱了》老娘烧了八年纸钱，才发现收钱的竟是偷走儿子脸的恶鬼！ #国风 #国漫 #原创动画",
+     "url": "https://www.bilibili.com/video/BV1s52gziE71",
+     "hot": 1703388
     },
     {
-     "title": "【IGN独家】《鸣潮》共鸣者「哀莫西什」演示",
-     "url": "https://www.bilibili.com/video/BV1i12rz1EnR",
-     "hot": 602667
+     "title": "《猫咪代码详解》",
+     "url": "https://www.bilibili.com/video/BV1xV2yzNEgS",
+     "hot": 1403322
     },
     {
-     "title": "在你首页上躺一会",
-     "url": "https://www.bilibili.com/video/BV1Yw22znEgh",
-     "hot": 1476641
+     "title": "【独家】《第一序列 第二季》第4集 壁垒之内【12月国创】",
+     "url": "https://www.bilibili.com/video/BV1Xu2TzGEWv",
+     "hot": 558479
     },
     {
-     "title": "【独家】《三体短篇集：平行之境》第3集 弥望塔【12月国创】",
-     "url": "https://www.bilibili.com/video/BV14PSKzBEpX",
-     "hot": 1025616
+     "title": "《明日方舟：终末地》2.0版本实机展示",
+     "url": "https://www.bilibili.com/video/BV1FM21zbExA",
+     "hot": 172550
     },
     {
-     "title": "槟榔区域禁售！大果TV末日将至，没吃的赶紧戒！【神奇组织22】",
-     "url": "https://www.bilibili.com/video/BV1Ho1oz8EVR",
-     "hot": 2037866
+     "title": "“出生那年，我80岁”——《如果人生反着过》",
+     "url": "https://www.bilibili.com/video/BV1rv2rzpEYd",
+     "hot": 528601
     },
     {
-     "title": "《绝区零》世界观PV | 旧都重建计划",
-     "url": "https://www.bilibili.com/video/BV14u2kzFEwL",
-     "hot": 1095867
+     "title": "一部温暖又治愈的法国佳作，我们总以为自己看懂了世界，却常常看不清身边最亲近的人",
+     "url": "https://www.bilibili.com/video/BV1eX2CzUEUu",
+     "hot": 1030588
     },
     {
-     "title": "细品一下最近的评论区，完全绷不住",
-     "url": "https://www.bilibili.com/video/BV14U2kzYEmc",
-     "hot": 2077694
-    },
-    {
-     "title": "我的第一个视频",
-     "url": "https://www.bilibili.com/video/BV13H21zUESU",
-     "hot": 678898
+     "title": "地球其实是蛋糕做的",
+     "url": "https://www.bilibili.com/video/BV1pJ2yzcEjX",
+     "hot": 1782731
     },
     {
      "title": "一条视频看2026：中美要“独立”，小国争列强，AI解放谁？【王骁年度分享丨存档2026】",
      "url": "https://www.bilibili.com/video/BV1aK2UzxEdd",
-     "hot": 170528
+     "hot": 563268
     },
     {
-     "title": "【奥德赛】马特·达蒙又要回家了",
-     "url": "https://www.bilibili.com/video/BV1seU2zjE98",
-     "hot": 2586085
+     "title": "[UT]在这个世界上，不是杀人，就是被杀！Opus5.6",
+     "url": "https://www.bilibili.com/video/BV1iy2TzEERg",
+     "hot": 633570
     },
     {
-     "title": "【邓肯】“南大碎尸案”破了？关于近期传言的汇总和分析",
-     "url": "https://www.bilibili.com/video/BV1752mzwE7u",
-     "hot": 139373
+     "title": "《Fix you》",
+     "url": "https://www.bilibili.com/video/BV1DG2zz8Euw",
+     "hot": 681845
     },
     {
-     "title": "卡芙卡的新艾利都奇遇：等等，你们这儿挨打的时候还能躲？！妈妈可爱捏~",
-     "url": "https://www.bilibili.com/video/BV1w621ziEeM",
-     "hot": 298493
+     "title": "终极预告！全体集合！共赴这场每年一次的宇宙级狂欢！【2026B站跨年晚会】",
+     "url": "https://www.bilibili.com/video/BV11T2MzYEUE",
+     "hot": 932216
+    },
+    {
+     "title": "在这个小镇上，每个人都必须串康神",
+     "url": "https://www.bilibili.com/video/BV1q22uzRE6V",
+     "hot": 2001982
     }
    ]
   }
@@ -560,6 +560,11 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
+   "title": "二十年一遇的代际变革窗口，倪飞要把终端重做一遍",
+   "url": "https://finance.sina.com.cn/tech/it/2026-12-31/doc-inkfzizk0971394.shtml",
+   "source": "新浪科技"
+  },
+  {
    "title": "马斯克否认遭Anthropic切断模型访问权限 称争端已解决",
    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyhps4855359.shtml",
    "source": "新浪科技"
@@ -580,33 +585,28 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "苏宁易购终审胜诉，万达集团被判支付17.47亿元",
-   "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfyxmn0411474.shtml",
+   "title": "最高降1000元！国补退场手机厂商开启促销",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzure0850272.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "阿里向北大捐赠Qoder智能体万亿级Token资源",
-   "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfyxmn0410166.shtml",
+   "title": "诺奖得主、院士参与论文遭质疑，AI论文筛查者独家回应：还有更多发现",
+   "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfzuqw8794234.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "微信灰度测试聊天记录云备份？腾讯客服：部分设备小范围测试同步到个人iCloud的能力",
-   "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfyxmn0395491.shtml",
+   "title": "美团：为专注业务发展，穆荣均辞任公司执行董事",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzqhy8919382.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "千里科技再拓重要车企客户 与北汽旗下北京元启达成合作",
-   "url": "https://finance.sina.com.cn/tech/2026-12-31/doc-inkfyxmq0971460.shtml",
+   "title": "独家|中国电信一子公司全员绩效为零，通知称“今年全额绩效超支，明年也要严控”",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzizh0390275.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "岁末拾光，尼康定格2026年的精彩瞬间",
-   "url": "https://finance.sina.com.cn/tech/digi/dc/n/2026-12-31/doc-inkfyxmn0379678.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "沐曦股份CTO杨建：全年投入超50万GPU卡时，开源是战略选择",
-   "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfyxmk4747944.shtml",
+   "title": "极智嘉宣布中国区服务中心启用，落地苏州",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzizh0365670.shtml",
    "source": "新浪科技"
   }
  ]
