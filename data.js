@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2026-12-31 03:50",
+ "updatedAt": "2026-12-31 12:45",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2026-12-31 03:50",
+   "updateTime": "2026-12-31 12:45",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "羊村第六季（1）",
-     "url": "https://www.bilibili.com/video/BV1Fr2rzJEni",
-     "hot": 1259766
+     "title": "《明日方舟》SideStory「再造霸迩萨」活动宣传PV",
+     "url": "https://www.bilibili.com/video/BV1bZ2DzbEPD",
+     "hot": 606634
     },
     {
-     "title": "细品一下最近的评论区，完全绷不住",
-     "url": "https://www.bilibili.com/video/BV14U2kzYEmc",
-     "hot": 856117
+     "title": "【IGN独家】《鸣潮》共鸣者「哀莫西什」演示",
+     "url": "https://www.bilibili.com/video/BV1i12rz1EnR",
+     "hot": 602667
     },
     {
      "title": "在你首页上躺一会",
      "url": "https://www.bilibili.com/video/BV1Yw22znEgh",
-     "hot": 586143
+     "hot": 1476641
     },
     {
      "title": "【独家】《三体短篇集：平行之境》第3集 弥望塔【12月国创】",
      "url": "https://www.bilibili.com/video/BV14PSKzBEpX",
-     "hot": 946689
+     "hot": 1025616
     },
     {
-     "title": "地图上显示倒闭的希望小学，还有24个学生和一个“不靠谱”的校长",
-     "url": "https://www.bilibili.com/video/BV1AQ2MzYESY",
-     "hot": 1457576
-    },
-    {
-     "title": "她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】",
-     "url": "https://www.bilibili.com/video/BV1JU2wz3Exb",
-     "hot": 1262839
-    },
-    {
-     "title": "《原神》特别EP -「雪落」MV",
-     "url": "https://www.bilibili.com/video/BV1jH2KzLEki",
-     "hot": 1716793
+     "title": "槟榔区域禁售！大果TV末日将至，没吃的赶紧戒！【神奇组织22】",
+     "url": "https://www.bilibili.com/video/BV1Ho1oz8EVR",
+     "hot": 2037866
     },
     {
      "title": "《绝区零》世界观PV | 旧都重建计划",
      "url": "https://www.bilibili.com/video/BV14u2kzFEwL",
-     "hot": 703006
+     "hot": 1095867
     },
     {
-     "title": "网上下的盗版复仇者联盟4",
-     "url": "https://www.bilibili.com/video/BV1Rg2uzJETB",
-     "hot": 1007130
+     "title": "细品一下最近的评论区，完全绷不住",
+     "url": "https://www.bilibili.com/video/BV14U2kzYEmc",
+     "hot": 2077694
+    },
+    {
+     "title": "我的第一个视频",
+     "url": "https://www.bilibili.com/video/BV13H21zUESU",
+     "hot": 678898
+    },
+    {
+     "title": "一条视频看2026：中美要“独立”，小国争列强，AI解放谁？【王骁年度分享丨存档2026】",
+     "url": "https://www.bilibili.com/video/BV1aK2UzxEdd",
+     "hot": 170528
     },
     {
      "title": "【奥德赛】马特·达蒙又要回家了",
      "url": "https://www.bilibili.com/video/BV1seU2zjE98",
-     "hot": 2456665
+     "hot": 2586085
     },
     {
-     "title": "根本没有这样的超次元姐妹！！【绝区零×星穹铁道】",
-     "url": "https://www.bilibili.com/video/BV17W2MzQEww",
-     "hot": 599610
+     "title": "【邓肯】“南大碎尸案”破了？关于近期传言的汇总和分析",
+     "url": "https://www.bilibili.com/video/BV1752mzwE7u",
+     "hot": 139373
     },
     {
-     "title": "在这个小镇上，每个人都必须串康神",
-     "url": "https://www.bilibili.com/video/BV1q22uzRE6V",
-     "hot": 817299
+     "title": "卡芙卡的新艾利都奇遇：等等，你们这儿挨打的时候还能躲？！妈妈可爱捏~",
+     "url": "https://www.bilibili.com/video/BV1w621ziEeM",
+     "hot": 298493
     }
    ]
   }
@@ -550,63 +550,63 @@ var WB_DATA = {
  ],
  "techNews": [
   {
-   "title": "AI 2026：国产智能乘势而兴",
-   "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-30/doc-inkfvsyu9617936.shtml",
+   "title": "美联邦法官驳回谷歌、Meta等禁令请求",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfytcq0360299.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "奥尔特曼等五大AI巨头将齐赴国会！美国监管风向或迎转变",
-   "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-30/doc-inkfwcqs5273129.shtml",
+   "title": "拓竹创始人陶冶回应竞业纠纷称大疆“霸凌”",
+   "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfytcs0939465.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "FBI正在调查谷歌遭受的网络攻击",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvxhw0984277.shtml",
+   "title": "马斯克否认遭Anthropic切断模型访问权限 称争端已解决",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyhps4855359.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "特斯拉长期空头体验Cybercab后转为看多，但仍“讨厌马斯克”",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwiwu1452818.shtml",
+   "title": "马斯克：“特斯拉对比其他汽车，就像智能手机对比翻盖手机”",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfytck8885591.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "明年买新能源车必看！“国补”最高2万元",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwcqw1504207.shtml",
+   "title": "国内视频大模型密集迭代 头部模型能力差距正显著缩小",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfynvu1040409.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "谷歌称黑客窃取了两款Gemini模型代码，正与FBI合作追查攻击者",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvsyw5468756.shtml",
+   "title": "美国家安全局公开点名易受人工智能攻击的加密算法",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfynvq4833592.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "马斯克：主动停用Anthropic模型 目前双方争端已解决",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyafw0593744.shtml",
+   "title": "苏宁易购终审胜诉，万达集团被判支付17.47亿元",
+   "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfyxmn0411474.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "马斯克回应：纽约时报撒谎 是我方主动暂停使用 Anthropic",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyafy1172158.shtml",
+   "title": "阿里向北大捐赠Qoder智能体万亿级Token资源",
+   "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfyxmn0410166.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "纽约汇市：美元触及2025年4月2日以来最高水平 日元走强",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyafw0590459.shtml",
+   "title": "微信灰度测试聊天记录云备份？腾讯客服：部分设备小范围测试同步到个人iCloud的能力",
+   "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfyxmn0395491.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "谷歌发布正式报告：Gemini遭黑客入侵事件具有重大性",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyafu4964100.shtml",
+   "title": "千里科技再拓重要车企客户 与北汽旗下北京元启达成合作",
+   "url": "https://finance.sina.com.cn/tech/2026-12-31/doc-inkfyxmq0971460.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "开云CEO为称古驰大客户是“疯子”的言论公开道歉 承认自己言辞过火",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyafu4947665.shtml",
+   "title": "岁末拾光，尼康定格2026年的精彩瞬间",
+   "url": "https://finance.sina.com.cn/tech/digi/dc/n/2026-12-31/doc-inkfyxmn0379678.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "SpaceX据报秘密使用Anthropic模型训练Grok 访问权限已遭切断",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyafw0568432.shtml",
+   "title": "沐曦股份CTO杨建：全年投入超50万GPU卡时，开源是战略选择",
+   "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfyxmk4747944.shtml",
    "source": "新浪科技"
   }
  ]
