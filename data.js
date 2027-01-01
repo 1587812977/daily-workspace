@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2027-01-01 21:02",
+ "updatedAt": "2027-01-02 04:19",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2027-01-01 21:02",
+   "updateTime": "2027-01-02 04:19",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "咩霸都被灰太狼炖了，怎么才请两节课的假？【AI整活放映厅】",
-     "url": "https://www.bilibili.com/video/BV1GM2tzeECa",
-     "hot": 1578820
-    },
-    {
-     "title": "【4K 60帧】千年乡音指引归途！燕云十六声携手方锦龙、刘迦演绎《归》，一曲琵琶此夜共归家【2026B站跨年晚会单品】",
-     "url": "https://www.bilibili.com/video/BV1mq2mzLEW6",
-     "hot": 1589349
+     "title": "普通人生活存档指南",
+     "url": "https://www.bilibili.com/video/BV1ER24zVE2f",
+     "hot": 1271169
     },
     {
      "title": "替法老疼的人，是怎么做出来的？设计思路分享",
      "url": "https://www.bilibili.com/video/BV1Mx2azBEcV",
-     "hot": 640757
+     "hot": 1616249
+    },
+    {
+     "title": "【4K 60帧】高燃BGM预警！梦龙乐队首登B站跨晚，一首《Believer》点燃跨年夜【2026B站跨年晚会单品】",
+     "url": "https://www.bilibili.com/video/BV11v2CzwELh",
+     "hot": 964622
     },
     {
      "title": "第二篇章：月升 精彩全程回顾【2026最美的夜 bilibili跨年晚会】",
      "url": "https://www.bilibili.com/video/BV1JpUozeEW2",
-     "hot": 1466603
+     "hot": 1784886
     },
     {
-     "title": "《蓝色星原：旅谣》丁香PV | 艺多当真不压身？",
-     "url": "https://www.bilibili.com/video/BV1mx2CzTELE",
-     "hot": 862123
+     "title": "《真正の信息位》",
+     "url": "https://www.bilibili.com/video/BV1w42tzHE9j",
+     "hot": 919623
     },
     {
-     "title": "当灭世灾异降临修仙世界，文明会如何发展？（2）",
-     "url": "https://www.bilibili.com/video/BV1eT2DzYEXw",
-     "hot": 735251
+     "title": "千夏与哲的雪天奔现？？？",
+     "url": "https://www.bilibili.com/video/BV1Qt2mzHEiT",
+     "hot": 1081676
     },
     {
-     "title": "在高中元旦联欢会上跳宅舞是什么感觉？",
-     "url": "https://www.bilibili.com/video/BV1ZY2xzBEGa",
-     "hot": 2175550
-    },
-    {
-     "title": "一部温暖又治愈的法国佳作，我们总以为自己看懂了世界，却常常看不清身边最亲近的人",
-     "url": "https://www.bilibili.com/video/BV1eX2CzUEUu",
-     "hot": 2395216
-    },
-    {
-     "title": "「鲁迅」",
-     "url": "https://www.bilibili.com/video/BV1r3SLz9EJK",
-     "hot": 359791
-    },
-    {
-     "title": "【独家】《镇魂街 第五季》第5集 鬼王弑神【12月国创】",
-     "url": "https://www.bilibili.com/video/BV1yn2xzmEbX",
-     "hot": 746777
-    },
-    {
-     "title": "这个工作有点难度……",
-     "url": "https://www.bilibili.com/video/BV1Vu2TzVEoN",
-     "hot": 1865514
+     "title": "异世界万族风情录-第十年·上",
+     "url": "https://www.bilibili.com/video/BV1NM2QzQELp",
+     "hot": 914517
     },
     {
      "title": "[大电影]朋友说我的家像后室…",
      "url": "https://www.bilibili.com/video/BV1m52AzpEZ6",
-     "hot": 757215
+     "hot": 1128173
+    },
+    {
+     "title": "咩霸都被灰太狼炖了，怎么才请两节课的假？【AI整活放映厅】",
+     "url": "https://www.bilibili.com/video/BV1GM2tzeECa",
+     "hot": 2164618
+    },
+    {
+     "title": "【独家】《镇魂街 第五季》第5集 鬼王弑神【12月国创】",
+     "url": "https://www.bilibili.com/video/BV1yn2xzmEbX",
+     "hot": 937039
+    },
+    {
+     "title": "替奶蛙唐的人【鬼畜星探】",
+     "url": "https://www.bilibili.com/video/BV1mZ2xzpEih",
+     "hot": 1132200
+    },
+    {
+     "title": "异世界食鉴【海獭篇】",
+     "url": "https://www.bilibili.com/video/BV1v12DzqEM1",
+     "hot": 946764
     }
    ]
   }
@@ -585,11 +585,6 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "网传尚界合作模式调整，客服回应：“尚界退出鸿蒙智行”消息并不属实",
-   "url": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcxqf5386660.shtml",
-   "source": "新浪科技"
-  },
-  {
    "title": "蔚来李斌全员信：2027年将至少建设1000座换电站，第四季度纯电新车渗透率有望突破三分之二",
    "url": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcxpz9744838.shtml",
    "source": "新浪科技"
@@ -607,6 +602,11 @@ var WB_DATA = {
   {
    "title": "特朗普全面封禁中国汽车，把经贸问题推向“安全战场”",
    "url": "https://finance.sina.com.cn/tech/roll/2027-01-01/doc-inkhcthh0373840.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "吉利将推出人形机器人Eva Bot，领克2027年推出首款换电车型",
+   "url": "https://finance.sina.com.cn/tech/2027-01-01/doc-inkhchsp5552642.shtml",
    "source": "新浪科技"
   }
  ]
