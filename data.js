@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2027-01-01 04:06",
+ "updatedAt": "2027-01-01 13:00",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2027-01-01 04:06",
+   "updateTime": "2027-01-01 13:00",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "【4K 60帧】战歌响起！五月天阿信×BLG战队惊喜联动，《倔强》唱出永不服输的热血【2026B站跨年晚会单品】",
-     "url": "https://www.bilibili.com/video/BV1Af2yzeEkc",
-     "hot": 415272
+     "title": "【完整版】2027年天安门广场第一场升国旗仪式",
+     "url": "https://www.bilibili.com/video/BV1Kt28zbEuA",
+     "hot": 834184
     },
     {
-     "title": "“出生那年，我80岁”——《如果人生反着过》",
-     "url": "https://www.bilibili.com/video/BV1rv2rzpEYd",
-     "hot": 1245776
+     "title": "异世界万族风情录-第十年·上",
+     "url": "https://www.bilibili.com/video/BV1NM2QzQELp",
+     "hot": 565327
     },
     {
-     "title": "严苛的训练几乎要了冰岛人的命 | 元旦快乐！【KARDS】",
-     "url": "https://www.bilibili.com/video/BV15k2xzYEwQ",
-     "hot": 268785
+     "title": "【石流龙无伤宿傩】你这家伙……也太过甜美了吧！！！【B站AI创造公开赛】",
+     "url": "https://www.bilibili.com/video/BV18h24zfEUV",
+     "hot": 205157
     },
     {
-     "title": "【独家】《第一序列 第二季》第4集 壁垒之内【12月国创】",
-     "url": "https://www.bilibili.com/video/BV1Xu2TzGEWv",
-     "hot": 702916
-    },
-    {
-     "title": "《猫咪代码详解》",
-     "url": "https://www.bilibili.com/video/BV1xV2yzNEgS",
-     "hot": 2850820
-    },
-    {
-     "title": "《蓝色星原：旅谣》1.1版本PV | 吹向未来的风",
-     "url": "https://www.bilibili.com/video/BV1hA22zSEsG",
-     "hot": 584550
+     "title": "第一篇章：日落 精彩全程回顾【2026最美的夜 bilibili跨年晚会】",
+     "url": "https://www.bilibili.com/video/BV16pUozeEg2",
+     "hot": 3154441
     },
     {
      "title": "震撼首发！世界上第一个三角形涟漪！！",
      "url": "https://www.bilibili.com/video/BV15A2xzFEeF",
-     "hot": 450541
+     "hot": 1523561
     },
     {
-     "title": "【原创国风动画】-《娘，别烧钱了》老娘烧了八年纸钱，才发现收钱的竟是偷走儿子脸的恶鬼！ #国风 #国漫 #原创动画",
-     "url": "https://www.bilibili.com/video/BV1s52gziE71",
-     "hot": 2471162
+     "title": "“出生那年，我80岁”——《如果人生反着过》",
+     "url": "https://www.bilibili.com/video/BV1rv2rzpEYd",
+     "hot": 1981065
     },
     {
-     "title": "《绝区零》世界观PV | 旧都重建计划",
-     "url": "https://www.bilibili.com/video/BV14u2kzFEwL",
-     "hot": 2262925
+     "title": "【4K 60帧】战歌响起！五月天阿信×BLG战队惊喜联动，《倔强》唱出永不服输的热血【2026B站跨年晚会单品】",
+     "url": "https://www.bilibili.com/video/BV1Af2yzeEkc",
+     "hot": 1162262
     },
     {
-     "title": "这又是谁的高考对手",
-     "url": "https://www.bilibili.com/video/BV1yV2yzNEbe",
-     "hot": 1756522
+     "title": "【4K 60帧】怪盗团发来预告信！希林娜依·高唱响《女神异闻录5》经典战歌《Life Will Change》【2026B站跨年晚会单品】",
+     "url": "https://www.bilibili.com/video/BV14522zGEaz",
+     "hot": 564343
     },
     {
-     "title": "伊利携周深独家共创歌曲《Yilili！一起干杯》",
-     "url": "https://www.bilibili.com/video/BV15N2tziEib",
-     "hot": 867066
+     "title": "一万个梗的2026！越到后面越夸张！",
+     "url": "https://www.bilibili.com/video/BV1mh21zrE4i",
+     "hot": 502854
     },
     {
-     "title": "第一篇章完结：往前走，别回头",
-     "url": "https://www.bilibili.com/video/BV1wV2QzEEKm",
-     "hot": 659697
+     "title": "【独家】《第一序列 第二季》第4集 壁垒之内【12月国创】",
+     "url": "https://www.bilibili.com/video/BV1Xu2TzGEWv",
+     "hot": 811398
+    },
+    {
+     "title": "【4K 60帧】千年乡音指引归途！燕云十六声携手方锦龙、刘迦演绎《归》，一曲琵琶此夜共归家【2026B站跨年晚会单品】",
+     "url": "https://www.bilibili.com/video/BV1mq2mzLEW6",
+     "hot": 483719
+    },
+    {
+     "title": "2026年度最令人讨厌歌曲TOP10！",
+     "url": "https://www.bilibili.com/video/BV1k12szrExA",
+     "hot": 571362
     }
    ]
   }
@@ -585,28 +585,28 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
+   "title": "东风奕派公布2026年交付数据：累计交付整车206568辆，出口同比增长12%",
+   "url": "https://finance.sina.com.cn/tech/2027-01-01/doc-inkhchsi9902928.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "郎酒庄园光影秀改版启幕，内容叙事场景全面重塑",
+   "url": "https://finance.sina.com.cn/tech/2027-01-01/doc-inkhcakm9960264.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "硅谷年终爆文：等安全团队看到告警时，一切都已经结束了",
+   "url": "https://finance.sina.com.cn/tech/roll/2027-01-01/doc-inkhawas0613534.shtml",
+   "source": "新浪科技"
+  },
+  {
    "title": "Manifold AI流形空间获超3亿元A1轮融资，中关村科学城基金等出资",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzuqw8862607.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "最高降1000元！国补退场手机厂商开启促销",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzure0850272.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "诺奖得主、院士参与论文遭质疑，AI论文筛查者独家回应：还有更多发现",
-   "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfzuqw8794234.shtml",
-   "source": "新浪科技"
-  },
-  {
    "title": "美团：为专注业务发展，穆荣均辞任公司执行董事",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzqhy8919382.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "独家|中国电信一子公司全员绩效为零，通知称“今年全额绩效超支，明年也要严控”",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzizh0390275.shtml",
    "source": "新浪科技"
   }
  ]
