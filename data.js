@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2027-01-01 13:00",
+ "updatedAt": "2027-01-01 21:02",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2027-01-01 13:00",
+   "updateTime": "2027-01-01 21:02",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "【完整版】2027年天安门广场第一场升国旗仪式",
-     "url": "https://www.bilibili.com/video/BV1Kt28zbEuA",
-     "hot": 834184
-    },
-    {
-     "title": "异世界万族风情录-第十年·上",
-     "url": "https://www.bilibili.com/video/BV1NM2QzQELp",
-     "hot": 565327
-    },
-    {
-     "title": "【石流龙无伤宿傩】你这家伙……也太过甜美了吧！！！【B站AI创造公开赛】",
-     "url": "https://www.bilibili.com/video/BV18h24zfEUV",
-     "hot": 205157
-    },
-    {
-     "title": "第一篇章：日落 精彩全程回顾【2026最美的夜 bilibili跨年晚会】",
-     "url": "https://www.bilibili.com/video/BV16pUozeEg2",
-     "hot": 3154441
-    },
-    {
-     "title": "震撼首发！世界上第一个三角形涟漪！！",
-     "url": "https://www.bilibili.com/video/BV15A2xzFEeF",
-     "hot": 1523561
-    },
-    {
-     "title": "“出生那年，我80岁”——《如果人生反着过》",
-     "url": "https://www.bilibili.com/video/BV1rv2rzpEYd",
-     "hot": 1981065
-    },
-    {
-     "title": "【4K 60帧】战歌响起！五月天阿信×BLG战队惊喜联动，《倔强》唱出永不服输的热血【2026B站跨年晚会单品】",
-     "url": "https://www.bilibili.com/video/BV1Af2yzeEkc",
-     "hot": 1162262
-    },
-    {
-     "title": "【4K 60帧】怪盗团发来预告信！希林娜依·高唱响《女神异闻录5》经典战歌《Life Will Change》【2026B站跨年晚会单品】",
-     "url": "https://www.bilibili.com/video/BV14522zGEaz",
-     "hot": 564343
-    },
-    {
-     "title": "一万个梗的2026！越到后面越夸张！",
-     "url": "https://www.bilibili.com/video/BV1mh21zrE4i",
-     "hot": 502854
-    },
-    {
-     "title": "【独家】《第一序列 第二季》第4集 壁垒之内【12月国创】",
-     "url": "https://www.bilibili.com/video/BV1Xu2TzGEWv",
-     "hot": 811398
+     "title": "咩霸都被灰太狼炖了，怎么才请两节课的假？【AI整活放映厅】",
+     "url": "https://www.bilibili.com/video/BV1GM2tzeECa",
+     "hot": 1578820
     },
     {
      "title": "【4K 60帧】千年乡音指引归途！燕云十六声携手方锦龙、刘迦演绎《归》，一曲琵琶此夜共归家【2026B站跨年晚会单品】",
      "url": "https://www.bilibili.com/video/BV1mq2mzLEW6",
-     "hot": 483719
+     "hot": 1589349
     },
     {
-     "title": "2026年度最令人讨厌歌曲TOP10！",
-     "url": "https://www.bilibili.com/video/BV1k12szrExA",
-     "hot": 571362
+     "title": "替法老疼的人，是怎么做出来的？设计思路分享",
+     "url": "https://www.bilibili.com/video/BV1Mx2azBEcV",
+     "hot": 640757
+    },
+    {
+     "title": "第二篇章：月升 精彩全程回顾【2026最美的夜 bilibili跨年晚会】",
+     "url": "https://www.bilibili.com/video/BV1JpUozeEW2",
+     "hot": 1466603
+    },
+    {
+     "title": "《蓝色星原：旅谣》丁香PV | 艺多当真不压身？",
+     "url": "https://www.bilibili.com/video/BV1mx2CzTELE",
+     "hot": 862123
+    },
+    {
+     "title": "当灭世灾异降临修仙世界，文明会如何发展？（2）",
+     "url": "https://www.bilibili.com/video/BV1eT2DzYEXw",
+     "hot": 735251
+    },
+    {
+     "title": "在高中元旦联欢会上跳宅舞是什么感觉？",
+     "url": "https://www.bilibili.com/video/BV1ZY2xzBEGa",
+     "hot": 2175550
+    },
+    {
+     "title": "一部温暖又治愈的法国佳作，我们总以为自己看懂了世界，却常常看不清身边最亲近的人",
+     "url": "https://www.bilibili.com/video/BV1eX2CzUEUu",
+     "hot": 2395216
+    },
+    {
+     "title": "「鲁迅」",
+     "url": "https://www.bilibili.com/video/BV1r3SLz9EJK",
+     "hot": 359791
+    },
+    {
+     "title": "【独家】《镇魂街 第五季》第5集 鬼王弑神【12月国创】",
+     "url": "https://www.bilibili.com/video/BV1yn2xzmEbX",
+     "hot": 746777
+    },
+    {
+     "title": "这个工作有点难度……",
+     "url": "https://www.bilibili.com/video/BV1Vu2TzVEoN",
+     "hot": 1865514
+    },
+    {
+     "title": "[大电影]朋友说我的家像后室…",
+     "url": "https://www.bilibili.com/video/BV1m52AzpEZ6",
+     "hot": 757215
     }
    ]
   }
@@ -585,28 +585,28 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "东风奕派公布2026年交付数据：累计交付整车206568辆，出口同比增长12%",
-   "url": "https://finance.sina.com.cn/tech/2027-01-01/doc-inkhchsi9902928.shtml",
+   "title": "网传尚界合作模式调整，客服回应：“尚界退出鸿蒙智行”消息并不属实",
+   "url": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcxqf5386660.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "郎酒庄园光影秀改版启幕，内容叙事场景全面重塑",
-   "url": "https://finance.sina.com.cn/tech/2027-01-01/doc-inkhcakm9960264.shtml",
+   "title": "蔚来李斌全员信：2027年将至少建设1000座换电站，第四季度纯电新车渗透率有望突破三分之二",
+   "url": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcxpz9744838.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "硅谷年终爆文：等安全团队看到告警时，一切都已经结束了",
-   "url": "https://finance.sina.com.cn/tech/roll/2027-01-01/doc-inkhawas0613534.shtml",
+   "title": "华尔街标普500年度预测大考：潮水退去，看看谁在裸泳",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcxpy4118673.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "Manifold AI流形空间获超3亿元A1轮融资，中关村科学城基金等出资",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzuqw8862607.shtml",
+   "title": "掉进焦虑的泥潭怎么办？张朝阳：用价值观当绳子拽着爬出来",
+   "url": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcxpz9723779.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "美团：为专注业务发展，穆荣均辞任公司执行董事",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzqhy8919382.shtml",
+   "title": "特朗普全面封禁中国汽车，把经贸问题推向“安全战场”",
+   "url": "https://finance.sina.com.cn/tech/roll/2027-01-01/doc-inkhcthh0373840.shtml",
    "source": "新浪科技"
   }
  ]
