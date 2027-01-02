@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2027-01-02 12:34",
+ "updatedAt": "2027-01-02 19:40",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2027-01-02 12:34",
+   "updateTime": "2027-01-02 19:40",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "舌尖上的中庭【瑟蕾娅眷族章鱼篇】【AI全民制作人】",
-     "url": "https://www.bilibili.com/video/BV1rW2vzqEMp",
-     "hot": 616691
+     "title": "《原神》过场动画-「于此击落神明」",
+     "url": "https://www.bilibili.com/video/BV1Vz2yz7Ee4",
+     "hot": 202056
     },
     {
-     "title": "“姑娘你爸出轨了 为了你我没离婚”",
-     "url": "https://www.bilibili.com/video/BV1ok2tzgE5k",
-     "hot": 960489
+     "title": "《千万别报恩》「开番了!可灵原创动画大赛」",
+     "url": "https://www.bilibili.com/video/BV1hC2vzXEWT",
+     "hot": 1035299
     },
     {
      "title": "当蜘蛛侠的能力终于配得上他的责任【鬼畜星探】",
      "url": "https://www.bilibili.com/video/BV1fU2ez8E3r",
-     "hot": 552080
+     "hot": 1120385
     },
     {
      "title": "【独家】《凡人修仙传之慕兰之战》第31集【总第207集】",
      "url": "https://www.bilibili.com/video/BV1pA2BzmED6",
-     "hot": 1223082
-    },
-    {
-     "title": "我有一个超能力，按住这本书，我的声音就会变成字",
-     "url": "https://www.bilibili.com/video/BV1fk2azdENe",
-     "hot": 1013142
+     "hot": 3721880
     },
     {
      "title": "【AGI王】梁武锋VS马斯克【可灵AI动画百万挑战赛】",
      "url": "https://www.bilibili.com/video/BV1hE2azVEAQ",
-     "hot": 456242
+     "hot": 1179178
     },
     {
-     "title": "在这个世界，继承遗产全靠爆率",
-     "url": "https://www.bilibili.com/video/BV1Ea2xzgE7B",
-     "hot": 562486
+     "title": "【4K 60帧】高燃BGM预警！梦龙乐队首登B站跨晚，一首《Believer》点燃跨年夜【2026B站跨年晚会单品】",
+     "url": "https://www.bilibili.com/video/BV11v2CzwELh",
+     "hot": 2753416
     },
     {
-     "title": "替奶蛙唐的人【鬼畜星探】",
-     "url": "https://www.bilibili.com/video/BV1mZ2xzpEih",
-     "hot": 1952411
+     "title": "【时代少年团】《浅炸一下吧！》86：民宿风云",
+     "url": "https://www.bilibili.com/video/BV1nM2iziEzX",
+     "hot": 132633
     },
     {
-     "title": "《天师且慢》第二回 | 【天下第一丑】你丑到我了！滚开，你这个吃人的妖怪！用GPT6.3配合可灵4.5preview，7小时独立完成22分钟【UP动画剧场】",
-     "url": "https://www.bilibili.com/video/BV1xn2xzmEG8",
-     "hot": 542766
+     "title": "嫉妒是自卑的外化",
+     "url": "https://www.bilibili.com/video/BV1nN2izBEJm",
+     "hot": 493953
     },
     {
-     "title": "第二篇章：月升 精彩全程回顾【2026最美的夜 bilibili跨年晚会】",
-     "url": "https://www.bilibili.com/video/BV1JpUozeEW2",
-     "hot": 2004500
+     "title": "《真正の信息位》",
+     "url": "https://www.bilibili.com/video/BV1w42tzHE9j",
+     "hot": 2779731
     },
     {
-     "title": "替法老疼的人，是怎么做出来的？设计思路分享",
-     "url": "https://www.bilibili.com/video/BV1Mx2azBEcV",
-     "hot": 2511399
+     "title": "🐔替宗主\"你干嘛\"的坤🐔【鬼畜星探】",
+     "url": "https://www.bilibili.com/video/BV1on2bz5Es2",
+     "hot": 1149340
     },
     {
-     "title": "《请勿折叠》",
-     "url": "https://www.bilibili.com/video/BV17W2kzSEWj",
-     "hot": 402661
+     "title": "大革新！《植物娘大战僵尸》正式版2.0宣传片！",
+     "url": "https://www.bilibili.com/video/BV1jVmMzpEeo",
+     "hot": 416731
+    },
+    {
+     "title": "喂！靓女，愣着干嘛接着写啊！！！！！",
+     "url": "https://www.bilibili.com/video/BV1nm2szgEJw",
+     "hot": 2620014
     }
    ]
   }
@@ -585,28 +585,28 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
-   "title": "私自上传用户未提交代码？OpenAI回应",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkhffip9890213.shtml",
+   "title": "比亚迪2026年销量超460万辆，比亚迪王传福开年给全国经销商发10亿元红包",
+   "url": "https://finance.sina.com.cn/roll/2027-01-02/doc-inkhhapf4691864.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "网传尚界合作模式调整，客服回应：“尚界退出鸿蒙智行”消息并不属实",
-   "url": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcxqf5386660.shtml",
+   "title": "新氧集团发布财报重述公告：2024年归母净亏损收窄11.3%，集团收入、净利润及现金流均不受影响",
+   "url": "https://finance.sina.com.cn/roll/2027-01-02/doc-inkhfwfi4801710.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "蔚来李斌全员信：2027年将至少建设1000座换电站，第四季度纯电新车渗透率有望突破三分之二",
-   "url": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcxpz9744838.shtml",
+   "title": "从X11L到Q10N系列，TCL如何用SQD技术撬动电视换新市场？",
+   "url": "https://finance.sina.com.cn/tech/csj/2027-01-02/doc-inkhfwfm0620385.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "华尔街标普500年度预测大考：潮水退去，看看谁在裸泳",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcxpy4118673.shtml",
+   "title": "比亚迪经销商会议高管座次曝光：王朝网总经理路天坐王传福左侧，但全年销量不及海洋网",
+   "url": "https://finance.sina.com.cn/stock/relnews/cn/2027-01-02/doc-inkhfrxm4824342.shtml",
    "source": "新浪科技"
   },
   {
-   "title": "掉进焦虑的泥潭怎么办？张朝阳：用价值观当绳子拽着爬出来",
-   "url": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcxpz9723779.shtml",
+   "title": "王传福给全国经销商发10亿元红包，比亚迪2026年销量超460万辆",
+   "url": "https://finance.sina.com.cn/stock/2027-01-02/doc-inkhfrxm4811233.shtml",
    "source": "新浪科技"
   }
  ]
