@@ -1,6 +1,6 @@
 // 个人工作台数据（GitHub Actions 定时刷新，勿手改）
 var WB_DATA = {
- "updatedAt": "2027-01-02 04:19",
+ "updatedAt": "2027-01-02 12:34",
  "aihotHot": [
   {
    "rank": 1,
@@ -466,68 +466,68 @@ var WB_DATA = {
   },
   "bilibili": {
    "name": "B站热门",
-   "updateTime": "2027-01-02 04:19",
+   "updateTime": "2027-01-02 12:34",
    "url": "https://www.bilibili.com/v/popular/all/",
    "data": [
     {
-     "title": "普通人生活存档指南",
-     "url": "https://www.bilibili.com/video/BV1ER24zVE2f",
-     "hot": 1271169
+     "title": "舌尖上的中庭【瑟蕾娅眷族章鱼篇】【AI全民制作人】",
+     "url": "https://www.bilibili.com/video/BV1rW2vzqEMp",
+     "hot": 616691
     },
     {
-     "title": "替法老疼的人，是怎么做出来的？设计思路分享",
-     "url": "https://www.bilibili.com/video/BV1Mx2azBEcV",
-     "hot": 1616249
+     "title": "“姑娘你爸出轨了 为了你我没离婚”",
+     "url": "https://www.bilibili.com/video/BV1ok2tzgE5k",
+     "hot": 960489
     },
     {
-     "title": "【4K 60帧】高燃BGM预警！梦龙乐队首登B站跨晚，一首《Believer》点燃跨年夜【2026B站跨年晚会单品】",
-     "url": "https://www.bilibili.com/video/BV11v2CzwELh",
-     "hot": 964622
+     "title": "当蜘蛛侠的能力终于配得上他的责任【鬼畜星探】",
+     "url": "https://www.bilibili.com/video/BV1fU2ez8E3r",
+     "hot": 552080
     },
     {
-     "title": "第二篇章：月升 精彩全程回顾【2026最美的夜 bilibili跨年晚会】",
-     "url": "https://www.bilibili.com/video/BV1JpUozeEW2",
-     "hot": 1784886
+     "title": "【独家】《凡人修仙传之慕兰之战》第31集【总第207集】",
+     "url": "https://www.bilibili.com/video/BV1pA2BzmED6",
+     "hot": 1223082
     },
     {
-     "title": "《真正の信息位》",
-     "url": "https://www.bilibili.com/video/BV1w42tzHE9j",
-     "hot": 919623
+     "title": "我有一个超能力，按住这本书，我的声音就会变成字",
+     "url": "https://www.bilibili.com/video/BV1fk2azdENe",
+     "hot": 1013142
     },
     {
-     "title": "千夏与哲的雪天奔现？？？",
-     "url": "https://www.bilibili.com/video/BV1Qt2mzHEiT",
-     "hot": 1081676
+     "title": "【AGI王】梁武锋VS马斯克【可灵AI动画百万挑战赛】",
+     "url": "https://www.bilibili.com/video/BV1hE2azVEAQ",
+     "hot": 456242
     },
     {
-     "title": "异世界万族风情录-第十年·上",
-     "url": "https://www.bilibili.com/video/BV1NM2QzQELp",
-     "hot": 914517
-    },
-    {
-     "title": "[大电影]朋友说我的家像后室…",
-     "url": "https://www.bilibili.com/video/BV1m52AzpEZ6",
-     "hot": 1128173
-    },
-    {
-     "title": "咩霸都被灰太狼炖了，怎么才请两节课的假？【AI整活放映厅】",
-     "url": "https://www.bilibili.com/video/BV1GM2tzeECa",
-     "hot": 2164618
-    },
-    {
-     "title": "【独家】《镇魂街 第五季》第5集 鬼王弑神【12月国创】",
-     "url": "https://www.bilibili.com/video/BV1yn2xzmEbX",
-     "hot": 937039
+     "title": "在这个世界，继承遗产全靠爆率",
+     "url": "https://www.bilibili.com/video/BV1Ea2xzgE7B",
+     "hot": 562486
     },
     {
      "title": "替奶蛙唐的人【鬼畜星探】",
      "url": "https://www.bilibili.com/video/BV1mZ2xzpEih",
-     "hot": 1132200
+     "hot": 1952411
     },
     {
-     "title": "异世界食鉴【海獭篇】",
-     "url": "https://www.bilibili.com/video/BV1v12DzqEM1",
-     "hot": 946764
+     "title": "《天师且慢》第二回 | 【天下第一丑】你丑到我了！滚开，你这个吃人的妖怪！用GPT6.3配合可灵4.5preview，7小时独立完成22分钟【UP动画剧场】",
+     "url": "https://www.bilibili.com/video/BV1xn2xzmEG8",
+     "hot": 542766
+    },
+    {
+     "title": "第二篇章：月升 精彩全程回顾【2026最美的夜 bilibili跨年晚会】",
+     "url": "https://www.bilibili.com/video/BV1JpUozeEW2",
+     "hot": 2004500
+    },
+    {
+     "title": "替法老疼的人，是怎么做出来的？设计思路分享",
+     "url": "https://www.bilibili.com/video/BV1Mx2azBEcV",
+     "hot": 2511399
+    },
+    {
+     "title": "《请勿折叠》",
+     "url": "https://www.bilibili.com/video/BV17W2kzSEWj",
+     "hot": 402661
     }
    ]
   }
@@ -585,6 +585,16 @@ var WB_DATA = {
    "source": "新浪科技"
   },
   {
+   "title": "私自上传用户未提交代码？OpenAI回应",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkhffip9890213.shtml",
+   "source": "新浪科技"
+  },
+  {
+   "title": "网传尚界合作模式调整，客服回应：“尚界退出鸿蒙智行”消息并不属实",
+   "url": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcxqf5386660.shtml",
+   "source": "新浪科技"
+  },
+  {
    "title": "蔚来李斌全员信：2027年将至少建设1000座换电站，第四季度纯电新车渗透率有望突破三分之二",
    "url": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcxpz9744838.shtml",
    "source": "新浪科技"
@@ -597,16 +607,6 @@ var WB_DATA = {
   {
    "title": "掉进焦虑的泥潭怎么办？张朝阳：用价值观当绳子拽着爬出来",
    "url": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcxpz9723779.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "特朗普全面封禁中国汽车，把经贸问题推向“安全战场”",
-   "url": "https://finance.sina.com.cn/tech/roll/2027-01-01/doc-inkhcthh0373840.shtml",
-   "source": "新浪科技"
-  },
-  {
-   "title": "吉利将推出人形机器人Eva Bot，领克2027年推出首款换电车型",
-   "url": "https://finance.sina.com.cn/tech/2027-01-01/doc-inkhchsp5552642.shtml",
    "source": "新浪科技"
   }
  ]
